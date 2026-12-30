@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T14:46:56.404Z",
+  "sources": [
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/rss/home/international",
+      "ok": true,
+      "recent": 9
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/companies?format=rss",
+      "ok": true,
+      "recent": 25
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/markets?format=rss",
+      "ok": true,
+      "recent": 10
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/global-economy?format=rss",
+      "ok": true,
+      "recent": 9
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/mergers-acquisitions?format=rss",
+      "ok": true,
+      "recent": 4
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/private-equity?format=rss",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/airlines?format=rss",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/turkey?format=rss",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
+      "ok": true,
+      "recent": 21
+    },
+    {
+      "name": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/",
+      "ok": true,
+      "recent": 4
+    },
+    {
+      "name": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/investing/",
+      "ok": true,
+      "recent": 13
+    },
+    {
+      "name": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "CBC Business",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-business",
+      "ok": true,
+      "recent": 3
+    },
+    {
+      "name": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/category/business/",
+      "ok": true,
+      "recent": 22
+    },
+    {
+      "name": "Financial Post",
+      "url": "https://financialpost.com/feed/",
+      "ok": true,
+      "recent": 10
+    },
+    {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "AeroTime",
+      "url": "https://www.aerotime.aero/feed",
+      "ok": true,
+      "recent": 6
+    },
+    {
+      "name": "OilPrice.com",
+      "url": "https://oilprice.com/rss/main",
+      "ok": true,
+      "recent": 15
+    },
+    {
+      "name": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/rss/tum-haberler.xml",
+      "ok": true,
+      "recent": 50
+    },
+    {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+      "ok": true,
+      "recent": 30
+    },
+    {
+      "name": "Yahoo Finance ^GSPTSE",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPTSE&region=US&lang=en-US",
+      "ok": true,
+      "recent": 5
+    },
+    {
+      "name": "Yahoo Finance PET.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=PET.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance CHWY",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CHWY&region=US&lang=en-US",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Yahoo Finance TSCO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSCO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 2
+    },
+    {
+      "name": "Yahoo Finance WOOF",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=WOOF&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance PETS.L",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=PETS.L&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance PPL.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=PPL.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance GOOGL",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US",
+      "ok": true,
+      "recent": 19
+    },
+    {
+      "name": "Yahoo Finance LULU",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=LULU&region=US&lang=en-US",
+      "ok": true,
+      "recent": 5
+    },
+    {
+      "name": "Yahoo Finance EXE.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=EXE.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance MLM",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=MLM&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance BLBD",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BLBD&region=US&lang=en-US",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Yahoo Finance TOST",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TOST&region=US&lang=en-US",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Yahoo Finance CPB",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CPB&region=US&lang=en-US",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Yahoo Finance BBD-B.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BBD-B.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance AC.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AC.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance TRZ.TO",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TRZ.TO&region=US&lang=en-US",
+      "ok": true,
+      "recent": 0
+    },
+    {
+      "name": "Yahoo Finance AIR.PA",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AIR.PA&region=US&lang=en-US",
+      "ok": true,
+      "recent": 1
+    },
+    {
+      "name": "Yahoo Finance BA",
+      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BA&region=US&lang=en-US",
+      "ok": true,
+      "recent": 13
+    }
+  ],
+  "candidates": [
+    {
+      "id": "20261230-fbc3d633",
+      "title": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-flat-ahead-fed-132411893.html?.tsrc=rss",
+      "publishedAt": "2026-12-30T13:24:11.000Z",
+      "summary": "Investing.com - Futures tracking Canada’s main stock benchmark held flat on Wednesday, pointing to a cautious open on the penultimate trading day of 2026 as sliding crude oil prices and elevated U.S. bond yields offset firmer Wall Street futures ahead of Federal Reserve meeting minutes.",
+      "category": "canada",
+      "paywall": false,
+      "score": 10.15,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-b1e3bd53",
+      "title": "Fed minutes to detail debate over U.S. inflation, longer-term outlook",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-federal-reserve-minutes-december-meeting-us-inflation-outlook/",
+      "publishedAt": "2026-12-30T11:49:41.000Z",
+      "summary": "December projections split between need for 2 or 3 more rate increases by end of next year",
+      "category": "macro",
+      "paywall": true,
+      "score": 9.16,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-bd922133",
+      "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "source": "OilPrice.com",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "summary": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf. At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis…",
+      "category": "macro",
+      "paywall": false,
+      "score": 8.79,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-a92b6708",
+      "title": "U.S. futures point higher ahead of the release of Fed minutes; Treasury yields advance",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/",
+      "publishedAt": "2026-12-30T14:46:56.404Z",
+      "summary": "World shares were mixed Wednesday after another pullback in major technology stocks dragged Wall Street lower.",
+      "category": "macro",
+      "paywall": false,
+      "score": 8.2,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-12f91593",
+      "title": "American Airlines Boeing 737 stranded in Cuba after US military strikes",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
+      "publishedAt": "2026-12-30T04:03:05.000Z",
+      "summary": "An American Airlines Boeing 737-800 has been stranded at an airport in Cuba following US military strikes against… The post American Airlines Boeing 737 stranded in Cuba after US military strikes appeared first on AeroTime.",
+      "category": "aviation",
+      "paywall": false,
+      "score": 7.57,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-4b3c162c",
+      "title": "In Cuba, the U.S. vise grip on Canadian business is on full display",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-cuba-united-states-vise-gripp-canadian-business/",
+      "publishedAt": "2026-12-30T02:28:52.000Z",
+      "summary": "The unravelling of Sherritt has made evident Ottawa’s inability to do much to protect a business targeted by the U.S.",
+      "category": "canada",
+      "paywall": true,
+      "score": 7.39,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-776a29ed",
+      "title": "Tech investors power record year for sports team takeovers",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T11:00:03.000Z",
+      "summary": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+      "category": "deals",
+      "paywall": true,
+      "score": 7.17,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-bed9e85a",
+      "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T12:36:22.000Z",
+      "summary": "Move aims to end years-long source of friction with Washington over S-400 missile system",
+      "category": "turkiye",
+      "paywall": true,
+      "score": 6.66,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-140b2f44",
+      "title": "TSX Closer: Index Rises as Energy Stocks Lead Gains Despite Falling Crude Oil Prices",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-energy-212736071.html?.tsrc=rss",
+      "publishedAt": "2026-12-29T21:27:36.000Z",
+      "summary": "The S&P/TSX Composite Index moved higher on Tuesday, led by gains in energy sector shares even as cr",
+      "category": "canada",
+      "paywall": false,
+      "score": 6.56,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-f0860667",
+      "title": "Canadians travelling to Caribbean could face longer flights as airlines avoid Cuba",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/29/canadians-travelling-to-caribbean-could-face-longer-flights-as-airlines-avoid-cuba/",
+      "publishedAt": "2026-12-30T02:32:13.000Z",
+      "summary": "Canadians jetting to Caribbean destinations should expect longer travel times as airlines avoid Cuban airspace, but travel experts say they’re optimistic tourism to the wider region won’t face significant disruptions.",
+      "category": "canada",
+      "paywall": false,
+      "score": 6.16,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-6a1f7947",
+      "title": "Chewy Is Down 25% From Its January High. What Will It Take to Get Back to $34?",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/chewy-is-down-25-from-its-january-high-what-will-it-take-to-get-back-to-34?ref=yahoofinance&tlnk=yf-261230-8m53pwcr&.tsrc=rss",
+      "publishedAt": "2026-12-30T05:30:51.000Z",
+      "summary": "Key TakeawaysChewy stock is still down 25% from its January high, even after a December jump on a third-quarter beat and a bigger buyback. Weak pet sales at Tractor Supply and General Mills suggest Chewy’s 6.",
+      "category": "him",
+      "paywall": false,
+      "score": 6.07,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-d2e4675b",
+      "title": "Trump Thanks Air India “for Buying Boeing.” Is the 787 Finally Turning Boeing Around?",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/trump-thanks-air-india-for-buying-boeing-is-the-787-finally-turning-boeing-around?ref=yahoofinance&tlnk=yf-261229-83p3xgv4&.tsrc=rss",
+      "publishedAt": "2026-12-29T22:58:17.000Z",
+      "summary": "Key TakeawaysBoeing (BA) received praise from President Donald Trump following Air India’s acquisition of new 787-9 Dreamliners. GE Aerospace (GE) reported 38% commercial engine equipment revenue growth, while Hexcel (HXL) grew third-quarter commercial aerospace sales by 20.",
+      "category": "aviation",
+      "paywall": false,
+      "score": 5.63,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-77bd38ca",
+      "title": "Canada is wasting a free and abundant energy source",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-is-wasting-a-free-and-abundant-energy-source/",
+      "publishedAt": "2026-12-29T23:08:59.000Z",
+      "summary": "Why do we use electricity, or burn oil or gas or coal, to heat our buildings when we could use waste heat?",
+      "category": "canada",
+      "paywall": true,
+      "score": 5.52,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-e6d03028",
+      "title": "Google Confirms Hacker Stole Code From 2 Gemini AI Models",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-confirms-hacker-stole-code-133343202.html?.tsrc=rss",
+      "publishedAt": "2026-12-30T13:33:43.000Z",
+      "summary": "The company found no evidence that the attacker accessed customer or training data.",
+      "category": "him",
+      "paywall": false,
+      "score": 5.5,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-06b5e6a2",
+      "title": "Altında gözler Fed tutanaklarında",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207",
+      "publishedAt": "2026-12-30T05:57:36.000Z",
+      "summary": "ABD'nin Küba'ya düzenlediği hava saldırılarının enflasyonist etkilerine dair endişelerle tahvil getirilerinin yükselmesinin ardından altın fiyatları kayıplarını koruyarak üst üste dördüncü aylık düşüşüne yöneldi.",
+      "category": "macro",
+      "paywall": false,
+      "score": 5.43,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-7a0a6f7c",
+      "title": "FAA orders Boeing 757 wing inspections after multiple reports of cracks",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets",
+      "publishedAt": "2026-12-30T04:10:49.000Z",
+      "summary": "The Federal Aviation Administration (FAA) has ordered inspections of certain Boeing 757-200 airliners after receiving 13 reports of… The post FAA orders Boeing 757 wing inspections after multiple reports of cracks appeared first on AeroTime.",
+      "category": "aviation",
+      "paywall": false,
+      "score": 5.24,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-a65121eb",
+      "title": "Trump tracker: the latest data on US tariffs, trade and economy",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T13:50:52.000Z",
+      "summary": "Follow the latest impact of tariffs amid the president’s ongoing trade war",
+      "category": "macro",
+      "paywall": true,
+      "score": 5.1,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-0a0a4d30",
+      "title": "PAL Airlines pilots ratify collective agreement reached with airline this month",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month/",
+      "publishedAt": "2026-12-30T14:02:08.000Z",
+      "summary": "The union for more than 200 pilots at Newfoundland-based PAL Airlines says members have ratified the collective agreement reached earlier this month.",
+      "category": "aviation",
+      "paywall": false,
+      "score": 4.87,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-2c977719",
+      "title": "George Soros gives Open Society Foundations control of family office",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T14:00:03.000Z",
+      "summary": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+      "category": "general",
+      "paywall": true,
+      "score": 0.97,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20261230-1d4e29c2",
+      "title": "Wall Street’s elite investment banks leave rivals in the dust",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T14:00:03.000Z",
+      "summary": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
+      "category": "general",
+      "paywall": true,
+      "score": 0.97,
+      "possibleFollowUps": []
+    }
+  ]
+}
