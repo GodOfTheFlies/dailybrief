@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-30T15:04:40.729Z",
+  "items": [
+    {
+      "id": "20261207-13a07d8c",
+      "title": "Bank of Canada'dan üst üste ikinci artış bekleniyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/07/bank-of-canada-widely-expected-to-hike-key-rate-for-2nd-time-in-a-row-this-week/",
+      "publishedAt": "2026-12-07T21:30:25.623Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Piyasada, bankanın bu hafta politika faizini yeniden artıracağı görüşü yaygın.",
+      "meaning": "Değişken faizli mortgage ve kredi maliyetleri yükselebilir."
+    },
+    {
+      "id": "20261207-3e8248e6",
+      "title": "Tesla ve SpaceX birleşme görüşmelerini bitirdi",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "İki Musk şirketi arasındaki birleşme görüşmeleri sonlandırıldı.",
+      "meaning": "Tesla hissesindeki birleşme beklentisi geri çekilebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261207-6de2da7f",
+      "title": "Türkiye'de dezenflasyon yüzde 30'da takıldı",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUVhjV1NMX3h5S2JFSDhlb1JyUjRpYjF1QTMtOS1abEI4TV9YNVEwUndWaklLNjA4V2tjSm1yUk90djA2djlHLTU0VGpyQlRiWmlxQTJpMXdFSzU5ZWMzcGZFdldmV2lEVDEwZmxYTExFMzlaLVdKZE5kQmUwWk5pc1llbGt5dmdzLXlFWXNhTlRJZlB4bmc?oc=5",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Gıda fiyatlarının yeniden hızlanmasıyla enflasyondaki düşüş durdu.",
+      "meaning": "TCMB'nin bu haftaki toplantıda temkinli kalma olasılığını artırabilir.",
+      "followUpOf": "20261203-9bf14977",
+      "dateOnly": true
+    },
+    {
+      "id": "20261207-15f57da9",
+      "title": "TSX üç haftanın zirvesinden geriledi",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDZlaGpfQmR6OWR5cjdpbnZQN1JHcGdOZkZPdm93ckhQb1BhV2N0eTkybTlwc1NCaXo2VThHV2d6bVpvQ1pfck9OSGVNQ0JPbG9zRG1Ycl9tLUtzWVQ0b3I2dDhVMnYyMXFCUDJJczQ0Ny14VzQ4NDhWaTlRSy1QVnQyd19YRzBBQWU3Nkg2ZEpJZ1psdElsMWRtdEhDWWRpS1Y0QkNqYmpPQQ?oc=5",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Teknoloji ve altın madenciliği hisseleri endeksi aşağı çekti.",
+      "meaning": "Faiz kararı öncesinde yatırımcıların kâr aldığına işaret edebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261207-4f40023b",
+      "title": "Carney, Brezilya veya Mercosur ile ticaret anlaşmasına açık",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUoxUnpOV0pTS2Fnekc4NTFrdkJMNThGRVBZRzBjMUJiQXc3QTdweEE1UlFrVlIwV0RZU3FyWlpMOFFHQUhaZnpUN0FMRGxzb2I3VHFWUGVudkU1MnZRcHdQazl4enprbFJsV2FmYXNkQlBCb2U0d1FwXzBzRGlrcGJkZEw2MS12QVhNZlNhVlZGYWI0R1BscGhIbVVZWkF3Y3pBTlpWMjY4WFBraXlidlQwVEJUQXM4RC1FRG5jczhWZUpPS0E?oc=5",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Başbakan, Kanada'nın iki seçeneğe de ilgi duyduğunu söyledi.",
+      "meaning": "İhracat pazarlarını çeşitlendirme çabası hızlanabilir.",
+      "followUpOf": "20261205-0bb79971",
+      "dateOnly": true
+    },
+    {
+      "id": "20261207-e07ef7da",
+      "title": "Türkiye havalimanlarında yolcu sayısı 234,7 milyona ulaştı",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXhUTmdzc1BEWGlBQ1ZNZFJwOU9RLVJ6V2tqekhocEEySEc5Um90cGl5WUhOa21SMWxySHhtblR0NXV4aHdTYnVnTW1vdExSMnNLa1MtdVd6dHp1V2U5cHJTbUNTZDdtWXdLdGdUVVJha0plcG1KZXJNOVFfLXpMclJNQ1FEV2lqZ2o4ZWFudXoxNmxZUVpFVG1tZGIxTFdiN3Zua1kwWmVGSDRTWlJvam9ESmswUVpDME5BblJn?oc=5",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Rakam ocak-kasım dönemini kapsıyor.",
+      "meaning": "Güçlü trafik THY, Pegasus ve havalimanı işletmecileri için olumlu bir gösterge olabilir.",
+      "dateOnly": true
+    }
+  ]
+}

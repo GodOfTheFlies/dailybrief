@@ -29,15 +29,9 @@ jobs:
         with: { node-version: 24, cache: npm }
       - if: steps.gate.outputs.run == 'true'
         run: npm ci
-      # Biri çökerse diğerinin verisi yine yayınlansın; hata en sonda bildirilir.
-      - id: news
-        if: steps.gate.outputs.run == 'true'
-        continue-on-error: true
+      # McGill ilanları burada taranmaz: Workday bu sunucuları 429 ile reddediyor. Tarama scripts/mac ile yapılır.
+      - if: steps.gate.outputs.run == 'true'
         run: npm run fetch:news
-      - id: jobs
-        if: steps.gate.outputs.run == 'true'
-        continue-on-error: true
-        run: npm run fetch:jobs
       - if: steps.gate.outputs.run == 'true'
         run: npm run validate
       - if: steps.gate.outputs.run == 'true'
@@ -46,12 +40,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/inbox data/jobs.json data/seen-jobs.json
+          git add data/inbox
           if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
           git commit -m "Günlük veri: $(TZ=America/Toronto date +%F)"
           git pull --rebase origin main
           git push origin HEAD:main
           # GITHUB_TOKEN ile atılan push yayın workflow'unu tetiklemez.
           gh workflow run deploy.yml --ref main
-      - if: steps.news.outcome == 'failure' || steps.jobs.outcome == 'failure'
-        run: echo "::error::Scriptlerden biri başarısız oldu" && exit 1

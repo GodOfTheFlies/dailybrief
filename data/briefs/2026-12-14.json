@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-30T15:04:41.879Z",
+  "items": [
+    {
+      "id": "20261214-8cebfdd4",
+      "title": "Enflasyon yüzde 2,4'e indi, Bank of Canada durabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/inflation-falls-sharply-to-24-in-november-thanks-to-lower-gas-prices/",
+      "publishedAt": "2026-12-14T20:19:38.943Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yıllık enflasyon kasımda benzin fiyatlarının etkisiyle yüzde 2,4'e indi. Bankanın faizi sabit tutabileceği konuşuluyor.",
+      "meaning": "Artışlara ara verilmesi konut ve perakendeyi rahatlatabilir.",
+      "followUpOf": "20261209-5121fb94"
+    },
+    {
+      "id": "20261214-6587b91e",
+      "title": "Trump: Türkiye'ye F-35 satışı görüşülüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-14T23:13:48.000Z",
+      "category": "turkiye",
+      "paywall": true,
+      "summary": "ABD Başkanı, G20'de Erdoğan'la görüştükten sonra Ankara'nın S-400'lerden vazgeçeceğini söyledi.",
+      "meaning": "Anlaşma savunma iş birliğini canlandırabilir ve Türkiye'nin risk primini düşürebilir."
+    },
+    {
+      "id": "20261214-eeaccd4b",
+      "title": "Kanada imalat satışları ekimde rekor kırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/statistics-canada-says-manufacturing-sales-hit-record-high-in-october/",
+      "publishedAt": "2026-12-14T16:39:17.274Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Satışlar ekimde yüzde 2 artarak 82,3 milyar dolara çıktı.",
+      "meaning": "Fiyat artışlarının payı yüksek olabilir; hacim verisi ayrıca izlenmeli."
+    },
+    {
+      "id": "20261214-23001ccc",
+      "title": "Melrose, alıcılarından daha fazlasını isteyebilir",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-14T17:28:42.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Şirket, serbest nakit akışının 2029'a kadar dört katına çıkıp 600 milyon sterline ulaşmasını bekliyor.",
+      "meaning": "Bu öngörü, yönetimin daha yüksek teklif istemesine dayanak olabilir.",
+      "followUpOf": "20261209-621e6c92"
+    },
+    {
+      "id": "20261214-d1a483f1",
+      "title": "ABD ve Vietnam, Boeing alımını içeren anlaşmayı imzaladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/",
+      "publishedAt": "2026-12-15T01:35:55.918Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Anlaşma, ABD mallarına uygulanan vergilerin neredeyse tamamını kaldırıyor.",
+      "meaning": "Boeing'in sipariş defterine katkı sağlayabilir.",
+      "followUpOf": "20261213-06a312d7"
+    },
+    {
+      "id": "20261214-a4aa9c07",
+      "title": "Birleşik Krallık yeşil jet yakıtı kurallarını gevşetti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-14T18:06:22.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Değişiklik havayollarının lobi çalışmaları sonrası geldi. Hükümet 2030 için yüzde 10 hedefini koruduğunu söylüyor.",
+      "meaning": "Sürdürülebilir yakıt üreticilerinin talep beklentisi zayıflayabilir."
+    },
+    {
+      "id": "20261214-71b98db0",
+      "title": "Iosco'dan özel sermayeye denetim uyarısı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-14T07:00:08.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Kuruluş, satın alma fonlarının denetçilerin işine karışmaması gerektiğini belirtti.",
+      "meaning": "Muhasebe şirketi satın almalarında kurallar sıkılaşabilir."
+    }
+  ]
+}

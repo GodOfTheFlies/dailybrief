@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-30T15:04:41.541Z",
+  "items": [
+    {
+      "id": "20261212-0bb4136f",
+      "title": "Kanada ve Hindistan ticaret anlaşmasına vardı",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXpqdHJhUU81MVIxNXNFNHdlQ0FSSFBVc0hQTmNOZVBpTHA1d0NFV2h3R3lrcDFuRExLdWoxcHpndU5Lc0tJWTJtZ1B4V2RtbHFHNWFPTEVrc1BkLU9WT2lqQ1ViS0RsWDRSN09HX21scFlyRUhTMTVxVkVhRUFjZzJqS0N4Vi1xbG1pa3BQNlVrZVNpbHJJYzVJUjE?oc=5",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Anlaşma, iki ülke ticaretinin yüzde 95'inden fazlasında vergileri düşürüyor veya kaldırıyor.",
+      "meaning": "Tarım ve enerji ihracatçıları ABD dışında önemli bir pazara daha kolay erişebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261212-53600162",
+      "title": "ABD borsaları toparlandı",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1NlAzQWwwMER1T2Z6VEZvaTNCX1VkZ0JmbGhaOFhfdEM1SzNXMjNaOHhnZEIzeEE5M3BIM3d2eGZxZjRTSUhDUzNFUG1QbHVRVTJEd3B4SmhMNVA5bXVCYXZWdk0wOUk?oc=5",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Teknoloji satışlarının durması ve petroldeki düşüş endeksleri destekledi.",
+      "meaning": "Rahatlama kalıcı olmayabilir; faiz ve yapay zekâ kaygıları sürüyor.",
+      "followUpOf": "20261210-7959044a",
+      "dateOnly": true
+    },
+    {
+      "id": "20261212-415a5ebc",
+      "title": "Virgin Atlantic de veri sızıntısından etkilendi",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-12T13:58:48.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Sızıntının kaynağı, Ryanair ve Jet2'yi de vuran havacılık ödeme şirketi Apexx'e yönelik saldırı.",
+      "meaning": "Ortak tedarikçilere bağımlılık daha fazla havayolunu etkileyebilir.",
+      "followUpOf": "20261211-d5eba42f"
+    },
+    {
+      "id": "20261212-1934e23c",
+      "title": "Coatue'de üst düzey ayrılık",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-12T11:00:08.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Blackstone'da yaklaşık otuz yıl çalıştıktan sonra gelen Peter Wallace, 100 milyar dolarlık hedge fondan ayrıldı.",
+      "meaning": "Fonun özel yatırım stratejisinde değişiklik gündeme gelebilir."
+    },
+    {
+      "id": "20261212-5f38351d",
+      "title": "G20'de ABD-Meksika anlaşması beklenmiyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Washington vergi baskısını artırırken iki ülkenin zirvede anlaşması zor görünüyor.",
+      "meaning": "Kuzey Amerika ticaret düzenindeki belirsizlik Kanada'yı da etkileyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261212-7feb65b8",
+      "title": "Yapay zekâ talebi bilgisayar fiyatlarını rekor hızda artırdı",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeVRrNlJkcFFFUEw1MzhvdW05QjZnMTBrUFZ0dGxqR2JBbVlTdl81MmtrTHV6MDdXTWU1N0p1dk81YUdCMW9oS1BBcmMwVjRTWm0zS1V6dWswWm5ueWVDM2tLY2l2OXVoS0V5MGdGendlU2NrLXFXTUNJRVNzOERvQ2o0NWM?oc=5",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "FT, bilgisayar fiyatlarındaki rekor artışı yapay zekâ patlamasına bağlıyor.",
+      "meaning": "Şirketlerin donanım bütçeleri ve mal enflasyonu üzerinde baskı oluşabilir.",
+      "dateOnly": true
+    }
+  ]
+}

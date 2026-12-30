@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-30T15:04:42.810Z",
+  "items": [
+    {
+      "id": "20261219-4ec9550f",
+      "title": "BofA: Airbus için asıl önemli yıl 2027",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-2027-really-matters-airbus-231032847.html?.tsrc=rss",
+      "publishedAt": "2026-12-19T23:10:32.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Banka, A320 ve A350 üretimi artacağı için 2027'nin yıl sonu teslimat yarışından daha önemli olduğunu düşünüyor.",
+      "meaning": "Tedarik zinciri artışı kaldırabilirse nakit akışı güçlenebilir."
+    },
+    {
+      "id": "20261219-301130fd",
+      "title": "Diehl ailesi TK Elevator yarışına katıldı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-19T09:35:09.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Sanayi grubu, küresel özel sermaye şirketlerinin de ilgilendiği işlemle faaliyetlerini çeşitlendirmek istiyor.",
+      "meaning": "Stratejik bir alıcı, fonlarla fiyat rekabetini artırabilir."
+    },
+    {
+      "id": "20261219-931c9f68",
+      "title": "Macquarie, KCom'u kreditörlere bıraktı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+      "publishedAt": "2026-12-19T05:00:40.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Karar, 500 milyon sterlinlik değer düşüşünün ardından geldi. İngiliz genişbant sektörü rekabet ve yüksek borçlanma maliyetiyle uğraşıyor.",
+      "meaning": "Yüksek faizin borçlu altyapı yatırımlarını zorladığını gösterebilir."
+    },
+    {
+      "id": "20261219-195502f1",
+      "title": "Şili, Los Bronces bakır madenini durdurdu",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yetkililer, Anglo American'ın madeninde çevre hasarını gerekçe gösterdi.",
+      "meaning": "Bakır arzı daralabilir ve fiyatlar destek bulabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261219-ed8173af",
+      "title": "Globe 250: Kanada'nın büyük hisseleri",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-globe-250-top-stocks-in-canada-2026/",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Globe and Mail, ülkenin en büyük hisselerine dair yıllık rehberini yayımladı.",
+      "meaning": "Yıl sonu portföy değerlendirmesi için veri kaynağı olabilir."
+    }
+  ]
+}

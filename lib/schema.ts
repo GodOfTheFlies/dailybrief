@@ -29,6 +29,8 @@ export const briefSchema = z.strictObject({
     id: storyId, title: text.max(200), source: text, url, publishedAt: iso, category, paywall: z.boolean(),
     summary: text.max(700), meaning: text.max(600),
     followUpOf: storyId.optional(),
+    /** Kaynak yalnız günü veriyorsa true: arayüz saati göstermez. */
+    dateOnly: z.literal(true).optional(),
   })).min(1).max(20),
 });
 

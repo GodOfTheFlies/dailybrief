@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-30T15:04:42.259Z",
+  "items": [
+    {
+      "id": "20261216-5c4d5ace",
+      "title": "Bombardier çalışanları beş yıllık sözleşmeyi onayladı",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/bombardier-workers-approve-five-year-labor-deal",
+      "publishedAt": "2026-12-16T21:17:45.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Montréal'deki işçilerin onayıyla grev ihtimali ortadan kalktı.",
+      "meaning": "Üretim riski azalırken işçilik maliyetleri artabilir."
+    },
+    {
+      "id": "20261216-52e7c499",
+      "title": "RBC: Kanada konut piyasasında geniş çaplı gerileme",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/16/higher-interest-rates-keeping-canadas-housing-market-cool-rbc-report/",
+      "publishedAt": "2026-12-16T19:58:20.510Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Rapora göre kasımdaki zayıflık ülke geneline yayıldı.",
+      "meaning": "Mortgage hacmi ve ev eşyası satışları olumsuz etkilenebilir.",
+      "followUpOf": "20261215-c3751708"
+    },
+    {
+      "id": "20261216-da9bee6c",
+      "title": "Petrol yüzde 3 yükseldi",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD stoklarındaki beklenmedik düşüş ve Orta Doğu'daki tanker saldırıları fiyatları artırdı.",
+      "meaning": "Enerji hisselerini desteklerken enflasyon kaygısını artırabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261216-f8f422de",
+      "title": "Türkiye, \"Made in Europe\" kurallarına misilleme uyarısı yaptı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8e56e6db-2f32-4ba7-ae63-ffeb0b027232?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-16T12:55:09.000Z",
+      "category": "turkiye",
+      "paywall": true,
+      "summary": "Erdoğan, AB planlarının Türk sanayisine ağır zarar vereceği kaygısını Merz ve Macron'a iletti.",
+      "meaning": "AB'ye satış yapan otomotiv ve beyaz eşya şirketleri risk altında kalabilir."
+    },
+    {
+      "id": "20261216-7fab8bfa",
+      "title": "Kanada petrol ve gazında satın almalar arttı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "2026'daki artışı yüksek petrol fiyatı, yeni federal politikalar ve Shell'in büyük bir satın alması yönlendirdi. Uygun hedef sayısı ise azalıyor.",
+      "meaning": "Kalan orta ölçekli üreticiler daha yüksek değerlemelerle alıcı bulabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261216-415aae39",
+      "title": "Fed yetkilisi yapay zekâ patlamasının risklerine dikkat çekti",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDVFdEllVHljdS11YnZlb2lLSXg1RXhxRXZNV2RjeXFXWnJkeVFsemJWSUtfVGVvdDhjVXVkdm5pVzE1VmRsdkx3b3lpWl9WN1BMcG11VHY5NHF6NWQtT2ttdWNkMTNyQjVmRHQwbndnMURiZnBKN0FkY0ZEYmhyNl8yQVE?oc=5",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Üst düzey yetkili, patlamanın finansal istikrarı tehdit edebileceğini söyledi.",
+      "meaning": "Yapay zekâ yatırımlarının borçla finansmanı daha yakından izlenebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261216-56fd62c2",
+      "title": "Heathrow yolcu ücretlerini artırabilecek",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bf4fa491-4847-4cec-ae28-11639b5f7e8a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-16T07:53:23.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Düzenleyici, 6,6 milyar sterlinlik yatırım için yolcu başına ortalama 29,32 sterline izin verdi. Havalimanı 33,26 sterlin istemişti.",
+      "meaning": "Londra uçuşlarında bilet fiyatlarına yansıyabilir."
+    }
+  ]
+}

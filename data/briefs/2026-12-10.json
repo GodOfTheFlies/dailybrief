@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-30T15:04:41.206Z",
+  "items": [
+    {
+      "id": "20261210-7959044a",
+      "title": "Wall Street yüzde 3 civarında düştü",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yapay zekâ kaygıları teknoloji hisselerini sarstı. Piyasa yeni faiz artışları da bekliyor.",
+      "meaning": "Yüksek çarpanlı teknoloji hisselerinde oynaklık sürebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261210-4dbd6c50",
+      "title": "TCMB faizi yüzde 36'da tuttu",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5b769513-b0a4-4387-b503-06bbbc72d516?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-10T13:21:33.000Z",
+      "category": "turkiye",
+      "paywall": true,
+      "summary": "Karar, rezervlerdeki düşüşün ardından geldi ve indirim döngüsündeki üçüncü duraklama oldu.",
+      "meaning": "İndirimlerin yeniden başlaması rezervlerin toparlanmasına bağlı olabilir.",
+      "followUpOf": "20261207-6de2da7f"
+    },
+    {
+      "id": "20261210-6950e4ab",
+      "title": "Kanada, Airbus'tan daha uzun bir A220 istiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet/",
+      "publishedAt": "2026-12-10T21:00:03.535Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Sanayi Bakanı Mélanie Joly, konuyu Airbus'la defalarca görüştüklerini söyledi. Uçağın önemli bir müşterisi ise mali zorluk yaşıyor.",
+      "meaning": "Karar çıkarsa Québec havacılık tedarik zincirine uzun vadeli iş sağlayabilir."
+    },
+    {
+      "id": "20261210-c3fd6732",
+      "title": "ABD enflasyonu kasımda yüksek kaldı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/10/us-inflation-stayed-high-last-month-even-as-gas-prices-fell-presenting-a-challenge-for-fed/",
+      "publishedAt": "2026-12-10T14:00:12.169Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Benzin fiyatları düşmesine rağmen enflasyon Fed için sorun olmayı sürdürüyor.",
+      "meaning": "Fed'in yeni faiz artışlarına gitme olasılığını güçlendirebilir."
+    },
+    {
+      "id": "20261210-9679ea23",
+      "title": "Dollarama 5 dolarlık fiyat tavanını koruyacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/retailer-dollarama-reports-third-quarter-profit-and-sales-up-from-year-ago/",
+      "publishedAt": "2026-12-10T18:16:35.797Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "CEO, enflasyon maliyetleri artırsa da tavanın değişmeyeceğini söyledi.",
+      "meaning": "Müşteri trafiğini koruyabilir, ama brüt marjı baskılayabilir."
+    },
+    {
+      "id": "20261210-f01577fd",
+      "title": "Google, Québec veri merkezleri için daha yüksek elektrik bedeli önerdi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/10/analyst-for-google-says-hydro-quebecs-proposed-rate-hike-is-unfair-to-data-centres/",
+      "publishedAt": "2026-12-10T20:41:01.107Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Şirket daha fazla ödemeyi teklif etti. Önerilen tarife artışı geçerse Québec'ten ayrılma ihtimalini de dışlamadı.",
+      "meaning": "Enerjiye erişimin yapay zekâ yatırımlarında belirleyici kısıt haline geldiğini gösterebilir."
+    }
+  ]
+}

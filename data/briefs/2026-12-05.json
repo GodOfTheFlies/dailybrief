@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-30T15:04:40.487Z",
+  "items": [
+    {
+      "id": "20261205-6b88aad7",
+      "title": "Haftanın gündemi: Fed kararı ve enflasyon",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Fed bu hafta faiz politikasını güncelliyor. Enflasyon ve konut satışı verileri de aynı hafta geliyor.",
+      "meaning": "Karar ve veriler tahvil getirilerinde sert hareketlere yol açabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261205-b2cd0155",
+      "title": "BofA 2027 altın ve gümüş tahminlerini düşürdü",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHdTX184RGFoMV9lWGNxeUVwMnN1aXZTTlhwTG5qX21hUVlpUmt5RzJSWnBUSTM5NmJEM0JkSzZGVGhnRnV6V1hDOXIxM0kwYk5SZVVucVlfSEZEcWV4dzMwc29HelFRb3dfWDRTQ0pic3BDaWluQWRmdWt0S3JndldDaUxpTnJ4?oc=5",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Banka, 2027 için altın ve gümüş fiyat beklentilerini aşağı çekti.",
+      "meaning": "TSX'te ağırlığı yüksek altın madencileri için olumsuz olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261205-939cce27",
+      "title": "Kanada'da eyaletler arası ticarette ilerleme",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/05/canada-trade-leaders-making-headway-on-movement-of-goods-services-and-workers/",
+      "publishedAt": "2026-12-05T13:12:24.433Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yetkililer mal, hizmet ve çalışanların dolaşımı konusunda yol kat edildiğini bildirdi.",
+      "meaning": "İç ticaret engelleri azalırsa ABD'ye bağımlılığın etkisi bir ölçüde hafifleyebilir."
+    },
+    {
+      "id": "20261205-0bb79971",
+      "title": "Lula Mercosur kurallarından ayrılıyor",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcTItZlBSeUhjZ0JQUEdfbjBxT2N0RjRMN1l5QUZ3NWtTdFJMYUtLbi0tYnI2M2ptQWxUdkRKYVNMVnEzNlZ1VE5LUjJGWlExOFRodk90b2RTS0ttVE83OW5Nb0VsZVlKeUcwczBfVmNYRFZtZGRmRXRielpqS1Z0WlFrb1YyYXVWd3ZPS0pJM192R3dGbF92eGNEcFl3SGhhWGxPNGR3eXRkTm8zTDR0ZnJHZEJlS0RVWVFOd2l6Y3VjVU0yb1MwQmdfU3c?oc=5",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Brezilya lideri, Güney Amerika ticaret bloğunun çözülmekte olduğu uyarısını yaptı.",
+      "meaning": "Kanada ile Brezilya arasında ikili bir anlaşmanın yolunu açabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261205-6427abc1",
+      "title": "Dünya Ekonomik Forumu Lagarde'a başkanlık önerdi",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUJaMnBFM2pNd2t4d2xQZjRhbGdWZUR4ZGtMeU1mcTNJNHQwUlZHN2czSFV4ZjFCTmFfeWdRbkJ6Vzg3OHBwbzh2RDNBREFoN3laQlcycS1UUEVPTDVld014eVN5TDRBYjhKTXhhTGktMFpINDFDX2pFYllvR2JQc3djQnpQS0tEWm5nWXlkcHAwQzl0VS1pME1VWjBCZlBkR21VOXYycmhEVzZkcHdsRVZQSkY?oc=5",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Teklif, Lagarde'ın gelecek yıl Avrupa Merkez Bankası'ndan ayrılmasından sonrası için.",
+      "meaning": "ECB'de halef tartışması, faiz yolu beklentilerini etkileyebilir.",
+      "dateOnly": true
+    }
+  ]
+}

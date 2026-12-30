@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-30T15:04:40.608Z",
+  "items": [
+    {
+      "id": "20261206-7d83b148",
+      "title": "Fed'den faiz artışı bekleniyor",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXVieWU2cnA5YkdKbFJrT3Y5UUJ3UDVSckQ5b1RQc2VxMUpJdWJ1UlhuNl92NGtTUGhLNkoyQXhRczBfSXJWXzFmVmY1U2FxRy1IY29SLVdEdmRPZk8xVDFSU1ZCWU5iMGp6ZDd5b0NldFM3d1pHcXFtVl9ZMklsaXdKT2pHYUQ3YXNOXzZTbWc?oc=5",
+      "publishedAt": "2026-12-06T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yüksek enflasyon nedeniyle Fed'in bu hafta faizi artırması bekleniyor.",
+      "meaning": "Artış büyük ölçüde fiyatlanmış olabilir; asıl etkiyi gelecek adımlara dair mesaj yaratabilir.",
+      "followUpOf": "20261205-6b88aad7",
+      "dateOnly": true
+    },
+    {
+      "id": "20261206-eadd02bf",
+      "title": "Haftanın bilançoları: Lululemon, Adobe, Costco",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/06/the-week-ahead-earnings-from-lululemon-adobe-costco/",
+      "publishedAt": "2026-12-06T11:00:04.200Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Lululemon, Adobe ve Costco bu hafta sonuç açıklayacak.",
+      "meaning": "Lululemon ve Costco sonuçları, tüketici harcamasının iki ucuna dair ipucu verebilir."
+    },
+    {
+      "id": "20261206-27ec12b6",
+      "title": "ABD borsaları gece seansına başladı",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjBacDU5bW1lNGh3MTM3aVhBcUl6dHJycjNEMUtJa3lYNV9zZmp2YmVQQjZjVGlra3hidEdTYXZ1enpzNGQ3emtnb3hXVXF0T2lXT0lVb09SSUIybXhscnVYT3A4cFhkSUpoWmgtVGYtVzVDVUMtMTF3UlN1SWdjR1dBQzJ4WW92d3RsYnZvWEdsMEs4MDliUjNJZGtyUUVk?oc=5",
+      "publishedAt": "2026-12-06T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD hisse piyasaları gece boyunca işlem yapılan yeni döneme geçti.",
+      "meaning": "Haberlere tepki hızlanabilir, ama düşük likidite nedeniyle gece fiyatları oynak olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261206-2d5d02bb",
+      "title": "Husiler Riyad'da bir gökdeleni vurdu",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
+      "publishedAt": "2026-12-06T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "İran destekli Husilerin saldırısı, bölgesel gerilimin yükseldiği bir dönemde geldi.",
+      "meaning": "Petrol fiyatındaki risk primi artabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261206-4fba2127",
+      "title": "B.C. Başbakanı, 338. madde vergilerinin kaldırılmasını istiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/06/were-frustrated-bcs-new-premier-wants-section-338-tariffs-gone-in-any-new-us-deal/",
+      "publishedAt": "2026-12-06T19:12:41.190Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Eyaletin yeni başbakanı, ABD ile yapılacak yeni anlaşmada bu vergilerin yer almamasını istedi.",
+      "meaning": "Eyaletlerin talepleri Ottawa'nın pazarlık alanını daraltabilir."
+    }
+  ]
+}

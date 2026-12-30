@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-30T15:04:40.876Z",
+  "items": [
+    {
+      "id": "20261208-4d451203",
+      "title": "Havayollarının yakıt faturası 2027'de rekor 440 milyar dolar olacak",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-08T11:23:59.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "İran krizi nedeniyle sektörün toplam kârının gelecek yıl üçte birden fazla düşerek 14 milyar dolara inmesi bekleniyor.",
+      "meaning": "Bilançosu zayıf havayollarında kapasite kesintileri ve finansman sıkıntısı görülebilir."
+    },
+    {
+      "id": "20261208-e404fd25",
+      "title": "ABD emeklilik fonlarını özel sermayeye açtı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-08T16:26:39.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Nihai kurallar sektör için önemli bir kazanım, ancak baştaki beklentilerin gerisinde kaldı.",
+      "meaning": "Büyük özel sermaye ve özel kredi yöneticilerine uzun vadeli yeni bir kaynak açılabilir."
+    },
+    {
+      "id": "20261208-55826cfe",
+      "title": "Lululemon'un kârı düştü, ayakkabıdan çıkıyor",
+      "source": "Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeE1xaE9JSW5BMWFVTHVIcUFRNVVYSG0wZE5lWEJ6bmRIYkhaR0lBWkJYTmZWMEQ4V0h3TnhCSV9jbHhJd3VlS0xUaExPS2FQcjVJTGk1VUs4eXBDbk10YzI1SDdFVC1hZnZDbVpicWxVSm9STC11SWoxSzdsOGloblZEaGRucXlaN0h2ck83Yk0?oc=5",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Yeni CEO, yapılacak çok iş olduğunu söyledi. Marka ayakkabı kategorisini bırakıyor.",
+      "meaning": "Ana ürünlere odaklanmak marjı koruyabilir, ama toparlanma zaman alabilir.",
+      "followUpOf": "20261206-eadd02bf",
+      "dateOnly": true
+    },
+    {
+      "id": "20261208-39b537f5",
+      "title": "Kanada'nın ticaret fazlası ekimde daraldı",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdldPVmgtQlhVVlBWOFdjS1NMU0dVbkpUX1B2OWN3cktUckdxTjNhYVN4NzRJbUxGb1REYTkyUDd1VWpvWXhfb1FIdk5YQjRGMDNocEJ2Ymt6a1FCMkpyc0pLcE9RdWdjTzNSUGw2em1tVmhaNWRwaGk2RVZLZDJ3SnJGbHBnbzBkX0xkZVVRNWtSLU4zVzRBTVFqb3hQMjdhY3l3SjJhclV4YnpqSkhQYm5XTUJtQQ?oc=5",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Fazla, enerji fiyatlarının desteğiyle yine de güçlü kaldı.",
+      "meaning": "Enerji fiyatları gevşerse fazlanın hızla küçülmesi mümkün olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261208-36d2ee8d",
+      "title": "AB, uçuşlara yeni karbon ücretinden vazgeçiyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/61379ecf-4eb8-4dd2-9ee3-a83794215978?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-08T12:12:55.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "AB'den kalkan uçuşlara emisyon ücreti getirecek plana havayolları ve birçok üye ülke karşı çıkmıştı.",
+      "meaning": "Avrupa çıkışlı uzun mesafe uçuşlarda maliyet baskısı azalabilir."
+    },
+    {
+      "id": "20261208-c0d9b37b",
+      "title": "Kanada'da kiralık konut boşluk oranı yüzde 4,2'ye çıktı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/08/rent-growth-slows-in-2026-as-national-vacancy-rate-hits-42-cmhc/",
+      "publishedAt": "2026-12-08T18:35:53.422Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "CMHC'ye göre oran yaklaşık otuz yılın en yüksek düzeyinde. Kira artışı da bu yıl yavaşladı.",
+      "meaning": "Konut kaynaklı enflasyon daha da hafifleyebilir."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T15:04:44.354Z",
+  "items": [
+    {
+      "id": "20261229-fae8890f",
+      "title": "Google: İki yapay zekâ modelinin kodu çalındı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-google-data-breach-two-gemini-ai-models/",
+      "publishedAt": "2026-12-29T15:11:38.000Z",
+      "category": "him",
+      "paywall": true,
+      "summary": "Olay, büyük bir Silikon Vadisi şirketinin açıkladığı ilk yapay zekâ teknolojisi hırsızlığı.",
+      "meaning": "Alphabet için rekabet ve düzenleme riski artabilir."
+    },
+    {
+      "id": "20261229-6b640339",
+      "title": "Porter'ın pilot anlaşması maliyeti zorlayabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/29/porter-pilots-deal-may-strain-airlines-finances-as-it-looks-to-lock-in-growth/",
+      "publishedAt": "2026-12-29T14:06:27.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Havayolunun pilotlarla yaptığı ilk geçici sözleşme, çalışanları tutmaya yardım ederken mali yapıya yük getirebilir.",
+      "meaning": "Büyüme planı sürerken Porter'ın finansman ihtiyacı artabilir.",
+      "followUpOf": "20261211-d005423c"
+    },
+    {
+      "id": "20261229-475e0ab4",
+      "title": "Çin'in misillemesinde Boeing risk altında",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/forget-nvidia-boeing-has-more-to-lose-from-chinas-answer-to-the-chip-law?ref=yahoofinance&tlnk=yf-261229-58f9vpqj&.tsrc=rss",
+      "publishedAt": "2026-12-29T18:36:21.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Haber, Xiamen Airlines'ın 50 adetlik 737-8 siparişi nedeniyle Boeing'in Nvidia'dan daha açık olduğunu savunuyor.",
+      "meaning": "Çin teslimatları gecikirse nakit akışı etkilenebilir.",
+      "followUpOf": "20261227-ca4816fa"
+    },
+    {
+      "id": "20261229-140b2f44",
+      "title": "TSX enerji hisseleriyle yükseldi",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-rises-energy-212736071.html?.tsrc=rss",
+      "publishedAt": "2026-12-29T21:27:36.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Endeks, ham petrol fiyatı düşerken bile enerji hisselerinin desteğiyle arttı.",
+      "meaning": "Yatırımcılar petrol fiyatından çok şirket kazançlarına bakıyor olabilir."
+    },
+    {
+      "id": "20261229-bf7cda47",
+      "title": "Avrupa halka arzları 2026'da küçüldü",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-29T05:00:12.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Jeopolitik oynaklık ile yazılım ve savunma sektörlerindeki çalkantı nedeniyle birçok şirket planını değiştirdi.",
+      "meaning": "Bekleyen şirketler 2027'de özel sermayeye satışı tercih edebilir."
+    },
+    {
+      "id": "20261229-a25ccc2d",
+      "title": "Havayolları motor bakımını kendi bünyesine alıyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-29T14:14:09.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Ryanair ve IndiGo gibi şirketler, büyük tedarikçilerle aralarındaki sınırları yeniden çizmeye çalışıyor.",
+      "meaning": "Motor üreticilerinin yüksek marjlı bakım gelirleri baskı altına girebilir."
+    },
+    {
+      "id": "20261229-85289bdf",
+      "title": "HOOPP Danimarka'yla vergi davasında uzlaştı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-hoopp-healthcare-of-ontario-pension-plan-denmark-settlement/",
+      "publishedAt": "2026-12-29T21:02:28.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Ontario emeklilik fonu 330 milyon dolar ödemeyi kabul etti. Dava 2019'da başlamıştı.",
+      "meaning": "Ödeme fon için yönetilebilir olabilir, ama diğer fonlara yönelik benzer davalar gündeme gelebilir."
+    }
+  ]
+}

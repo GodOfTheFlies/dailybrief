@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Story } from "@/lib/schema";
-import { stamp } from "@/lib/format";
+import { shortDate, stamp } from "@/lib/format";
 
 export type Previous = { id: string; title: string; date: string };
 
@@ -15,7 +15,7 @@ export function StoryCard({ story, label, previous, lead }: { story: Story; labe
       <h2 className={`font-serif font-semibold text-balance ${lead ? "text-[1.75rem] leading-[1.12] sm:text-4xl" : "text-[1.3rem] leading-snug"}`}>
         <a href={story.url} target="_blank" rel="noopener noreferrer" className="hover:text-accent hover:underline hover:decoration-1 hover:underline-offset-4">{story.title}</a>
       </h2>
-      <p className="mt-1.5 text-xs text-muted">{story.source}, <time dateTime={story.publishedAt}>{stamp(story.publishedAt)}</time></p>
+      <p className="mt-1.5 text-xs text-muted">{story.source}, <time dateTime={story.publishedAt}>{story.dateOnly ? shortDate(story.publishedAt.slice(0, 10)) : stamp(story.publishedAt)}</time></p>
       <p className={`mt-2 ${lead ? "font-serif text-lg leading-relaxed" : ""}`}>{story.summary}</p>
       <div className="mt-3 bg-raised px-3 py-2.5">
         <h3 className="text-xs font-semibold text-muted">Ne anlama geliyor</h3>

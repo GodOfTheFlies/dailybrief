@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-30T15:04:43.568Z",
+  "items": [
+    {
+      "id": "20261224-27f2f792",
+      "title": "Imperial Brands 30 milyar sterlinlik teklife sıcak",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-24T07:17:24.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Yönetim kurulu, hisse başına 40 sterlinlik son teklifi önermeye eğilimli.",
+      "meaning": "Onay çıkarsa süreç rekabet incelemesine taşınabilir.",
+      "followUpOf": "20261223-d42b3138"
+    },
+    {
+      "id": "20261224-2e2b0912",
+      "title": "Bank of Canada: Nakit talebi arttı, yeterli para var",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-bank-of-canada-cash-demand-increase-cyberattack-warning/",
+      "publishedAt": "2026-12-24T18:44:50.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Hükümetin siber saldırı uyarıları sonrası Kanadalılar daha fazla nakit çekiyor.",
+      "meaning": "Etki geçici olabilir, ama ödeme sistemlerinin dayanıklılığı gündemde kalabilir.",
+      "followUpOf": "20261220-fc8e197c"
+    },
+    {
+      "id": "20261224-ddd4f88a",
+      "title": "Moneris kesintisi küçük işletmeleri zorluyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-moneris-outage-canadian-small-business-impact/",
+      "publishedAt": "2026-12-24T21:36:54.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Ödeme şirketi bazı hizmetleri çarşamba günü geri getirdi, bazıları hâlâ çalışmıyor.",
+      "meaning": "Tatil satışlarının en yoğun günlerinde ciro kaybı yaşanabilir."
+    },
+    {
+      "id": "20261224-e19850fc",
+      "title": "TSX Noel arifesinde yükseldi",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/canada-stock-futures-edge-higher-123737104.html?.tsrc=rss",
+      "publishedAt": "2026-12-24T12:37:37.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Değerli metaller ve ABD-Çin ticaret ateşkesinin uzaması endeksi destekledi. İşlem hacmi düşüktü.",
+      "meaning": "Ateşkes, emtia talebi beklentilerini canlı tutabilir."
+    },
+    {
+      "id": "20261224-e323e2db",
+      "title": "American Airlines bir ABD-Kanada hattını durduruyor",
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/travel/american-airlines-pauses-u-s-canada-flight-due-to-low-demand?.tsrc=rss",
+      "publishedAt": "2026-12-24T22:06:56.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Uzun süredir uçulan hatta talep düşük. Ara, bahar döneminin büyük bölümünü kapsıyor.",
+      "meaning": "Sınır ötesi seyahatteki zayıflığın sürdüğünü gösterebilir."
+    },
+    {
+      "id": "20261224-e60260e0",
+      "title": "Lululemon'un ayakkabıdan çıkışı rakiplere yarayabilir",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/24/lululemon-is-exiting-footwear-these-2-shoe-stocks-could-pick-up-the-slack/?.tsrc=rss",
+      "publishedAt": "2026-12-24T17:02:02.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Haber, iki üst segment spor ayakkabı üreticisinin boşluğu doldurabileceğini savunuyor.",
+      "meaning": "Lululemon'un büyüme alanı daralırken odağı netleşebilir.",
+      "followUpOf": "20261208-55826cfe"
+    },
+    {
+      "id": "20261224-cf815540",
+      "title": "Varlık yöneticileri rekor birleşme yılı yaşadı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-24T13:00:08.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Kâr baskısı altındaki şirketler faaliyetlerini çeşitlendirmek için birleşiyor.",
+      "meaning": "Ölçeği küçük yöneticiler satın alma hedefi olmaya devam edebilir."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-30T15:04:40.012Z",
+  "items": [
+    {
+      "id": "20261202-5ff6e895",
+      "title": "Blue Bird 2027'yi yatırım yılı ilan etti, hisse yüzde 16 düştü",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/02/blue-bird-calls-2027-an-investment-year-stock-drops-16-rapid-earnings-reaction/?.tsrc=rss",
+      "publishedAt": "2026-12-02T22:41:26.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Okul otobüsü üreticisinin rekor çeyreği yakın tarihli bir satın almaya dayanıyor. Ana iş kolunu ise maliyetli bir yıl bekliyor.",
+      "meaning": "Satın almanın desteği çıkarılınca organik büyüme zayıf görünebilir; 2027 marjları izlenecek ana konu olabilir."
+    },
+    {
+      "id": "20261202-2734a6a8",
+      "title": "TSX günü 400 puandan fazla artıda kapattı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/sptsx-composite-up-more-than-300-points-us-stock-markets-mixed/",
+      "publishedAt": "2026-12-02T21:31:06.920Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "S&P/TSX bileşik endeksi, büyük bankaların sonuç açıkladığı günde 400 puanın üzerinde yükseldi.",
+      "meaning": "Banka sonuçları güçlü gelmeye devam ederse finans ağırlıklı endeks destek bulabilir."
+    },
+    {
+      "id": "20261202-1f79e4c2",
+      "title": "Scotiabank'ın dördüncü çeyrek kârı sıçradı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/scotiabank-posts-jump-in-q4-profit-as-turnaround-plan-progresses/",
+      "publishedAt": "2026-12-02T19:52:34.377Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Banka, dönüşüm planı ilerlerken dördüncü çeyrek kârında belirgin artış bildirdi.",
+      "meaning": "Sonuç, dönüşüm planının kazançlara yansımaya başladığına işaret edebilir."
+    },
+    {
+      "id": "20261202-f1be6f0d",
+      "title": "BMO kârını artırdı, temettüyü yükseltti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/bmo-financial-group-reports-q4-profit-up-from-year-ago-raises-dividend/",
+      "publishedAt": "2026-12-02T20:12:57.734Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "BMO'nun dördüncü çeyrek kârı geçen yılın üzerinde geldi. Banka temettü artışı da duyurdu.",
+      "meaning": "Temettü artışı, yönetimin sermaye durumuna güvendiğini gösterebilir."
+    },
+    {
+      "id": "20261202-2073993a",
+      "title": "Kanada yeni gümrük vergisi tehdidini ciddiye alıyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kanada'nın müzakerecisi, Trump'ın yeni vergi tehdidinin ciddiye alındığını söyledi.",
+      "meaning": "Belirsizlik, ihracatçı şirketlerin yatırım kararlarını erteletebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261202-996f2461",
+      "title": "ABD yönetimi hava trafik kesintisi için L3Harris'i suçladı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-02T22:19:50.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Ulaştırma Bakanı, modernizasyonu iyi yönetemediği ve ek kaynak istediği için Kongre üyelerinden sert eleştiri aldı.",
+      "meaning": "Modernizasyon takvimi uzarsa havayolları gecikme riskiyle daha uzun süre karşı karşıya kalabilir."
+    },
+    {
+      "id": "20261202-d5b49919",
+      "title": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkJvV0d3dXliUEkzUnNwbzJXXzJEWC0yVkFiTnNIeHR0NFNqZjh0UFl5OW9lZjQ0by1NNWlkRGY2NElsaWdjT3dOWHFCWmRoZnlsdFY5b3NGNlVGazVxczZXNHVLTHViYlB2TGpxdEhPUmNNNWpOclJDR01Xc0ZxYWUtYzlfYjVhbHcwaUFPVXNTX09MY0xXNGdLM2hCblZpRlFadUNkMzVEY1ZsWjFV?oc=5",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Yıllık büyüme yüzde 3 oldu. Reuters'a göre yıl genelinin resmî tahminin biraz altında kalması bekleniyor.",
+      "meaning": "Ilımlı büyüme dezenflasyona yardım edebilir, ama şirket gelirlerini baskılayabilir.",
+      "dateOnly": true
+    }
+  ]
+}

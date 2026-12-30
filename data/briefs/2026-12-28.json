@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-30T15:04:44.175Z",
+  "items": [
+    {
+      "id": "20261228-2bb5a935",
+      "title": "ABD'nin Küba saldırısı sonrası borsalar geriledi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/28/world-shares-are-mixed-and-us-futures-slip-after-us-launches-strikes-on-cuba/",
+      "publishedAt": "2026-12-28T21:06:20.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD, Küba'nın drone ve füze programını vurdu. Petrol yükselirken büyük teknoloji hisseleri de düştü.",
+      "meaning": "Jeopolitik risk primi enerji fiyatlarını ve oynaklığı artırabilir."
+    },
+    {
+      "id": "20261228-a81321b0",
+      "title": "Kanadalı havayolları Küba hava sahasından kaçınıyor",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss",
+      "publishedAt": "2026-12-28T19:47:00.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Air Canada, Porter, WestJet ve Air Transat rotalarını değiştirdi. Bazı Karayip ve Latin Amerika uçuşları uzayabilir.",
+      "meaning": "Kış sezonunun en kârlı hatlarında yakıt maliyeti artabilir; mali durumu zayıf Transat için etkisi daha ağır olabilir."
+    },
+    {
+      "id": "20261228-d4bef185",
+      "title": "Otomotiv sektörü 1 Ocak vergilerinden endişeli",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss",
+      "publishedAt": "2026-12-28T09:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kanada'dan gelen araç, parça ve çelikte verginin yüzde 50'ye çıkması halinde üretimin durabileceği uyarısı yapılıyor.",
+      "meaning": "Ontario'daki üretim ve tedarik zinciri ilk etkilenen alan olabilir.",
+      "followUpOf": "20261217-a77afe37"
+    },
+    {
+      "id": "20261228-42b58e84",
+      "title": "Analist: Lululemon kötü bir tatil sezonu geçiriyor",
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/lululemon-faces-terrible-holiday-as-privately-held-alo-opens-nearby-stores-says-analyst/cNduRjRRaaK?.tsrc=rss",
+      "publishedAt": "2026-12-28T23:22:10.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Hedgeye analisti, zararın büyük bölümünü yakınlarda mağaza açan rakip Alo'ya bağlıyor.",
+      "meaning": "Pazar payı kaybı sürerse indirimler artabilir ve marj daralabilir.",
+      "followUpOf": "20261224-e60260e0"
+    },
+    {
+      "id": "20261228-f208c76e",
+      "title": "OpenAI'ın halka arz yolu zorlu",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-28T05:00:11.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Yatırımcılara göre şirketin, bir trilyon doları aşabilecek değerlemeyi haklı çıkarmak için gelirini ciddi biçimde büyütmesi gerekiyor.",
+      "meaning": "Arzın gördüğü ilgi, yapay zekâ şirketlerinin değerlemesi için ölçü olabilir."
+    },
+    {
+      "id": "20261228-04375fe8",
+      "title": "Kanada'nın büyük yatırımcıları veri merkezi riskini azaltıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canada-data-centre-investors-ai-slowdown-risks/",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "On milyarlarca dolarlık yatırımı olan kurumlar, yapay zekâda yavaşlama ihtimaline karşı önlem alıyor.",
+      "meaning": "Emeklilik fonları yeni projelerde daha seçici davranabilir."
+    },
+    {
+      "id": "20261228-dca45ac7",
+      "title": "Çin borsaları 2026'da sert düştü",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-29T01:00:01.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "CSI 300 endeksi, pandemiden bu yana en büyük yıllık kaybına gidiyor. Satışın merkezinde teknoloji var.",
+      "meaning": "Zayıf Çin piyasası emtia talebi beklentilerini de düşürebilir."
+    }
+  ]
+}

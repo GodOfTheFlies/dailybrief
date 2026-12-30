@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-30T15:04:44.020Z",
+  "items": [
+    {
+      "id": "20261227-ca4816fa",
+      "title": "Trump çip ihracat yasasını imzalamayacak, yasa yine de geçecek",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T23:35:47.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Başkan, imza sözünden döndü ve tasarıyı ABD için kötü ve tehlikeli buldu.",
+      "meaning": "Çin'in misillemesi teknoloji ve havacılık şirketlerini etkileyebilir.",
+      "followUpOf": "20261225-32e5c3d3"
+    },
+    {
+      "id": "20261227-bd67d061",
+      "title": "Yeni ECB başkanını borç ve enflasyon sınavı bekliyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T05:00:20.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Ekonomistler, Pablo Hernández de Cos'un önündeki büyük zorluklar arasında olası bir kamu borcu krizini sayıyor.",
+      "meaning": "Euro bölgesinde ülke tahvilleri arasındaki fark açılabilir.",
+      "followUpOf": "20261205-6427abc1"
+    },
+    {
+      "id": "20261227-91ed1291",
+      "title": "Yapay zekâ borcunu sigortalama maliyeti rekorda",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Kredi temerrüt takaslarının fiyatı yıl boyunca arttı ve son haftalarda yeni zirveye çıktı.",
+      "meaning": "Veri merkezi yatırımlarının finansmanı pahalanabilir.",
+      "followUpOf": "20261216-415aae39"
+    },
+    {
+      "id": "20261227-9e4094f6",
+      "title": "Hidroelektrik darlığı ABD-Kanada ilişkilerinde yeni gerilim",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTFLRC11bUg3TF9ub0tmM2NZM21pNFFDcWhLOElhbXZYXzJsYkNzZ1o3TnA4X3dXQzZjMjlFUnlFYTh1ODFGdEVWeUV1SE11cEY4UXdJSmE1ZktpZ25tbG5SUzJpNDgyNEJMUHpfb0pESHBMbjloSWgtZFVpMWZOTTZVaGU?oc=5",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "FT'ye göre elektrik arzındaki sıkışma iki ülke arasında yeni bir anlaşmazlık alanı açıyor.",
+      "meaning": "Québec ve B.C.'nin ihracat gelirleri ile sınır bölgelerindeki elektrik fiyatları etkilenebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261227-55dd0196",
+      "title": "Kanada enerji sektörünün 2027 takvimi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
+      "publishedAt": "2026-12-27T12:57:20.995Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "BNN Bloomberg, sektörü gelecek yıl bekleyen önemli dönüm noktalarını sıralıyor.",
+      "meaning": "Boru hattı kararları Pembina gibi şirketlerin yatırım planlarını etkileyebilir."
+    },
+    {
+      "id": "20261227-483382d0",
+      "title": "Permira-CDP anlaşması yatırımcıları rahatsız etti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T05:00:11.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Eleştirmenler, kâr odaklı yapının iklim verisi akışını etkileyeceğini söylüyor.",
+      "meaning": "Şirketlerin ve fonların veri maliyeti artabilir."
+    }
+  ]
+}

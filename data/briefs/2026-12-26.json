@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-30T15:04:43.869Z",
+  "items": [
+    {
+      "id": "20261226-b51b22a2",
+      "title": "Macklem: Her faiz toplantısı açık",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-2026-monetary-policy-interest-rates/",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Bank of Canada Başkanı, petrol şokları ve artan faizlerle geçen yılı değerlendirdi.",
+      "meaning": "Banka ocak için yön vermekten kaçınıyor olabilir; veriler belirleyici kalabilir.",
+      "followUpOf": "20261223-c238e8f4"
+    },
+    {
+      "id": "20261226-d9f252dc",
+      "title": "Boxing Day ilgisi azalıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canada-boxing-day-momentum-consumers/",
+      "publishedAt": "2026-12-26T20:12:25.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Mağazaların çoğunda indirimler yüzde 30'u aşmadı. Bazı müşteriler eli boş döndü.",
+      "meaning": "Perakendecilerin marjını koruyabilir, ama trafiğin zayıflığı satışları sınırlayabilir."
+    },
+    {
+      "id": "20261226-5021e454",
+      "title": "Küresel reel konut fiyatlarında 2008'den beri en uzun düşüş",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-26T14:00:09.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Yükselen faizler ve hanehalkı bütçelerindeki sıkışma piyasaları baskılıyor.",
+      "meaning": "Konut servetindeki erime tüketimi yavaşlatabilir."
+    },
+    {
+      "id": "20261226-c7959b4d",
+      "title": "Rogers siber saldırıya uğradı",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Olay bazı internet ve TV müşterilerini etkiledi. Verilere erişildiği de bildirildi.",
+      "meaning": "Düzenleyici inceleme ve ek güvenlik maliyeti gündeme gelebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261226-974a74f6",
+      "title": "Fed 2027'de yeni artışlara hazırlanıyor",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Kalıcı enflasyon nedeniyle faiz artışlarının gelecek yıl da sürmesi bekleniyor.",
+      "meaning": "Uzun vadeli tahviller baskı altında kalabilir.",
+      "followUpOf": "20261223-e8e5450f",
+      "dateOnly": true
+    },
+    {
+      "id": "20261226-76fc134f",
+      "title": "İkinci mortgage talebi artıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-alternative-lender-cmi-sees-growing-demand-for-second-mortgages-from/",
+      "publishedAt": "2026-12-26T09:00:00.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Alternatif kredi şirketi CMI, New York'lu bir özel sermaye şirketinden bu alan için 110 milyon dolar sağladı.",
+      "meaning": "Özel kredinin zorlanan hanehalkına yöneldiğini ve riskin biriktiğini gösterebilir."
+    }
+  ]
+}

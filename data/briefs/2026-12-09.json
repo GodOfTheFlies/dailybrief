@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-30T15:04:41.031Z",
+  "items": [
+    {
+      "id": "20261209-5121fb94",
+      "title": "Bank of Canada faizi yüzde 2,75'e çıkardı",
+      "source": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+      "publishedAt": "2026-12-09T09:47:11.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Banka gecelik faizi 25 baz puan artırdı. Banka faizi yüzde 3, mevduat faizi yüzde 2,70 oldu.",
+      "meaning": "Kredi maliyetleri artarken konut ve perakende talebi zayıflayabilir.",
+      "followUpOf": "20261207-13a07d8c"
+    },
+    {
+      "id": "20261209-a270779d",
+      "title": "Fed, Trump'ın taleplerine rağmen faizi artırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/us-federal-reserve-lifts-key-interest-rate-by-a-quarter-point-and-signals-more-hikes-to-come-despite-trumps-pressure/",
+      "publishedAt": "2026-12-09T20:36:48.777Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Fed politika faizini yükseltti. Reuters'a göre yeni artışların da sinyalini verdi.",
+      "meaning": "Tahvil getirileri ve dolar yukarı yönlü baskı görebilir.",
+      "followUpOf": "20261206-7d83b148"
+    },
+    {
+      "id": "20261209-dd52b198",
+      "title": "Chewy güçlü çeyrekle yüzde 28 yükseldi",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/chewy-soars-28-on-third-quarter-beat-and-raised-full-year-sales-outlook?ref=yahoofinance&tlnk=yf-261209-8p226624&.tsrc=rss",
+      "publishedAt": "2026-12-09T15:09:23.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Şirket beklentileri aştı ve yıllık satış öngörüsünü yükseltti.",
+      "meaning": "Otomatik siparişe dayalı model, mağaza ağırlıklı rakiplerden pay alıyor olabilir."
+    },
+    {
+      "id": "20261209-eecfcd6b",
+      "title": "Petco hissesi yüzde 24 düştü",
+      "source": "Yahoo Finance",
+      "url": "https://www.fool.com/investing/2026/12/09/petco-stock-is-in-the-doghouse-dropping-24-on-wednesday/?.tsrc=rss",
+      "publishedAt": "2026-12-09T20:50:01.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Satış dalgası, Chewy'nin sert yükseldiği güne denk geldi.",
+      "meaning": "Ayrışma, Pet Valu için de çevrim içi rekabetin güçlendiği yönünde bir uyarı olabilir."
+    },
+    {
+      "id": "20261209-dd58f2de",
+      "title": "ABD, Kanadalı şirketleri federal ihalelerden dışlıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/09/us-moves-to-ban-canadian-companies-from-bidding-on-federal-contracts/",
+      "publishedAt": "2026-12-09T22:35:41.796Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD, Kanada'nın yerli alım politikalarına karşılık olarak Kanadalı şirketlerin federal ihalelere girmesini yasaklıyor.",
+      "meaning": "ABD kamu sektörüne satış yapan Kanadalı şirketlerin gelirleri risk altına girebilir."
+    },
+    {
+      "id": "20261209-621e6c92",
+      "title": "Melrose için 8,8 milyar sterlinlik satın alma görüşmesi",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-09T12:45:53.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "FTSE 100 üyesi havacılık şirketinin hissesi, Advent ve Bain'in teklifi sonrası yüzde 20'den fazla yükseldi.",
+      "meaning": "Havacılık tedarikçilerine yönelik ilgi benzer şirketlerin değerlemesini destekleyebilir."
+    },
+    {
+      "id": "20261209-c8c9b7b8",
+      "title": "Apollo'da CEO adayı John Zito öne çıktı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-09T14:26:06.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Zito, Marc Rowan'ın olası halefi olarak konumlandı. Yönetici ücret yapısı da değişiyor.",
+      "meaning": "Planlı bir geçiş, yatırımcılar için belirsizliği azaltabilir."
+    }
+  ]
+}

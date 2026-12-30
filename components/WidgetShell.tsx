@@ -1,5 +1,6 @@
 import type { Envelope } from "@/lib/schema";
 import { stamp } from "@/lib/format";
+import { NotCheckedToday } from "./NotCheckedToday";
 
 /** Bütün widget'ların ortak çerçevesi: başlık, güncelleme zamanı, boş/hata durumu. */
 export function WidgetShell({ title, data, empty, emptyText, children }: {
@@ -19,6 +20,7 @@ export function WidgetShell({ title, data, empty, emptyText, children }: {
           {!empty && " Aşağıdakiler son başarılı taramadan."}
         </p>
       )}
+      {!failed && data && <NotCheckedToday checkedOn={data.status.checkedOn} />}
       {empty ? !failed && <p className="mt-2 text-sm text-muted">{emptyText}</p> : children}
     </section>
   );

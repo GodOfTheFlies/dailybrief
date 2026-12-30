@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-30T15:04:41.356Z",
+  "items": [
+    {
+      "id": "20261211-da665831",
+      "title": "Stellantis atıl Kanada fabrikasının satışından dönüyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTFsTl9MeTFLY0pIS0ZKYlduVDBtclJfb2ZpdEFUTGZaRXYxdFgxRXI0NVJ5dHNGSEpoMnlKZm9odkNpVnpDOVZEcDFqV3BKRERlRkxvVGkyYnUzRzB2V2FJRm1qbGh1UV9xZVUtZFU0WFBScHdaY0s2RTA3QVdGTm9mSG90eWJuUVhPTlJKRWQxWEYyTXRPZTVpbDRlUGJOR2VCdzRsZjNydw?oc=5",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirket, üretim yapmayan tesisin satışını geri çevirmeyi kabul etti.",
+      "meaning": "Fabrikanın yeniden üretime dönme ihtimali güçlenebilir, ama takvim belirsiz kalabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261211-22ff0514",
+      "title": "Fed'den Cook: Daha fazla faiz artışı gerekecek",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Fed yönetim kurulu üyesi, bankanın önünde yeni artışlar olduğunu söyledi.",
+      "meaning": "Piyasadaki yüksek faiz beklentisi kalıcı hale gelebilir.",
+      "followUpOf": "20261209-a270779d",
+      "dateOnly": true
+    },
+    {
+      "id": "20261211-7c48687c",
+      "title": "Fitch Türkiye'nin büyüme tahminini düşürdü",
+      "source": "Turkish Minute",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWNKZUxabXF2MXozTTY3ZHF6YWh3WnhLcTVhZkl2YzZvbUhXVzlNeU9RUnoxcnY5VjQ5U3hwbUM4ajlLaFdJTnZ2SnZNZEItNjVHLWhNcGpBWHJxQjNYbmtpRTJ6LUszNFBMSnFtOFU0SGhEMnFWcXFhWkNxa0JlS1dJUUFQcXd5cnhwWFZQTUxPVGdsNzR5d25OZVFoYWdKNlhZM3doQVhad9IBrwFBVV95cUxQSjU4djBmLVYzMENoZzVBWVN2WHVXSTFibEp5LTN2a2s1dU5uZ2FwbEFDQW5zbzVQSWNuU25zT2t6eEJtQVp3X3IzaVNaZUNzU1NWZGQ0eTZRbWpDb08yQ3l4X29JR2lydElGbFEyVUJuM0JtUDQzS0haNER3QzJERFNjUll1VmJjUERfUGV1dGZNRGNaVk00Y3gxdzJJdS0wN3ZWNTBWZTBhamFmWXZv?oc=5",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Kuruluş, enflasyon tahminlerini ise yükseltti.",
+      "meaning": "Düşük büyüme ve yüksek enflasyon birlikte TL varlıkları için olumsuz olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261211-f9b83351",
+      "title": "TSX iki haftanın en düşüğünde",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY295bWlwYkRtaFlndUljWkl2V2lPbURTYVBOV3E2QnM4TGhySmxmdTE3a1RTNF9vcmZjQUVnTmlNSFoxTF9ic3d6Rm1pbWMtekR1VFBiSU5PdzFoVWZjdi03TmhlOE5FVlBNRGpYelFQTzRKOTAxN1o1aVR2SWxEM19HZi1vaUlXd1pxRFNPUVRIS2dGa19zM3RxUmVQYk5HLUI0UHNMNnFRaDFHNkx3Yw?oc=5",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Petroldeki satış ve Fed'in sıkı duruşu endeksi geriletti.",
+      "meaning": "Enerji ağırlığı yüzünden TSX, petroldeki düşüşten ABD endekslerine göre daha çok etkilenebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261211-d5eba42f",
+      "title": "Üç Avrupa havayolunda veri sızıntısı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-12T00:28:21.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Ryanair, Jet2 ve Wizz Air'deki olaylardan en az 575.000 müşteri etkilendi.",
+      "meaning": "Ceza ve güvenlik harcamaları sektörün maliyetlerini artırabilir."
+    },
+    {
+      "id": "20261211-d005423c",
+      "title": "Porter grevi yeni London rotalarını tehdit ediyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/it-is-unfortunate-timing-possible-porter-airlines-strike-could-ground-new-london-flights-before-they-take-off/",
+      "publishedAt": "2026-12-11T18:11:37.013Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Olası grev, Ontario'nun London kentinden yeni başlayan ve planlanan seferleri tehdit ediyor.",
+      "meaning": "Anlaşma gecikirse Porter'ın büyüme planı aksayabilir.",
+      "followUpOf": "20261204-38ac947b"
+    },
+    {
+      "id": "20261211-30712ed9",
+      "title": "Kanada'da hanehalkı borç oranı yükseldi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/11/statcan-says-debt-to-income-ratio-edged-higher-in-q3-as-income-growth-slowed/",
+      "publishedAt": "2026-12-11T20:07:44.310Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Gelir artışının yavaşlamasıyla borcun gelire oranı üçüncü çeyrekte hafifçe arttı.",
+      "meaning": "Faizler yükselirken borçlu hanelerin harcamaları kısılabilir."
+    }
+  ]
+}

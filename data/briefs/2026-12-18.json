@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-30T15:04:42.634Z",
+  "items": [
+    {
+      "id": "20261218-b654c75f",
+      "title": "Kanada perakende satışları ekimde yüzde 1 düştü",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canadian-retail-sales-october-2026-statistics-canada-new-car-sales/",
+      "publishedAt": "2026-12-18T14:35:32.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Gerilemede yeni araç satışları etkili oldu. Kasım için öncü tahmin de düşüşe işaret ediyor.",
+      "meaning": "Dördüncü çeyrek büyümesi zayıflayabilir ve faiz artışlarına ara verilmesini destekleyebilir."
+    },
+    {
+      "id": "20261218-458da2ab",
+      "title": "Japonya faizi 31 yılın zirvesine çıkardı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnlvZ3hFcXl3MEh2MkhYNGhLUUlXUzZid2c2enJMV0syX0oyMmJoS29vRGRES1pMSTNNTFdZeENXYUVERnIxa2dGMDJ1M3d6bVV5cjBWN3RaNkQzd1htQWJQNDZxbnZWYWJDUnMyQnc1bnJmenE0QXB4Zm9hSHVyU3BSZXZ6VFFMZG5FRnEtemh3NmhYdEx6dlhpS3ZLQkhYXzNZckxDVzdxWHpUaUFqTUtrd3BCNjFqQWEzRjVpSE0zMGVuWnNuRA?oc=5",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Merkez bankası, hızlanan çekirdek enflasyon nedeniyle faiz artırdı.",
+      "meaning": "Japon yatırımcıların yurt dışı tahvillerden çekilmesi küresel getirileri yükseltebilir.",
+      "followUpOf": "20261213-8f46f3e6",
+      "dateOnly": true
+    },
+    {
+      "id": "20261218-d7692e91",
+      "title": "MTU, Melrose için karşı teklif düşünüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/666cbe51-a150-4f6d-ba28-e54ff9235e17?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-18T17:46:42.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Alman grubun adımı, Bain ve Advent'in 8,8 milyar sterlinlik teklifini zora sokabilir.",
+      "meaning": "Teklif yarışı fiyatı yükseltebilir.",
+      "followUpOf": "20261214-23001ccc"
+    },
+    {
+      "id": "20261218-ef354101",
+      "title": "South Bow, Grand Rapids boru hattının tamamını alıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/south-bow-to-acquire-50-interest-in-alberta-pipeline-from-petrochina/",
+      "publishedAt": "2026-12-18T13:02:35.127Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Şirket, Grand Rapids boru hattında ortağı PetroChina'nın yüzde 50 payını 920 milyon dolara devralıyor.",
+      "meaning": "Kanada boru hattı sektöründe birleşme eğilimini güçlendirebilir; Pembina gibi rakipler için de izlenmeli."
+    },
+    {
+      "id": "20261218-cb481ffb",
+      "title": "Campbell's'ta nakliye maliyeti beklentiyi aştı",
+      "source": "Yahoo Finance",
+      "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/?.tsrc=rss",
+      "publishedAt": "2026-12-18T12:35:00.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "CFO, kamyon şoförü açığı nedeniyle ilk çeyrekteki çift haneli artışın da beklenenin üzerinde olduğunu söyledi.",
+      "meaning": "Marj ve nakit akışı baskısı, şirketin borç azaltma hızını yavaşlatabilir."
+    },
+    {
+      "id": "20261218-d7992f38",
+      "title": "Kanada Hindistan'da 250 milyar dolarlık yatırımı kabul etti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/18/canada-to-commit-250-billion-in-india-investments-under-trade-deal-minister-says/",
+      "publishedAt": "2026-12-18T13:10:28.853Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hindistan ticaret bakanına göre 15 yıla yayılan doğrudan yatırım, ticaret anlaşmasının parçası.",
+      "meaning": "Büyük emeklilik fonlarının Hindistan yatırımları artabilir.",
+      "followUpOf": "20261212-0bb4136f"
+    },
+    {
+      "id": "20261218-8164bb7e",
+      "title": "TCMB yüzde 5'lik enflasyon hedefini korudu",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeERramU1NUM3Wk5zM2lGQm92akhQRC1nQ09TcnI4WVhyZXRaRjhEck96OTJWQjJUTkJfWHBXRlpzSGR6LTdkbUJxU1VjM2tNVmN5elROa1pXaTZlUXdHZDlZVnRwOVFaVGhrb0RTU1BpTC1vd25NZXpWS1FLMUdQVngySFRaVGJ1RWhEek1HdXJfTGxpUUpUemctTkp2dzdwTlE?oc=5",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Hedef 2027 için de değişmedi.",
+      "meaning": "Yüzde 30 civarındaki enflasyonla aradaki fark, hedefin inandırıcılığını zayıflatabilir.",
+      "dateOnly": true
+    }
+  ]
+}

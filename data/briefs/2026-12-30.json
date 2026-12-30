@@ -55,7 +55,8 @@
       "category": "aviation",
       "paywall": false,
       "summary": "Kanada'dan Karayipler'e uçanların daha uzun yolculuk süreleri beklemesi gerekiyor. Seyahat uzmanları bölge turizminde büyük bir aksama öngörmüyor.",
-      "meaning": "Kış sezonunda Karayip hatlarına ağırlık veren Kanadalı havayollarında yakıt ve ekip maliyeti artabilir."
+      "meaning": "Kış sezonunda Karayip hatlarına ağırlık veren Kanadalı havayollarında yakıt ve ekip maliyeti artabilir.",
+      "followUpOf": "20261228-a81321b0"
     },
     {
       "id": "20261230-7a0a6f7c",
@@ -110,7 +111,8 @@
       "category": "turkiye",
       "paywall": true,
       "summary": "FT'ye göre Türkiye, ABD'den F-35 alabilmek için S-400 füze sistemini kaldırıyor. Adım, Washington ile yıllardır süren bir anlaşmazlığı bitirmeyi amaçlıyor.",
-      "meaning": "İlişkiler düzelirse Türk varlıklarının risk primi ve savunma şirketleri olumlu etkilenebilir. Sonuç, Washington'ın vereceği karşılığa bağlı."
+      "meaning": "İlişkiler düzelirse Türk varlıklarının risk primi ve savunma şirketleri olumlu etkilenebilir. Sonuç, Washington'ın vereceği karşılığa bağlı.",
+      "followUpOf": "20261214-6587b91e"
     }
   ]
 }

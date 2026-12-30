@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-30T15:04:43.089Z",
+  "items": [
+    {
+      "id": "20261221-53f7d6d3",
+      "title": "Boeing 777X sertifikasyonunda ilerleme",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/boeing-777x-certification-progress-ge9x-engine-issue",
+      "publishedAt": "2026-12-21T21:55:17.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "777-9 için gereken uçuş testlerinin yüzde 75'i bitti. GE9X motorundaki sorun ise çözülmedi.",
+      "meaning": "Motor düzeltmesi gecikirse ilk teslimatlar yine ertelenebilir."
+    },
+    {
+      "id": "20261221-117c43fd",
+      "title": "Imperial Brands 29 milyar sterlinlik teklifi reddetti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-21T15:55:36.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Şirket, Altria ve Japan Tobacco'nun dördüncü teklifinin grubu belirgin biçimde düşük değerlediğini söyledi.",
+      "meaning": "Alıcılar teklifi yeniden yükseltebilir."
+    },
+    {
+      "id": "20261221-6225c941",
+      "title": "Trump antrasit kömürüne yüzde 100 vergi koydu",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD, ithalat vergisini ulusal güvenlik gerekçesine dayandırdı.",
+      "meaning": "Çelik ve sanayi girdilerinde maliyet artabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261221-de377cd5",
+      "title": "Obelysk, Krispy Kreme'in Kanada operasyonunu aldı",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/canada/toronto/krispy-kreme-obelysk-9.7470691?cmp=rss",
+      "publishedAt": "2026-12-21T20:05:13.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Kanadalı yatırım şirketi, beş yılda mağaza sayısını üç katına çıkarmayı planlıyor.",
+      "meaning": "Tim Hortons'ın yanı sıra Dunkin'in dönüşüyle rekabet artabilir."
+    },
+    {
+      "id": "20261221-2868503d",
+      "title": "TSX altındaki düşüşe rağmen artıda",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-advance-amid-metals-143610435.html?.tsrc=rss",
+      "publishedAt": "2026-12-21T14:36:10.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Baz metallerdeki güç altındaki kaybı dengeledi. Yatırımcılar ABD enflasyon verisini bekliyor.",
+      "meaning": "Kısa tatil haftasında düşük hacim hareketleri büyütebilir."
+    },
+    {
+      "id": "20261221-3248240a",
+      "title": "S&P ve Fitch, Türkiye'de 2027'de düşüş bekliyor",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSjNmWUYxR2F6VDBSUGJXMlNKalRSQmhENXRGblhqdW0waUNVSjJxWnJRdXdFamh5aHpQclZfQkJEbnZiaDg5aGVSbGgyUWJrbEl3UzJtQjdYc0k0RG5nX2dEakl3cnU2OXJyNjFtR2RWSjJVT1AyWTVRN2VJdTBUZ1hOMFNwNmkxMHp2eWF4VEdGVGhKeWdqU2dMOUxQX0h4VWpnOGF1bw?oc=5",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "İki kuruluş da enflasyon ve faizlerin gelecek yıl gerileyeceğini öngörüyor.",
+      "meaning": "Beklenti gerçekleşirse banka hisseleri ve TL tahvilleri desteklenebilir.",
+      "dateOnly": true
+    }
+  ]
+}

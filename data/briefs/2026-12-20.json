@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-30T15:04:42.938Z",
+  "items": [
+    {
+      "id": "20261220-531ca5c1",
+      "title": "Air Canada ilk 787-10'unu teslim aldı",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+      "publishedAt": "2026-12-20T10:00:58.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket böylece Dreamliner ailesinin bütün modellerine sahip oldu.",
+      "meaning": "Daha büyük ve verimli uçaklar yoğun uzun hatlarda birim maliyeti düşürebilir."
+    },
+    {
+      "id": "20261220-fc8e197c",
+      "title": "Ottawa ve bankalar: Paranız güvende",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/politics/canada-bank-security-cyberattack-finance-minister-champagne-9.7469533?cmp=rss",
+      "publishedAt": "2026-12-20T16:26:03.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümetin dijital kesintilere hazırlık listesi siber saldırı kaygısını artırmıştı. Yetkililer mevduatların güvende olduğunu söylüyor.",
+      "meaning": "Nakit talebi geçici olarak yükselebilir."
+    },
+    {
+      "id": "20261220-0ac8676f",
+      "title": "Noel'de rekor sayıda yolcu uçuyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-20T18:00:01.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Yüksek bilet fiyatları talebi durdurmadı. Körfez aktarma merkezlerinde trafik ise zayıf kalabilir.",
+      "meaning": "Talebin gücü, havayollarına yakıt maliyetini yansıtma alanı verebilir."
+    },
+    {
+      "id": "20261220-261d7c15",
+      "title": "Kanada'da ilan kiraları düşüyor, kiracılar daha çok ödüyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/20/asking-rents-are-falling-across-canada-but-tenants-are-paying-more-heres-why/",
+      "publishedAt": "2026-12-20T05:37:38.924Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yeni ilanlardaki kiralar gerilerken mevcut kiracıların ödediği tutar artıyor.",
+      "meaning": "Kira enflasyonu, ilan fiyatlarının gösterdiğinden daha yavaş düşebilir.",
+      "followUpOf": "20261208-c0d9b37b"
+    },
+    {
+      "id": "20261220-ad921a17",
+      "title": "CaixaBank, BNP'nin Portekiz tüketici finansmanı birimini alıyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTVwcEluWEtjSWsza2dMVURXdEpGcmxBOXlHX3IzTjcyOGVaMjFuV1VWclJ2MDBRdFNIZGFxRmo5OXpWT0VYUEEyZ3Uwak5jSFhkZkdicVR1bFA2bXpKcnRsZFhGNnNlSW9TekRwaGV0SjNjMTZEN21HMG1LQlFWLVlSTktHY1U2VDBWTXU2TlI4WnBocEJfMlJqR2pIVXVLNjllZk52Z29TVU5EazYyeWpQbw?oc=5",
+      "publishedAt": "2026-12-20T17:00:00.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "İspanyol banka, BNP Paribas'ın Portekiz'deki bireysel finansman işini satın alacak.",
+      "meaning": "Avrupa bankacılığında küçük ölçekli sınır ötesi işlemler artıyor olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261220-97d7de7a",
+      "title": "Birleşik Krallık-ABD ticaret anlaşması tıkandı",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRXbnM3Rllaa1A1ZGhyWmo5ckVhRHNraU5Ma0V4Ui1wakFOTXJRUHJCMmlRVDY3R3g5ckstUWtEYXlIc3N4c2NxbEFBRi0xZ2pQd3RXQ3UtQ0taWlVoTDRZenJ3RXNaQjZDY0lvQS1JUDR0RXpOTlVzMmxLX25UaEVRMWw?oc=5",
+      "publishedAt": "2026-12-20T17:00:00.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Bir iş dünyası örgütü, kritik alanlarda ilerleme durduğu uyarısını yaptı.",
+      "meaning": "Washington'la yapılan çerçeve anlaşmaların uygulanması beklenenden uzun sürebilir.",
+      "dateOnly": true
+    }
+  ]
+}

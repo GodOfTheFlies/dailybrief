@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-30T15:04:43.241Z",
+  "items": [
+    {
+      "id": "20261222-a8d92c45",
+      "title": "Bombardier teslimat ve gelir öngörüsünü düşürdü",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bombardier-adjusts-delivery-revenue-guidance-120000117.html?.tsrc=rss",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket, sözleşme onayından önceki aksaklıklar nedeniyle Challenger teslimatlarını revize etti. FAVÖK ve serbest nakit akışı hedeflerini korudu.",
+      "meaning": "Teslimatlar 2027'ye kayıyorsa etki kalıcı bir kayıptan çok zamanlama farkı olabilir.",
+      "followUpOf": "20261216-5c4d5ace"
+    },
+    {
+      "id": "20261222-a4ed1aad",
+      "title": "S&P, Nvidia'nın kredi notunu düşürdü",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-sp-lowers-nvidias-credit-rating-over-management-oversight-failures/",
+      "publishedAt": "2026-12-22T18:52:21.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Kuruluş yönetim gözetimindeki eksikleri gerekçe gösterdi ve negatif görünümü korudu.",
+      "meaning": "Yapay zekâ zincirindeki şirketlerin borçlanma maliyetleri artabilir."
+    },
+    {
+      "id": "20261222-0f0df3de",
+      "title": "OpenAI Toronto'da ofis açıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/article-openai-chatgpt-toronto-office-hiring-expansion/",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Şirket yaklaşık 100 kişilik yer kiraladı ve işe alım planlıyor.",
+      "meaning": "Yerel yapay zekâ yeteneği için ücret rekabeti artabilir."
+    },
+    {
+      "id": "20261222-3d38bd54",
+      "title": "Altın üç haftanın en düşüğünde",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-gold-hits-more-than-three-week-low-as-oil-driven-inflation-fears-lift/",
+      "publishedAt": "2026-12-22T14:37:52.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Petrol kaynaklı enflasyon kaygısı tahvil getirilerini yükseltti.",
+      "meaning": "TSX'teki altın madencileri baskı altında kalabilir."
+    },
+    {
+      "id": "20261222-630c497b",
+      "title": "Kanada doları 70 sentin altında",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/currencies/2026/12/22/loonie-remains-below-70-as-canada-us-interest-rate-outlooks-continue-to-weigh/",
+      "publishedAt": "2026-12-22T21:15:42.344Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kanada ve ABD arasındaki faiz görünümü farkı para birimini baskılıyor.",
+      "meaning": "İthalat fiyatlarını artırırken ihracatçılara yardımcı olabilir."
+    },
+    {
+      "id": "20261222-33ba1b15",
+      "title": "Brookfield, Google bağlantılı hidroelektrik payını satıyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Pay 3,4 milyar dolar değerinde.",
+      "meaning": "Uzun vadeli teknoloji sözleşmeli enerji varlıklarına talebin güçlü olduğunu gösterebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261222-c89fcb20",
+      "title": "Şimşek: Dezenflasyon petrol fiyatına bağlı",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHg5NjhSOTdzaWxkYVd6SDFsVjRtcGc4ZC1yaWs3LW5sWEdXdmw3QXo0ODItaTVXTF82UkxDcURLWFVjX1hjellJaHVhcFV4azhDdzJIUDRhbUpuMTA3dXQyVGo1d3NLM05Pb1pEM2dsa0FULUNKQXZSamVzQjJRS05LcHB1VklwbzhSVmtSZi1PTWpPRFJCZzFQVjNKeHNNTXh2cHJJTDliLTBrS0ZTdQ?oc=5",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": true,
+      "summary": "Hazine ve Maliye Bakanı, enflasyondaki düşüşün petrol fiyatlarının seyrine bağlı olduğunu söyledi.",
+      "meaning": "Orta Doğu gerilimi, TCMB'nin faiz yolunu doğrudan etkileyebilir.",
+      "dateOnly": true
+    }
+  ]
+}

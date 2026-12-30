@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-30T15:04:41.726Z",
+  "items": [
+    {
+      "id": "20261213-9747835b",
+      "title": "Kanada-ABD görüşmeleri otomobil ve metallerde tıkandı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/13/canada-us-trade-talks-stalled-on-auto-steel-aluminum-us-trade-rep/",
+      "publishedAt": "2026-12-13T23:27:23.940Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD ticaret temsilcisine göre bu sektörler ara anlaşmanın önünü kesiyor. İki taraf da G20 öncesinde beklentiyi düşürdü.",
+      "meaning": "Bu sektörlerdeki Kanadalı üreticiler için vergi yükü uzun sürebilir."
+    },
+    {
+      "id": "20261213-d2075752",
+      "title": "Kanadalı bakliyat üreticileri Hindistan anlaşmasından umutlu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/13/canadian-pulse-growers-keen-on-new-economic-partnership-with-india/",
+      "publishedAt": "2026-12-13T21:17:53.458Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Üreticiler, Hindistan'la kurulan yeni ekonomik ortaklığa olumlu bakıyor.",
+      "meaning": "Prairie eyaletlerindeki tarım gelirleri desteklenebilir.",
+      "followUpOf": "20261212-0bb4136f"
+    },
+    {
+      "id": "20261213-06a312d7",
+      "title": "Vietnam Boeing alımlarını duyurdu",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLU5tbzlLc1ZaMVhQcVpETlY5QkcyUUttZ0doTFkwUm0wQXVSRUVlRElGYU9tMVRJME12RzVJai1SbW9pVUJjU0U2US1qaUVWcXlHM3U0VWpyWl8tOUc2dFRmZmR3ZzVxSC1Oc2RGX1Z5VlVRMV84MkxrX05fZmR1U0NwRTF3cnlvbWluRW9RQzlmZ3hCc0tZTDRwaW9IeWppcWVXLWpDcmVBWnQ2Mk9vekRmMmF0d2RfWEo1STRmMkZFZmRzbUZWLTBpbi1OZmhhMF9uTU5n?oc=5",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Açıklama, ABD ile imzalanacak ticaret anlaşmasından hemen önce geldi.",
+      "meaning": "Uçak siparişleri, ticaret pazarlıklarında daha sık kullanılan bir araç olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-8f46f3e6",
+      "title": "Japonya'da iş dünyası güveni 35 yılın zirvesinde",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Veri, Japonya Merkez Bankası'nın faiz artışı için elini güçlendiriyor.",
+      "meaning": "Yen ve küresel tahvil getirileri yükselebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-06cdef59",
+      "title": "Rio Tinto bakır için 7 milyar dolar topladı",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhkWUpTOTNiZFRyb3lFbGpSR0tmYTQ0bmpwS1RjWGc3OXo3NEpvYnFYanNrMDBJR2g3Ymdod2VhbzhIcnMzU05ZbjVSY2RXQTJPa2MxZVRTMDE5dmxxVnRsRXBnRmkxVnloZkFMYkRiZWh3RlpDcnlIZjg0U2ptalpPNGI?oc=5",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Kaynak, bakır yatırımlarını hızlandırmak için kullanılacak.",
+      "meaning": "Elektrifikasyon kaynaklı bakır talebine duyulan güveni gösterebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-c01733e5",
+      "title": "Haftanın bilançoları: Oracle, Micron, Air Transat",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/13/the-week-ahead-earnings-from-oracle-micron-air-transat/",
+      "publishedAt": "2026-12-13T11:00:07.433Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Üç şirket bu hafta sonuç açıklayacak.",
+      "meaning": "Air Transat'ın sonucu, yakıt maliyetinin tatil havayollarına etkisini gösterebilir."
+    }
+  ]
+}

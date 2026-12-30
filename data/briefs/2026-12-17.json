@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-30T15:04:42.434Z",
+  "items": [
+    {
+      "id": "20261217-0feb9aa2",
+      "title": "Transat 358 milyon dolar zarar etti, geleceği belirsiz",
+      "source": "Yahoo Finance",
+      "url": "https://financialpost.com/transportation/airlines/transat-raises-doubts-future-amid-jet-fuel-crisis/?.tsrc=rss",
+      "publishedAt": "2026-12-17T19:28:29.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket, yakıt krizi nedeniyle faaliyetlerini sürdürebilmesi konusunda kuşku bildirdi. Yoğun rekabet, maliyeti müşteriye yansıtmasını sınırlıyor.",
+      "meaning": "Yeni finansman veya satış gündeme gelebilir; Air Canada ve WestJet pazar payı kazanabilir.",
+      "followUpOf": "20261213-c01733e5"
+    },
+    {
+      "id": "20261217-ff4dbd1f",
+      "title": "WestJet uçuşlarının yüzde 5'ini iptal etti",
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/travel/westjet-cancels-5-of-all-its-flights?.tsrc=rss",
+      "publishedAt": "2026-12-17T18:08:53.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Havayolu, geniş kapsamlı kesintinin nedeni olarak jet yakıtı maliyetini gösterdi.",
+      "meaning": "Kapasite azalması bilet fiyatlarını yukarı itebilir."
+    },
+    {
+      "id": "20261217-889dbfdc",
+      "title": "İngiltere Merkez Bankası faizi yüzde 4'te tuttu",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-bank-of-england-holds-interest-rates-4/",
+      "publishedAt": "2026-12-17T12:44:12.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Enerji fiyatlarının gevşemesi kararı destekledi. Tutanaklar, gelecek yılın başında yeni bir artışın hâlâ mümkün olduğunu gösterdi.",
+      "meaning": "Karar, İran savaşının enerji fiyatlarına etkisine bağlı kalabilir."
+    },
+    {
+      "id": "20261217-a77afe37",
+      "title": "ABD, 1 Ocak vergilerini erteleyebilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/17/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Büyükelçi Pete Hoekstra, görüşmelerde ilerleme görülürse Kanada ürünlerine planlanan yüksek vergilerin ertelenebileceğini söyledi.",
+      "meaning": "Erteleme otomotiv ve metal üreticilerine zaman kazandırabilir, ama belirsizliği bitirmez.",
+      "followUpOf": "20261213-9747835b",
+      "dateOnly": true
+    },
+    {
+      "id": "20261217-1040c430",
+      "title": "Pembina 2027'de 4,4-4,7 milyar C$ FAVÖK hedefliyor",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/pembina-sets-2027-guidance-major-155800972.html?.tsrc=rss",
+      "publishedAt": "2026-12-17T15:58:00.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Şirket, 20 milyar C$'ı aşan büyüme fırsatlarını ilerletiyor.",
+      "meaning": "Projelerin bütçe ve takvime uyması, hedefin inandırıcılığını belirleyebilir.",
+      "followUpOf": "20261215-5a4c658b"
+    },
+    {
+      "id": "20261217-7217f863",
+      "title": "Almanya altı Bombardier Global 8000 sipariş etti",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/germany-bombardier-global-8000-government-fleet",
+      "publishedAt": "2026-12-17T16:20:58.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Lufthansa Technik üzerinden verilen siparişteki uçaklar, Alman Hava Kuvvetleri'nin özel görev filosunda kullanılacak.",
+      "meaning": "Bombardier'nin savunma gelirlerini büyütme stratejisini destekleyebilir."
+    },
+    {
+      "id": "20261217-7c83693c",
+      "title": "Citi, Petco notunu \"sat\"a indirdi",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-upgrades-dollar-general-buy-143217137.html?.tsrc=rss",
+      "publishedAt": "2026-12-17T14:32:17.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Banka 2027 perakende görünümünde Dollar General'ı \"al\"a yükseltirken Petco'yu düşürdü.",
+      "meaning": "Evcil hayvan perakendesinde mağaza ağırlıklı modele güvenin azaldığını gösterebilir.",
+      "followUpOf": "20261209-eecfcd6b"
+    },
+    {
+      "id": "20261217-9a699e6d",
+      "title": "easyJet için Apollo dosyası",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-17T05:00:09.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "FT, Apollo'nun geçmiş havayolu işlemlerinin easyJet yöneticilerine ne anlattığını inceliyor.",
+      "meaning": "Yüksek yakıt maliyeti altındaki havayolları özel sermayenin hedefi olabilir."
+    }
+  ]
+}

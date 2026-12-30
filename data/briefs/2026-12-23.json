@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-30T15:04:43.418Z",
+  "items": [
+    {
+      "id": "20261223-c238e8f4",
+      "title": "Bank of Canada aralık artışında net uzlaşıya varmış",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-bank-of-canada-december-rate-hike-deliberations/",
+      "publishedAt": "2026-12-23T19:21:28.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Özet metne göre yetkililer duraklamayı da tartıştı, ancak petrol fiyatları düşmesine rağmen artışta anlaştı.",
+      "meaning": "Tartışmanın varlığı, ocakta ara verme ihtimalini güçlendirebilir.",
+      "followUpOf": "20261209-5121fb94"
+    },
+    {
+      "id": "20261223-e8e5450f",
+      "title": "ABD'de PCE enflasyonu yıllık yüzde 3,8",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-pce-inflation-november-2026/",
+      "publishedAt": "2026-12-23T13:55:22.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Aylık artış kasımda yavaşladı, ama Fed'in tercih ettiği gösterge yüzde 2 hedefinin çok üzerinde kaldı.",
+      "meaning": "Fed'in 2027'de yeni artışlara gitmesi olası kalabilir."
+    },
+    {
+      "id": "20261223-28c60f0b",
+      "title": "Kanada ekonomisi ekimde toparlandı",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
+      "publishedAt": "2026-12-23T14:10:23.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Büyüme döndü, ancak dördüncü çeyrek Bank of Canada tahmininin altında seyrediyor.",
+      "meaning": "Banka 2027'ye faizi sabit tutarak başlayabilir."
+    },
+    {
+      "id": "20261223-d42b3138",
+      "title": "Imperial Brands'e son teklif: hisse başına 40 sterlin",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "publishedAt": "2026-12-23T13:37:25.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Altria ve Japan Tobacco'nun önceki dört teklifi reddedilmişti.",
+      "meaning": "\"Son teklif\" ifadesi yönetimi görüşmeye zorlayabilir.",
+      "followUpOf": "20261221-117c43fd"
+    },
+    {
+      "id": "20261223-5e8f7b76",
+      "title": "EVA Air 16 adet Boeing 787-9 alıyor",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/eva-air-boeing-787-9-dreamliner-order-16-aircraft",
+      "publishedAt": "2026-12-23T19:51:15.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Tayvanlı havayolunun siparişi 6,76 milyar dolara kadar çıkabilir.",
+      "meaning": "Geniş gövde talebinin sürdüğünü gösterebilir."
+    },
+    {
+      "id": "20261223-303a8f9f",
+      "title": "Petrol yüzde 3 geriledi",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-oil-prices-fall-after-trump-says-no-immediate-plan-on-iran/",
+      "publishedAt": "2026-12-23T10:08:05.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Trump, İran'a karşı hemen askeri adım atmayacağını söyledi. Güçlü dolar ve artan ABD stokları da fiyatı düşürdü.",
+      "meaning": "Kalıcı olursa enflasyon baskısını azaltabilir."
+    }
+  ]
+}
