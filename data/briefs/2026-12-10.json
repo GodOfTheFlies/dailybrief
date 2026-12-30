@@ -69,6 +69,72 @@
       "paywall": false,
       "summary": "Şirket daha fazla ödemeyi teklif etti. Önerilen tarife artışı geçerse Québec'ten ayrılma ihtimalini de dışlamadı.",
       "meaning": "Enerjiye erişimin yapay zekâ yatırımlarında belirleyici kısıt haline geldiğini gösterebilir."
+    },
+    {
+      "id": "20261210-522cb03d",
+      "title": "Market grubu Empire 2027 öngörüsünü geri çekti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/empire-co-reports-156m-q2-profit-down-from-159m-a-year-ago-sales-edged-higher/",
+      "publishedAt": "2026-12-10T19:30:59.393Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirket, tüketicilerin market bütçesini kısmasını ve ekonomik belirsizliği gerekçe gösterdi.",
+      "meaning": "Loblaw ve Metro için de fiyat rekabetinin sertleşebileceğine işaret edebilir."
+    },
+    {
+      "id": "20261210-0eee4d58",
+      "title": "ABD büyükelçisi: Otomobil vergisi ocakta artabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/10/high-probability-us-ambassador-says-increased-auto-tariffs-are-coming-in-january/",
+      "publishedAt": "2026-12-10T18:01:17.357Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Pete Hoekstra ihtimalin yüksek olduğunu söyledi. Ağustosta kopan görüşmelerden sonra otomobil, çelik ve alüminyum vergileri hâlâ çözülmedi.",
+      "meaning": "Ontario'nun otomotiv tedarikçileri yılbaşına hazırlıksız yakalanabilir."
+    },
+    {
+      "id": "20261210-0916078e",
+      "title": "Bank of Canada'nın yeni modeli daha sıkı politikaya itiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/10/bank-of-canadas-new-forecasting-model-contributes-to-more-aggressive-rate-hikes/",
+      "publishedAt": "2026-12-10T19:24:19.797Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Analistlere göre Prima adlı modele geçiş, ekimden beri yapılan iki artışta etkili oldu.",
+      "meaning": "Piyasa, bankanın tepkilerini eski kalıplarla tahmin etmekte zorlanabilir."
+    },
+    {
+      "id": "20261210-117b72e8",
+      "title": "Toronto büyük veri merkezlerini bir yıl durdurdu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/10/toronto-council-approves-one-year-moratorium-on-hyperscale-data-centres/",
+      "publishedAt": "2026-12-10T23:31:36.769Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Belediye meclisi, yapay zekâ için kurulan yeni büyük tesislere moratoryum getirdi.",
+      "meaning": "Yatırımlar başka belediyelere veya eyaletlere kayabilir."
+    },
+    {
+      "id": "20261210-5646ab9a",
+      "title": "Faiz artışı besicileri zorluyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/10/another-blow-for-prairie-farmers-how-bank-of-canadas-rate-hike-hits-after-a-tough-year/",
+      "publishedAt": "2026-12-10T10:21:25.163Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kanadalı sığır üreticileri, artan borçlanma maliyetinin mali baskıyı büyüttüğünü söylüyor.",
+      "meaning": "Sürüler küçülürse et fiyatları yüksek kalabilir."
+    },
+    {
+      "id": "20261210-b9407e70",
+      "title": "İş dünyası büyük proje yasasının hızlanmasını istiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/10/canada-must-act-quickly-to-keep-edge-on-us-experts-say/",
+      "publishedAt": "2026-12-10T16:45:53.524Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Sektör liderleri, benzer bir yasayı geçen hafta çıkaran ABD ile yarışmak için acele edilmesi gerektiğini söylüyor.",
+      "meaning": "Yasa çıkarsa enerji ve maden projelerinin onayı kısalabilir."
     }
   ]
 }

@@ -82,6 +82,86 @@
       "paywall": true,
       "summary": "Düzenleyici, 6,6 milyar sterlinlik yatırım için yolcu başına ortalama 29,32 sterline izin verdi. Havalimanı 33,26 sterlin istemişti.",
       "meaning": "Londra uçuşlarında bilet fiyatlarına yansıyabilir."
+    },
+    {
+      "id": "20261216-d51ac128",
+      "title": "Carney: ABD görüşmelerinde kasımdan beri ilerleme yok",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/pm-carney-says-canada-us-trade-talks-have-made-no-progress-since-november/",
+      "publishedAt": "2026-12-16T11:43:27.206Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Başbakan, ticaret müzakerelerinin yerinde saydığını söyledi.",
+      "meaning": "1 Ocak'taki vergi tehdidi masada kalabilir.",
+      "followUpOf": "20261213-9747835b"
+    },
+    {
+      "id": "20261216-effe1b83",
+      "title": "Kanada'da havalimanı özelleştirmesi yaklaşıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/16/airport-privatization-closer-to-reality-after-ottawa-tables-new-oversight-measures/",
+      "publishedAt": "2026-12-16T10:44:01.282Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Ottawa, yeni denetim kurallarını meclise sundu.",
+      "meaning": "Emeklilik fonları ve altyapı yatırımcıları için büyük bir alan açılabilir."
+    },
+    {
+      "id": "20261216-2ef91f96",
+      "title": "Couche-Tard, Irving Oil istasyonlarını aldı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/couche-tard-closes-deal-to-buy-fuel-retail-sites-from-irving-oil-in-quebec-ontario/",
+      "publishedAt": "2026-12-16T11:51:10.190Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Şirket, Québec ve Ontario'daki onlarca akaryakıt perakende noktasının devrini tamamladı.",
+      "meaning": "Yurt içi büyüme, yurt dışındaki büyük satın almaların yerini kısmen doldurabilir."
+    },
+    {
+      "id": "20261216-adc0daa8",
+      "title": "Rüzgâr kulesi vergisi Nova Scotia'yı endişelendiriyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/premier-houston-warned-ottawa-last-year-that-wind-tower-tariff-could-hurt-nova-scotia/",
+      "publishedAt": "2026-12-16T11:09:54.604Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Eyalet başbakanı, yabancı kulelere uygulanacak verginin projeleri ekonomik olmaktan çıkarabileceği konusunda Ottawa'yı uyarmış.",
+      "meaning": "Yenilenebilir enerji yatırımları gecikirse elektrik faturaları artabilir."
+    },
+    {
+      "id": "20261216-1ca3913d",
+      "title": "Dunkin' ilk Kanada mağazalarını açıkladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/dunkin-confirms-first-locations-in-quebec-and-ontario-ahead-of-canadian-comeback/",
+      "publishedAt": "2026-12-16T22:01:16.482Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "İlk üç yer belli oldu. 2027'de Québec ve Ontario'da 12 şube planlanıyor.",
+      "meaning": "Ölçek henüz küçük; Tim Hortons'a etkisi başlangıçta sınırlı kalabilir.",
+      "followUpOf": "20261211-64fe6888"
+    },
+    {
+      "id": "20261216-a7e77131",
+      "title": "Kraft Heinz Kanada müşteriyi yeni tatlarla geri çağırıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/16/ramen-flavoured-kraft-dinner-kd-cream-soda-kraft-heinz-canada-bets-on-new-flavours-to-win-back-shoppers/",
+      "publishedAt": "2026-12-16T12:18:45.735Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirket, klasik makarna ürününe ramen gibi sıra dışı tatlar ekliyor.",
+      "meaning": "Paketli gıdadaki hacim kaybı Campbell's gibi rakipleri de zorluyor olabilir."
+    },
+    {
+      "id": "20261216-ba0e79a6",
+      "title": "Trump: Kanada bizi soyuyor ama anlaşma olacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/16/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD Başkanı sert sözlerine rağmen bir ticaret anlaşması öngördüğünü söyledi.",
+      "meaning": "Çelişkili mesajlar Kanada dolarında oynaklık yaratabilir.",
+      "dateOnly": true
     }
   ]
 }

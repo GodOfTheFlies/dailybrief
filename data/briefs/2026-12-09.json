@@ -80,6 +80,84 @@
       "paywall": true,
       "summary": "Zito, Marc Rowan'ın olası halefi olarak konumlandı. Yönetici ücret yapısı da değişiyor.",
       "meaning": "Planlı bir geçiş, yatırımcılar için belirsizliği azaltabilir."
+    },
+    {
+      "id": "20261209-bab2a776",
+      "title": "CIBC 2030 hedeflerini açıkladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/09/cibc-forecasts-higher-return-on-equity-expects-savings-as-it-bets-on-advice-led-business/",
+      "publishedAt": "2026-12-09T17:11:51.760Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Banka yüzde 17'nin üzerinde öz sermaye kârlılığı ve 1,5 milyar dolardan fazla tasarruf bekliyor. Danışmanlığa dayalı işlere ağırlık verecek.",
+      "meaning": "Varlıklı müşteri rekabeti Kanada bankaları arasında sertleşebilir."
+    },
+    {
+      "id": "20261209-9d770681",
+      "title": "Doug Ford faiz artışına tepki gösterdi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/09/doug-ford-calls-bank-of-canada-rate-hike-completely-unacceptable/",
+      "publishedAt": "2026-12-09T18:48:22.029Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ontario Başbakanı, üst üste ikinci artışın kabul edilemez olduğunu söyledi.",
+      "meaning": "Siyasi baskı artabilir, ama bankanın bağımsızlığı kararları koruyabilir."
+    },
+    {
+      "id": "20261209-f69328f8",
+      "title": "Değişken faizli mortgage sahipleri sıkışacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/09/homeowners-with-variable-rate-mortgages-to-feel-squeeze-after-bocs-second-rate-hike/",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Bank of Canada'nın ikinci faiz artışı bu borçluların bütçesini zorlayacak.",
+      "meaning": "Hanelerin zorunlu olmayan harcamaları kısılabilir; bu perakendeyi olumsuz etkileyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261209-3258b591",
+      "title": "Royal LePage: Toronto'da fiyatlar 2027'de hafif artacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/09/royal-lepage-expects-buyers-to-cautiously-return-to-housing-market-in-2027/",
+      "publishedAt": "2026-12-09T16:33:53.180Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Raporda alıcıların piyasaya temkinli biçimde döneceği öngörülüyor.",
+      "meaning": "Yeni faiz artışları bu tahmini zayıflatabilir."
+    },
+    {
+      "id": "20261209-7dd69a61",
+      "title": "Kanada'nın yeni dış politikası ABD'ye bağımlılığı azaltmayı hedefliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/09/canadas-new-north-star-foreign-policy-shifts-away-from-the-us/",
+      "publishedAt": "2026-12-09T16:01:40.848Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Bugün açıklanan belge, stratejik özerkliğe daha çok ağırlık veriyor.",
+      "meaning": "Savunma ve ticaret ihalelerinde Avrupa ve Asya'nın payı artabilir."
+    },
+    {
+      "id": "20261209-ca42500e",
+      "title": "Rubio: Kanada ile anlaşma 2027'den önce zor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/09/rubio-doesnt-expect-us-trade-deal-with-canada-until-next-year/",
+      "publishedAt": "2026-12-10T01:23:51.250Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD Dışişleri Bakanı, yıl bitmeden bir ticaret anlaşması beklemediğini söyledi.",
+      "meaning": "Belirsizlik yatırım kararlarını gelecek yıla kaydırabilir."
+    },
+    {
+      "id": "20261209-ec94ed85",
+      "title": "Wall Street sert dalgalandı, günü yatay kapattı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
+      "publishedAt": "2026-12-09T21:30:43.521Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Faiz kaygıları gün içinde büyük hareketlere neden oldu.",
+      "meaning": "Yatırımcılar Fed'in ne kadar ileri gideceği konusunda bölünmüş olabilir."
     }
   ]
 }

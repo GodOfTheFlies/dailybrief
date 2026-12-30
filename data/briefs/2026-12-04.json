@@ -71,6 +71,83 @@
       "paywall": false,
       "summary": "Şirket, rakiplerinin ardından Tulum pazarından çıkan son havayolu oldu.",
       "meaning": "Kapasite daha kârlı tatil hatlarına kaydırılıyor olabilir."
+    },
+    {
+      "id": "20261204-b646404c",
+      "title": "BMO: İstihdam verisi faiz artışının önünü açtı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
+      "publishedAt": "2026-12-04T18:06:39.537Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ekonomistler, güçlü kasım istihdamının üst üste ikinci artışa imkân verdiğini düşünüyor.",
+      "meaning": "Piyasa artışı fiyatlamışsa asıl etki bankanın mesajından gelebilir."
+    },
+    {
+      "id": "20261204-d36c7fec",
+      "title": "Bombardier işçileri ikinci anlaşmayı da reddetti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/bombardier-workers-reject-second-tentative-deal-setting-stage-for-pressure-tactics/",
+      "publishedAt": "2026-12-04T16:51:50.273Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Québec'teki çalışanların yüzde 79,9'u geçici sözleşmeye hayır dedi.",
+      "meaning": "Grev, yıl sonu teslimatlarını ve nakit akışını riske atabilir."
+    },
+    {
+      "id": "20261204-bd3ea7b9",
+      "title": "Petronas, Bay du Nord projesinin yüzde 30'unu alıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/petronas-buying-30-stake-in-equinors-bay-du-nord-offshore-oil-project/",
+      "publishedAt": "2026-12-04T21:05:07.075Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Malezyalı şirket, Newfoundland açıklarındaki petrol projesi için Equinor ile anlaştı.",
+      "meaning": "Ortaklık, uzun süredir bekleyen projenin yatırım kararını kolaylaştırabilir."
+    },
+    {
+      "id": "20261204-4736972c",
+      "title": "Yapay zekâ satışları Wall Street'in haftalık kazancını sildi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/",
+      "publishedAt": "2026-12-04T21:23:29.867Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "S&P 500 yüzde 1,5 düştü. Kayıplara Nvidia ve diğer yapay zekâ hisseleri öncülük etti.",
+      "meaning": "Endeksin birkaç büyük hisseye bağımlılığı oynaklığı artırabilir."
+    },
+    {
+      "id": "20261204-27a2d674",
+      "title": "Barrick'in Pakistan projesine silahlı saldırı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/",
+      "publishedAt": "2026-12-04T23:29:00.802Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Militanlar Reko Diq bakır-altın sahasındaki kampa saldırdı ve aralarında yabancıların da olduğu kişileri rehin aldı.",
+      "meaning": "Projenin güvenlik maliyeti ve takvimi olumsuz etkilenebilir."
+    },
+    {
+      "id": "20261204-4b69b192",
+      "title": "Tim Hortons'ın Meksika yöneticisi tutuklandı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/04/tim-hortons-mexico-chief-arrested-on-fraud-charges-source-says/",
+      "publishedAt": "2026-12-04T23:36:24.883Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Eski bir eyalet yetkilisi olan yönetici, dolandırıcılık suçlamasıyla gözaltına alındı.",
+      "meaning": "Zincirin yurt dışı büyümesinde ortak seçimi sorgulanabilir."
+    },
+    {
+      "id": "20261204-bdfb0f26",
+      "title": "British Airways'in sahibi 500 milyon sterlinlik vergi kararını bekliyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-04T15:04:07.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "IAG, sık uçan yolcu puanlarından KDV isteyen vergi idaresiyle mahkemelik.",
+      "meaning": "Karar, havayolu sadakat programlarının kârlılığı için emsal oluşturabilir."
     }
   ]
 }

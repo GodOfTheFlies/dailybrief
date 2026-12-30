@@ -46,6 +46,75 @@
       "summary": "Yapay zekâ hizmetleri şirketi, Hindistan'da borsaya açılmak için başvuru yaptı.",
       "meaning": "Özel sermayenin çıkış için Hindistan piyasasını daha çok kullandığına işaret edebilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261225-d689def4",
+      "title": "Altman yapay zekâda dönüm noktası uyarısı yaptı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/25/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+      "publishedAt": "2026-12-25T14:25:26.364Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "OpenAI CEO'su, teknolojinin bazı önemli alanlarda insanı geçtiğini söyledi ve daha güçlü federal denetim istedi.",
+      "meaning": "Kurallar, büyük şirketlere küçük rakiplere karşı avantaj sağlayabilir."
+    },
+    {
+      "id": "20261225-5d7e2a8f",
+      "title": "HelloFresh müşteri verilerine erişildi",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-hellofresh-says-hackers-used-ai-to-access-customer-data/",
+      "publishedAt": "2026-12-25T22:22:27.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Şirket, saldırganların yapay zekâ kullandığını belirtti. İsim, adres ve telefon bilgileri sızmış olabilir.",
+      "meaning": "Yemek kiti sektöründe müşteri kaybı hızlanabilir."
+    },
+    {
+      "id": "20261225-fc15b743",
+      "title": "Bank of India dijital transferleri durdurdu",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdTdoNFRxM21xOUlDemhZZWM4TGpEaTNZaTVueklkaEtVbFkyZUgxZmdhMF9EajdkRVRuQkxLQkdlSEhGeUpBTU9KeGk4MWpiSHNILTQwMkF6TTlCMl90LUhEdDVRYzA4eENRQ2J3WjcyZTR0bGZYajMzMFZ6b3JaalI4ZV9uNWZVeTZjeG1zUW50em1mRm03VHVINllhQmhvM0R3MDVxODBoQ1E0NmlrRUh0U3dHQnNvdEt4eC1NR2owbEVYS0p5T24xT1BIVXp2bDJmUjR2enBWMzJDNnZ0REVDYjhKMnE0anlObThzMlEtRHM?oc=5",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Banka, bir siber saldırı girişimini açıkladı.",
+      "meaning": "Bankalara yönelik saldırı dalgası, sigorta ve güvenlik maliyetini artırabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261225-96b5cf66",
+      "title": "Türkiye'de gıda enflasyonu sofraya yansıyor",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWVJicDRCbkhISlNRaGFkbzNiVDQxR3R5RFdtVC1DaUhtY2lnelVQN3otUWJJUmhTZnVnNDd0WXNNT0ExS3RBaFdITmJqdVVzb1ozVGNlUzVrWjJJTTJvU0t5N21HZlpTZl9aRGpHdEFickdLNEYzeXZGbXRFV2VRNTB3ejdLMl9LUDFGSnVnenVRbHI2SWRnYUhqQlVpLW1wTUg5eFgxYU84NmFtclRLMTZNVGh6Ujg?oc=5",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "IntelliNews, fiyat artışlarının patlıcan gibi ürünleri raflardan eksilttiğini yazıyor.",
+      "meaning": "Gıda fiyatları, enflasyonun düşüşünü yavaşlatan ana kalem olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261225-f2446762",
+      "title": "FT: Türkiye'de hakaret davaları büyüyen bir iş kolu",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e5a8e822-bb6e-4d04-86f9-109d4770797e?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-25T05:00:09.000Z",
+      "category": "turkiye",
+      "paywall": true,
+      "summary": "Gazete, davaların siyasi baskı aracı olarak da kullanıldığını yazıyor.",
+      "meaning": "Hukuki öngörülebilirlik kaygısı yabancı yatırımı sınırlayabilir."
+    },
+    {
+      "id": "20261225-d9b077f8",
+      "title": "BAE borsaları ABD faiz beklentisiyle durgun",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yüksek faiz beklentisi piyasalar üzerinde baskı yarattı.",
+      "meaning": "Para birimi dolara bağlı olduğu için Fed'in artışları ülkeye doğrudan yansıyabilir.",
+      "dateOnly": true
     }
   ]
 }

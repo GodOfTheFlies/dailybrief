@@ -81,6 +81,85 @@
       "paywall": true,
       "summary": "Kâr baskısı altındaki şirketler faaliyetlerini çeşitlendirmek için birleşiyor.",
       "meaning": "Ölçeği küçük yöneticiler satın alma hedefi olmaya devam edebilir."
+    },
+    {
+      "id": "20261224-fbd490f4",
+      "title": "Ray-Ban'in sahibi, Kanadalı New Look Vision'ı alıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-essilorluxottica-new-look-vision-group-acquisition/",
+      "publishedAt": "2026-12-24T16:05:03.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "EssilorLuxottica işlemi 2027'nin ikinci yarısında tamamlamayı bekliyor.",
+      "meaning": "Kanada optik perakendesinde yoğunlaşma, rekabet incelemesini gündeme getirebilir."
+    },
+    {
+      "id": "20261224-5a592507",
+      "title": "Federal bütçe açığı 11 milyar dolara geriledi",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-federal-deficit-down-april-to-october/",
+      "publishedAt": "2026-12-24T16:28:55.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Nisan-ekim dönemindeki açık, geçen yıl aynı dönemde 18,4 milyar dolardı.",
+      "meaning": "Harcamalar gecikmiş olabilir; açık yıl sonuna doğru büyüyebilir."
+    },
+    {
+      "id": "20261224-37dcf873",
+      "title": "Carney ABD anlaşmasını halka anlatmak zorunda kalacak",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-carney-sell-canadians-trade-negotiations-us-trump/",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Müzakereciler için son tarih 1 Ocak. Trump, otomobil vergilerini artırıp parçalara da vergi getirmekle tehdit ediyor.",
+      "meaning": "Son dakikada geçici bir uzlaşma çıkabilir.",
+      "followUpOf": "20261223-af1a8db8"
+    },
+    {
+      "id": "20261224-590bb051",
+      "title": "Kanada ekonomisi ticaret savaşına bedel ödeyerek dayanıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/24/canadas-economy-appears-to-be-withstanding-us-trade-war-but-at-a-cost-expert/",
+      "publishedAt": "2026-12-24T13:25:23.281Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ekimdeki yüzde 0,2'lik büyüme uzmanlara göre dayanıklılık işareti, ancak ülke yara almadan çıkmıyor.",
+      "meaning": "Yatırımlardaki zayıflık, uzun vadeli büyümeyi düşürebilir."
+    },
+    {
+      "id": "20261224-054f6aa3",
+      "title": "Konutta karşılanabilirlik yeniden bozulabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
+      "publishedAt": "2026-12-24T17:23:39.950Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Mortgage maliyetlerinin 2027'de hane bütçelerinden daha büyük pay alması bekleniyor.",
+      "meaning": "İlk kez ev alacaklar kararlarını erteleyebilir."
+    },
+    {
+      "id": "20261224-addec9be",
+      "title": "Conagra, Kanada'daki domates işini satıyor",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzNxWlZzZ1BnRXpSeXFZM1k2VkhEUUkzVmNzcVZUUHZmN2prNEFUX0M4eDFyQmF0VmdIb1Y5Q0t0RlNmVTNzT2l2bm9iQ1lraXhZdlR2aHNuSkJzel93cWFfczhYLVREVDItc1pXSTl5Z1lSMGZyeFQwVTliNFpDSUpfU3BpeENUYVAxYWtQdzVVYUhVR0E?oc=5",
+      "publishedAt": "2026-12-24T17:00:00.000Z",
+      "category": "him",
+      "paywall": true,
+      "summary": "ABD'li gıda şirketi, Highbury Canco ile kesin anlaşma imzaladı.",
+      "meaning": "Campbell's'ın rakibi, borç azaltmak için küçülüyor olabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261224-deb58ba2",
+      "title": "Bolt sürücüsüz araç birimini ayırmayı düşünüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1cac8788-b88e-49f4-afcb-f7556a7bf1f6?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-24T05:00:17.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Estonyalı şirket halka arzı ertelemişti, yatırımcı görüşmelerinden de sonuç çıkmadı.",
+      "meaning": "Avrupa teknoloji şirketlerinin finansman bulmakta zorlandığını gösterebilir."
     }
   ]
 }

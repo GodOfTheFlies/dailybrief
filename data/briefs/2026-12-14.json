@@ -81,6 +81,84 @@
       "paywall": true,
       "summary": "Kuruluş, satın alma fonlarının denetçilerin işine karışmaması gerektiğini belirtti.",
       "meaning": "Muhasebe şirketi satın almalarında kurallar sıkılaşabilir."
+    },
+    {
+      "id": "20261214-5be411cf",
+      "title": "TSX 300 puandan fazla düştü",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/14/sptsx-composite-down-nearly-100-points-us-stock-markets-trade-higher/",
+      "publishedAt": "2026-12-14T21:33:49.964Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kayıplara hammadde hisseleri öncülük etti. ABD borsaları da geriledi.",
+      "meaning": "Madencilik ağırlığı, küresel büyüme kaygısının TSX'e yansımasını büyütebilir."
+    },
+    {
+      "id": "20261214-a034fa38",
+      "title": "Enflasyon şehirden şehre değişiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/14/heres-a-list-of-november-inflation-rates-for-selected-canadian-cities/",
+      "publishedAt": "2026-12-14T13:57:26.092Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "İstatistik Kurumu, ülke genelinde yüzde 2,4 olan yıllık enflasyonun şehirlere göre dağılımını açıkladı.",
+      "meaning": "Kira ve enerji farkları, faizin bölgelere etkisini değiştirebilir."
+    },
+    {
+      "id": "20261214-1a2225d3",
+      "title": "Paul Martin'in 1995 bütçesi ne değiştirdi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/how-paul-martins-bruising-1995-budget-changed-canadas-economic-fortunes/",
+      "publishedAt": "2026-12-14T22:34:30.170Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ekonomistler, Kanada tarihinin en önemli mali dönüşümlerinden birini ideolojiden çok pragmatizme bağlıyor.",
+      "meaning": "Bugünkü hükümetin harcama artışlarıyla karşılaştırma yapılabilir."
+    },
+    {
+      "id": "20261214-fe1026a3",
+      "title": "Carney G20'de mali disiplin ve yapay zekâ kuralları istedi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/carney-calls-for-fiscal-discipline-ai-guardrails-at-g20-summit-in-miami/",
+      "publishedAt": "2026-12-14T22:41:54.720Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Kanada Başbakanı çağrıyı Miami'deki zirvede yaptı.",
+      "meaning": "Liderler arasındaki ayrılıklar somut karar çıkmasını zorlaştırabilir."
+    },
+    {
+      "id": "20261214-4d0c6318",
+      "title": "Ifo Almanya büyüme tahminini düşürdü",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHA3Ml80MUUybTZZVGZVS3pPNHE0bmRRLTRBcnNRRG9PT3o3czRFenlnM1lLbEZzOU00WmJvQnRDS2RiVkFFdHV3TFZvVzVVd2hCLVFHUFRITWloVEw0a1AzaERJUDN1SnhieW1MMlhPWWV6c1lfUG5qeXBCVHFpWWliT2gzVFVDWU00NWZYb0QzOTNhNkdudVpVbHl2ZjJvZ2dDNXlmaXNpZldhU1J2N21oVU9oRG1lNzlmN3lrWQ?oc=5",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Enstitü, enflasyonun ekonomiye zarar verdiğini belirtti.",
+      "meaning": "Avrupa'nın en büyük ekonomisindeki zayıflık Türkiye'nin ihracatını da etkileyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261214-7399cc1f",
+      "title": "Identos, Interac'ın 2Keys şirketini aldı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/identos-acquires-2keys-from-interac-terms-of-the-deal-not-disclosed/",
+      "publishedAt": "2026-12-14T13:14:33.046Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Kanadalı kimlik doğrulama şirketi, işlemin bedelini açıklamadı.",
+      "meaning": "Dijital kimlik pazarında birleşmeler artabilir."
+    },
+    {
+      "id": "20261214-fe2262ac",
+      "title": "Buffett'ın vasiyetinde çalışanlara da pay var",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/14/billionaire-warren-buffetts-will-sets-aside-money-for-all-the-longtime-employees-at-his-hq/",
+      "publishedAt": "2026-12-14T23:50:57.881Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Eşine 100 milyon, üç çocuğuna 20'şer milyon dolar bırakıyor. Berkshire merkezindeki uzun süreli çalışanlar için de para ayırdı.",
+      "meaning": "Servetin dağılımı, Berkshire'daki oy gücünün geleceği için izlenebilir."
     }
   ]
 }

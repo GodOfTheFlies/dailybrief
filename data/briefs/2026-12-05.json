@@ -60,6 +60,53 @@
       "summary": "Teklif, Lagarde'ın gelecek yıl Avrupa Merkez Bankası'ndan ayrılmasından sonrası için.",
       "meaning": "ECB'de halef tartışması, faiz yolu beklentilerini etkileyebilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261205-e584748e",
+      "title": "Trump yeniden Keystone XL'i gündeme getirdi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/05/fact-focus-a-look-at-trumps-misleading-claims-as-he-renews-calls-to-build-the-keystone-xl-pipeline/",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD Başkanı, büyük enerji projelerini hızlandıran yasayı imzalarken iptal edilen Kanada boru hattından söz etti. Haber, iddialarının bir bölümünün yanıltıcı olduğunu belirtiyor.",
+      "meaning": "Projenin canlanması zor olabilir, ama enerji ticaret görüşmelerinde koz olarak kullanılabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261205-0d1711b1",
+      "title": "Yapay zekâ modelleri şifrelemede zayıflık buldu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/05/ai-models-from-anthropic-and-openai-found-weaknesses-in-some-of-the-ways-data-is-protected-online/",
+      "publishedAt": "2026-12-05T21:35:15.250Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Anthropic ve OpenAI'ın henüz yayımlanmamış modelleri, çevrim içi verileri koruyan bazı matematik problemlerinde açıklar tespit etti.",
+      "meaning": "Bankalar ve ödeme şirketleri yeni şifreleme yöntemlerine daha erken geçmek zorunda kalabilir."
+    },
+    {
+      "id": "20261205-ce9edd71",
+      "title": "Nvidia CEO'su Kongre soruşturmasında 200'den fazla kez \"bilmiyorum\" dedi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/05/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview/",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Komiteler, şirketin faaliyetlerinin ulusal güvenlik risklerini araştırıyor. Huang 138 kez hatırlamadığını, 122 kez bilmediğini söyledi.",
+      "meaning": "Yönetişim kaygıları hissedeki risk primini artırabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261205-3c749e9d",
+      "title": "İran: Beş petrol tankeri patladı",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "İddia, Orta Doğu'daki çatışmanın sürdüğü bir dönemde geldi.",
+      "meaning": "Doğrulanırsa deniz sigortası ve petrol fiyatı yükselebilir.",
+      "dateOnly": true
     }
   ]
 }

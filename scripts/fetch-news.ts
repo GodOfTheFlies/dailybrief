@@ -1,6 +1,6 @@
 import { readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { briefSchema, inboxSchema, type Inbox } from "../lib/schema.ts";
+import { briefSchema, headlinesSchema, inboxSchema, type Inbox } from "../lib/schema.ts";
 import { parseFeed, selectCandidates, type Interests, type RawItem } from "./lib/news.ts";
 import { ROOT, UA, readJson, sleep, torontoDay, writeJson } from "./lib/util.ts";
 
@@ -50,4 +50,12 @@ for (const s of sources) console.log(`${s.ok ? "✓" : "✗"} ${s.name} | 24s: $
 if (!sources.some((s) => s.ok)) { console.error("Hiçbir kaynağa ulaşılamadı; önceki veri korunuyor."); process.exit(1); }
 const inbox = inboxSchema.parse({ date, generatedAt: now.toISOString(), sources, candidates: selectCandidates(raw, interests, briefs, now, date) });
 writeJson("data/inbox/latest.json", inbox);
+// Sitede özetlerin altında listelenen geniş başlık havuzu; Claude bunu okumaz.
+const wide = selectCandidates(raw, { ...interests, maxCandidates: 60, maxPerCategory: 14, maxPerSource: 14, minGeneral: 10 }, briefs, now, date);
+writeJson(`data/headlines/${date}.json`, headlinesSchema.parse({
+  date, items: wide.map(({ title, source, url, category, paywall, summary }) => {
+    const spot = summary.replace(/\s*The post .*$/, "");
+    return { title, source, url, category, paywall, summary: spot.length > 220 ? spot.slice(0, 217).replace(/\s\S*$/, "") + "…" : spot };
+  }),
+}));
 console.log(`${raw.length} öğe → ${inbox.candidates.length} aday (${date})`);

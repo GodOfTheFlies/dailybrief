@@ -93,6 +93,84 @@
       "meaning": "TL faizleri 2027'ye yüksek düzeyde girebilir.",
       "followUpOf": "20261210-4dbd6c50",
       "dateOnly": true
+    },
+    {
+      "id": "20261215-61cc1589",
+      "title": "Haveli, Tecsys'i 897 milyon dolara alıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/15/us-private-equity-firm-haveli-investments-lp-buying-tecsys-inc-for-897m/",
+      "publishedAt": "2026-12-15T12:43:23.637Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "ABD'li özel sermaye şirketi, bulut tabanlı tedarik zinciri yazılımı üreten şirketle anlaştı.",
+      "meaning": "TSX'teki küçük yazılım şirketleri yeni alıcıların hedefi olabilir."
+    },
+    {
+      "id": "20261215-64a1f27f",
+      "title": "Ottawa planladığı milyarları harcayamadı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/15/ottawa-failed-to-get-billions-in-planned-spending-out-the-door-budget-watchdog/",
+      "publishedAt": "2026-12-15T17:41:21.675Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Bütçe denetçisine göre hükümet geçen mali yılda planladığı harcamanın milyarlarca dolarlık bölümünü yapamadı.",
+      "meaning": "Altyapı ve savunma harcamalarının büyümeye katkısı beklenenden geç gelebilir."
+    },
+    {
+      "id": "20261215-b80ee047",
+      "title": "Toptan satışlar ekimde yüzde 0,8 düştü",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/15/statistics-canada-reports-wholesale-sales-down-in-october-as-auto-sector-falls/",
+      "publishedAt": "2026-12-15T15:55:56.854Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Gerilemede otomotiv sektörü etkili oldu.",
+      "meaning": "Perakende ve büyüme verilerinin de zayıf gelebileceğini gösterebilir."
+    },
+    {
+      "id": "20261215-dd2d656a",
+      "title": "Ottawa: Siber saldırılara karşı evde nakit bulundurun",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/15/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yeni değerlendirme, Çin ve Rusya'nın çatışma halinde çevrim içi saldırılara hazırlandığını belirtiyor.",
+      "meaning": "Bankalar ve ödeme şirketleri dayanıklılık yatırımlarını artırabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261215-317b552d",
+      "title": "Starbucks Kanada'da 100 kafeyi yeniliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/starbucks-to-renovate-100-canadian-coffee-shops-with-redesigned-espresso-bar-new-seating/",
+      "publishedAt": "2026-12-15T16:04:48.011Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yeni düzende espresso barı değişecek ve mobil siparişlere ayrı bir alan açılacak.",
+      "meaning": "Dunkin'in dönüşü öncesinde müşteri sadakatini koruma hamlesi olabilir."
+    },
+    {
+      "id": "20261215-e702d2d5",
+      "title": "Algoma Steel'e 31,5 milyon dolarlık federal destek",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/15/feds-announce-315m-to-fund-design-of-two-major-projects-at-algoma-steel/",
+      "publishedAt": "2026-12-15T23:39:11.351Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kaynak, levha tesisinin yenilenmesi ve yeni yapısal çelik hattının tasarımı için kullanılacak.",
+      "meaning": "ABD vergilerine karşı iç pazara yönelik üretim güçlenebilir."
+    },
+    {
+      "id": "20261215-db081d2f",
+      "title": "SoftBank yapay zekâda savunmada",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-15T05:00:28.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "FT, Masayoshi Son'un büyük yapay zekâ yatırımlarını savunmak zorunda kaldığını yazıyor.",
+      "meaning": "Finansman baskısı artarsa SoftBank varlık satabilir."
     }
   ]
 }

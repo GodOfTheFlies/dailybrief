@@ -80,6 +80,84 @@
       "summary": "Yıllık büyüme yüzde 3 oldu. Reuters'a göre yıl genelinin resmî tahminin biraz altında kalması bekleniyor.",
       "meaning": "Ilımlı büyüme dezenflasyona yardım edebilir, ama şirket gelirlerini baskılayabilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261202-e3fd5d5d",
+      "title": "Reuters anketi: Kanada doları gelecek yıl toparlanacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/currencies/2026/12/02/canadian-dollar-seen-rebounding-as-fiscal-spending-boosts-growth-outlook/",
+      "publishedAt": "2026-12-02T14:43:36.802Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Analistler, artan kamu harcamalarının ekonomiyi desteklemesiyle para biriminin son kayıplarının bir kısmını geri alacağını düşünüyor.",
+      "meaning": "Güçlenen dolar ithalat fiyatlarını ve enflasyonu hafifletebilir."
+    },
+    {
+      "id": "20261202-31d7a0d2",
+      "title": "Eski başkan Poloz, Carney'nin yatırım planını destekledi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/02/former-bank-of-canada-head-poloz-backs-carneys-push-to-stoke-investment/",
+      "publishedAt": "2026-12-02T20:52:45.343Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Bank of Canada'nın eski başkanı Stephen Poloz, federal hükümetin yatırımları artırmaya dayanan ekonomi stratejisine onay verdi.",
+      "meaning": "Destek, planın piyasalardaki inandırıcılığını artırabilir."
+    },
+    {
+      "id": "20261202-241043b2",
+      "title": "Kanada'da otomobil satışlarında beş aylık artış bitti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/02/auto-sales-in-november-drop-49-per-cent-desrosiers/",
+      "publishedAt": "2026-12-02T18:03:54.351Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "DesRosiers'e göre kasımda 135 bin araç satıldı. Satışlar geçen yılın altında kaldı.",
+      "meaning": "Yükselen faizlerin büyük tutarlı tüketimi yavaşlattığını gösterebilir."
+    },
+    {
+      "id": "20261202-7a0b3b51",
+      "title": "Alberta'nın boru hattı yasası meclisten geçti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/",
+      "publishedAt": "2026-12-03T00:22:57.715Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yasa, eyalete doğal gaz boru hatlarının planlanmasında daha fazla yetki veriyor. TC ve Canadian Utilities destek açıkladı.",
+      "meaning": "Petrol kumu ve veri merkezi talebi için yeni hatların önü açılabilir."
+    },
+    {
+      "id": "20261202-45fcc5a9",
+      "title": "Ford Kanada'da 83 bin aracı geri çağırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ford-recalls-800k-vehicles-globally-after-deaths-linked-to-exhaust-part-leaks/",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Dünya genelinde 800 bin aracı kapsayan çağrının nedeni, çatlayan katalitik konvertörden kabine ölümcül gaz sızması riski.",
+      "meaning": "Garanti maliyeti ve dava riski Ford'un marjını etkileyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261202-34ebb74e",
+      "title": "Jeff Dean'in yapay zekâ girişimi 1,2 milyar dolar topladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/",
+      "publishedAt": "2026-12-02T21:27:55.167Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Google'ın eski baş bilim insanının kurucu ortağı olduğu Discovery Loop, bu tutarı tohum turunda aldı.",
+      "meaning": "Üst düzey araştırmacıların ayrılması Google için yetenek kaybı riskini artırabilir."
+    },
+    {
+      "id": "20261202-19255786",
+      "title": "Starbucks satın alma fırsatlarına bakıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/02/starbucks-cfo-sees-potential-in-acquisitions-leveraging-company-assets/",
+      "publishedAt": "2026-12-02T21:32:19.972Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "CFO Cathy Smith, sadakat programından ve dağıtım ağından yararlanabilecek işletmelerin ilgilerini çektiğini söyledi.",
+      "meaning": "Organik büyüme yavaşlarsa satın almalar daha büyük rol oynayabilir."
     }
   ]
 }

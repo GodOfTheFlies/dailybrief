@@ -69,6 +69,85 @@
       "paywall": true,
       "summary": "Trump, İran'a karşı hemen askeri adım atmayacağını söyledi. Güçlü dolar ve artan ABD stokları da fiyatı düşürdü.",
       "meaning": "Kalıcı olursa enflasyon baskısını azaltabilir."
+    },
+    {
+      "id": "20261223-af1a8db8",
+      "title": "Otomobil vergileri üretimi ABD'ye taşıyamadı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-trump-tariffs-canadian-mexican-autos-failed-to-shift-production-to-us/",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Globe, Kanada ve Meksika araçlarına uygulanan vergilerin beklenen kaymayı yaratmadığını yazıyor. Verginin 1 Ocak'ta iki katına çıkma tehdidi sürüyor.",
+      "meaning": "Şirketler yeni yatırım yerine beklemeyi tercih edebilir."
+    },
+    {
+      "id": "20261223-354f94dd",
+      "title": "TSX tatil öncesi 300 puan kazandı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/23/sptsx-composite-index-up-more-than-300-points-us-markets-also-rise/",
+      "publishedAt": "2026-12-23T21:46:09.644Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hammadde hisseleri öne çıktı. Endeks iki haftanın en yüksek düzeyine ulaştı.",
+      "meaning": "Ralli düşük hacimle geldiği için ocakta sınanabilir."
+    },
+    {
+      "id": "20261223-ea529659",
+      "title": "Dow 50.000'in üzerinde kapattı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-world-stocks-are-mixed-after-chip-stocks-sank-on-wall-street/",
+      "publishedAt": "2026-12-23T10:15:05.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "ABD enflasyon verisi temkin yaratsa da hisseler günü artıda bitirdi.",
+      "meaning": "Yatırımcılar yeni faiz artışlarını taşınabilir görüyor olabilir."
+    },
+    {
+      "id": "20261223-3099fde3",
+      "title": "Yolcu şikâyetlerinde kararlar çoğunlukla Air Canada lehine",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-air-canada-canadian-transportation-agency-decisions/",
+      "publishedAt": "2026-12-24T00:05:33.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Globe'un verilerine göre rakipler davaların yarısından azını kazanıyor.",
+      "meaning": "Yolcu hakları kurallarının sıkılaştırılması gündeme gelebilir."
+    },
+    {
+      "id": "20261223-4ae7d73e",
+      "title": "Brookfield, Avustralya'daki demiryolu ağını satıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/brookfield-infrastructure-sells-rail-network-arc-to-the-state-of-western-australia/",
+      "publishedAt": "2026-12-23T14:31:13.150Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Arc ağını Batı Avustralya eyaleti alıyor.",
+      "meaning": "Brookfield'ın olgun varlıkları satıp yeni yatırımlara yönelmesinin örneği olabilir."
+    },
+    {
+      "id": "20261223-a95efe44",
+      "title": "ATM'lerde küçük banknot talebi arttı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/warnings-of-cyber-disruptions-spur-demand-for-small-bills-at-canadian-atms/",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümetin siber saldırı uyarısı ve mevduat sigortacısının paylaşımı nakit çekimini hızlandırdı.",
+      "meaning": "Etki yılbaşından sonra azalabilir.",
+      "followUpOf": "20261221-eebca84c",
+      "dateOnly": true
+    },
+    {
+      "id": "20261223-195cc899",
+      "title": "Yeni bütçe denetçisi büyük harcamaları izliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/23/at-a-hinge-moment-for-canadas-economy-ottawas-budget-watchdog-follows-the-money/",
+      "publishedAt": "2026-12-23T14:53:17.267Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Parlamentonun yeni görevlisi, ekonominin dönüm noktasında kamu maliyesindeki risklere bakıyor.",
+      "meaning": "Bağımsız tahminler, hükümetin açık hedeflerini zorlayabilir."
     }
   ]
 }

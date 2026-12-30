@@ -71,6 +71,86 @@
       "paywall": true,
       "summary": "Eleştirmenler, kâr odaklı yapının iklim verisi akışını etkileyeceğini söylüyor.",
       "meaning": "Şirketlerin ve fonların veri maliyeti artabilir."
+    },
+    {
+      "id": "20261227-d48730df",
+      "title": "Ottawa'nın Cohere bahsi soru işareti yaratıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
+      "publishedAt": "2026-12-27T12:42:27.941Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Carney, şirketin Kanada'ya küresel yapay zekâ kurallarında söz hakkı verdiğini söylüyor. Eleştirenler ise risklere dikkat çekiyor.",
+      "meaning": "Kamu desteği tek bir şirkete bağımlılığı artırabilir."
+    },
+    {
+      "id": "20261227-2e1db19c",
+      "title": "UniUni kayyuma geçti, paketler ortada kaldı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/",
+      "publishedAt": "2026-12-28T00:53:50.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Sektör tahminlerine göre bir milyona kadar gönderi etkilenmiş olabilir.",
+      "meaning": "Çevrim içi satıcılar Canada Post ve büyük kargo şirketlerine dönebilir."
+    },
+    {
+      "id": "20261227-d25db690",
+      "title": "Rogers olayı Doğu Kanada'daki müşterileri etkilemiş olabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/27/what-to-know-after-rogers-reports-recent-cybersecurity-incident/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirket, internet ve televizyon abonelerinin bir kısmının etkilenmiş olabileceğini belirtti.",
+      "meaning": "Müşteri kaybı ve toplu dava riski doğabilir.",
+      "followUpOf": "20261226-c7959b4d",
+      "dateOnly": true
+    },
+    {
+      "id": "20261227-193234b4",
+      "title": "Altındaki düşüş Hindistan'da kredi piyasasını sarsıyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-28T02:39:01.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "100 milyar dolarlık altın teminatlı kredi piyasasında milyonlarca borçludan ek teminat isteniyor.",
+      "meaning": "Zorunlu altın satışları fiyat üzerindeki baskıyı artırabilir."
+    },
+    {
+      "id": "20261227-2c84e308",
+      "title": "Olam Agri: Gıda ticareti bloklara bölünüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T05:00:11.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Şirketin başkanı, ABD ve Çin çevresinde oluşan blokların küresel piyasayı yeniden şekillendirdiğini söyledi.",
+      "meaning": "Kanola ve buğdayda Kanada iki taraf arasında sıkışabilir."
+    },
+    {
+      "id": "20261227-3915a714",
+      "title": "İtalya'nın bankacılık planı ters tepti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-27T05:00:11.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Hükümet ulusal bir şampiyon yaratmak istedi, ancak kontrolsüz bir birleşme dalgası başladı.",
+      "meaning": "Avrupa'da banka birleşmelerine siyasi müdahale artabilir."
+    },
+    {
+      "id": "20261227-f6ccbdee",
+      "title": "Google, Gemini'ye şifreleme koruması ekledi",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Önlemler, modelin şifre kırmaya yardım etmesi riskini azaltmayı amaçlıyor.",
+      "meaning": "Güvenlik sınırları ürün geliştirmeyi yavaşlatabilir, ama düzenleyici riskini azaltabilir.",
+      "dateOnly": true
     }
   ]
 }

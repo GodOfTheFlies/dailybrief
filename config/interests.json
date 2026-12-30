@@ -3,7 +3,7 @@
   "maxPerCategory": 5,
   "maxPerSource": 5,
   "minGeneral": 2,
-  "exclude": ["best mortgage rates", "best credit card*", "60 saniyede", "horoscope", "crossword", "burç*", "stock price, news, quote", "investors heavily search", "here is what you need to know", "cash distributions", "hedge fund has", "zacks*", "better buy", "should you buy", "motley fool"],
+  "exclude": ["best mortgage rates", "best credit card*", "60 saniyede", "horoscope", "crossword", "burç*", "stock price, news, quote", "investors heavily search", "here is what you need to know", "cash distributions", "hedge fund has", "zacks*", "better buy", "should you buy", "motley fool", "stocks to buy", "stock to buy", "stocks to watch", "dividend stock*", "price target", "market forecast*", "receives a buy", "hold rating", "trending stock", "top picks", "before the bell", "analyst upgrades", "stock looks"],
   "categories": [
     {
       "id": "canada", "label": "Kanada ve TSX", "priority": 1,

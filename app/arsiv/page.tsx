@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getBriefs } from "@/lib/data";
+import { getBriefs, getHeadlines } from "@/lib/data";
 import { longDate } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Arşiv" };
@@ -16,7 +16,7 @@ export default function Archive() {
           <li key={b.date} className="border-t border-rule py-3">
             <Link href={`/arsiv/${b.date}/`} className="font-semibold text-accent underline-offset-2 hover:underline">{longDate(b.date)}</Link>
             <p className="font-serif text-lg leading-snug">{b.items[0].title}</p>
-            <p className="text-xs text-muted">{b.items.length} haber</p>
+            <p className="text-xs text-muted">{b.items.length} özet, {getHeadlines(b).length} başlık</p>
           </li>
         ))}
       </ul>

@@ -80,6 +80,96 @@
       "paywall": true,
       "summary": "CSI 300 endeksi, pandemiden bu yana en büyük yıllık kaybına gidiyor. Satışın merkezinde teknoloji var.",
       "meaning": "Zayıf Çin piyasası emtia talebi beklentilerini de düşürebilir."
+    },
+    {
+      "id": "20261228-99ab5d92",
+      "title": "ABD mal ticareti açığı rekor kırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge/",
+      "publishedAt": "2026-12-28T19:29:28.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yapay zekâ altyapısı için yapılan ithalat kasım açığını büyüttü.",
+      "meaning": "Net ihracat dördüncü çeyrek büyümesini aşağı çekebilir."
+    },
+    {
+      "id": "20261228-bcce06b9",
+      "title": "Havayolları zorlu 2026'nın ardından umut arıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-after-rough-2026-airlines-hope-for-better-year/",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Yakıt fiyatındaki sıçrama şirketleri sınadı. Yeni yılda daha fazla zarar bekleyenler var.",
+      "meaning": "Zayıf şirketlerin elenmesi, kalanların fiyat gücünü artırabilir."
+    },
+    {
+      "id": "20261228-2feb3f9c",
+      "title": "Kanadalıların çoğu Stellantis anlaşmasına karşı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/28/majority-of-canadians-oppose-477m-government-stellantis-deal-nanos/",
+      "publishedAt": "2026-12-28T13:38:16.510Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Nanos anketinde her beş kişiden üçü, üç yılda 477 milyon dolara kadar verilecek desteği onaylamıyor.",
+      "meaning": "Hükümet, sonraki anlaşmalarda üretim garantisi istemek zorunda kalabilir.",
+      "followUpOf": "20261219-2b35ae6b"
+    },
+    {
+      "id": "20261228-9a5cf77a",
+      "title": "BRP vergilere dayanıyor, şimdiki risk ılık hava",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-ski-doo-maker-brp-mild-weather-poses-business-risk/",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Yaz ve sonbahardaki kar motosikleti siparişleri güçlüydü. Kar az yağarsa indirimler gelebilir.",
+      "meaning": "Stoklar birikirse gelecek yılın üretimi kısılabilir.",
+      "followUpOf": "20261203-1780fe2f"
+    },
+    {
+      "id": "20261228-f2363b28",
+      "title": "Ericsson: Avrupa telekomu birleşmeli",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "publishedAt": "2026-12-28T05:00:02.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Per Narvinger, Starlink ve daha büyük rakiplere karşı ölçek gerektiğini söyledi.",
+      "meaning": "AB rekabet kuralları gevşerse birleşme dalgası başlayabilir."
+    },
+    {
+      "id": "20261228-d1fb8735",
+      "title": "Özel sermaye İngiliz emeklilik fonlarına göz dikti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-28T05:46:01.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "FT, tasarrufların daha büyük kısmının özel varlıklara yönlendirilmesi fikrini inceliyor.",
+      "meaning": "Yüksek ücretler ve düşük likidite tasarruf sahipleri için risk olabilir."
+    },
+    {
+      "id": "20261228-52ffe048",
+      "title": "Kanada'da sadakat programları değişti",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-2027-canadian-loyalty-program-credit-card-changes/",
+      "publishedAt": "2026-12-28T16:55:20.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Air Miles markasını yeniledi, Aeroplan puanlarının geçerlilik süresi iki katına çıktı.",
+      "meaning": "Bankalar ve havayolları müşteri için daha sert rekabet edebilir."
+    },
+    {
+      "id": "20261228-0deadf35",
+      "title": "Euro bölgesi faizleri aralık başından beri en yüksekte",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+      "publishedAt": "2026-12-28T14:34:26.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Yatırımcılar, ABD'nin Küba saldırısının sonuçlarını izliyor.",
+      "meaning": "Jeopolitik risk ile enflasyon kaygısı birbirini dengeliyor olabilir."
     }
   ]
 }

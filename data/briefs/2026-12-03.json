@@ -70,6 +70,83 @@
       "paywall": true,
       "summary": "Hükümetin \"dünyanın en yüksek özel jet vergisi\" dediği vergi, en büyük uçaklarda yolcu başına neredeyse 6.000 sterline ulaşacak.",
       "meaning": "Başka ülkeler örnek alırsa iş jeti talebi için olumsuz bir emsal oluşabilir."
+    },
+    {
+      "id": "20261203-4bcd1cce",
+      "title": "Toronto'da konut satışları kasımda düştü",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/12/03/toronto-home-sales-fall-in-november-but-board-optimistic-buyers-will-return-in-2027/",
+      "publishedAt": "2026-12-03T18:29:07.593Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Emlak kuruluna göre düşen fiyatlar, yükselen mortgage faizlerinin etkisini kısmen dengeledi. Kurul alıcıların 2027'de dönmesini bekliyor.",
+      "meaning": "Faizler artmayı sürdürürse toparlanma gecikebilir."
+    },
+    {
+      "id": "20261203-45d302b6",
+      "title": "TD'nin gündemi hâlâ kara para aklama düzeltmeleri",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/us-remediation-efforts-remain-a-priority-for-td-bank-as-it-reports-higher-q4-profit/",
+      "publishedAt": "2026-12-03T18:24:29.333Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Banka yüksek kâr açıklarken ABD'deki uyum çalışmalarının önceliğini koruduğunu ve maliyetlere daha çok odaklandığını belirtti.",
+      "meaning": "Uyum harcamaları ABD'deki büyümeyi sınırlamaya devam edebilir."
+    },
+    {
+      "id": "20261203-e1a98296",
+      "title": "Kanadalılar 2027'de markete daha fazla ödeyecek",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/03/a-just-released-report-predicts-how-much-more-canadians-will-pay-for-groceries-in-2027/",
+      "publishedAt": "2026-12-03T15:06:10.391Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yeni yayımlanan bir rapor, gıda faturasının gelecek yıl da artacağını öngörüyor.",
+      "meaning": "Tüketici indirim marketlerine yönelirse Loblaw ve Dollarama gibi zincirler avantaj sağlayabilir."
+    },
+    {
+      "id": "20261203-f9453b36",
+      "title": "Alberta, Quebecor'un Telus teklifine karşı çıktı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/alberta-government-comes-out-against-quebecors-proposed-takeover-of-telus/",
+      "publishedAt": "2026-12-03T20:04:05.135Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Eyalet, birleşmenin yerel ekonomiye ve istihdama etkilerinin dikkate alınmasını federal hükümetten istedi.",
+      "meaning": "Siyasi itiraz, düzenleyici onay sürecini uzatabilir."
+    },
+    {
+      "id": "20261203-1780fe2f",
+      "title": "Gümrük vergileri BRP'nin kârını eritti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/brp-reports-q3-profit-down-from-year-ago-revenue-up-nearly-10-per-cent/",
+      "publishedAt": "2026-12-03T21:56:53.831Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ski-Doo üreticisi gelirini artırdı ve beklentileri aştı, ancak vergiler kârın büyük bir bölümünü götürdü.",
+      "meaning": "ABD'ye satış yapan Kanadalı üreticilerin marjlarına dair bir örnek olabilir."
+    },
+    {
+      "id": "20261203-31c3cc0c",
+      "title": "Doğu Kanada'da tatil uçuşları grev riski altında",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/air-travel-could-be-disrupted-in-eastern-canada-this-holiday-season/",
+      "publishedAt": "2026-12-03T14:36:27.249Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "PAL Airlines için ve Air Canada adına uçan pilotlar gelecek hafta greve gidebilir.",
+      "meaning": "Atlantik eyaletlerindeki bölgesel hatlar aksayabilir."
+    },
+    {
+      "id": "20261203-67de21d1",
+      "title": "LCBO'da Kanada içkilerinin satışı arttı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/03/amid-us-alcohol-ban-lcbo-sees-growth-in-canadian-products/",
+      "publishedAt": "2026-12-03T19:45:36.843Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "ABD içkilerine satış yasağı sürerken Kanada şarabı ve viskisinin satışı belirgin biçimde yükseldi.",
+      "meaning": "Yasak kalkarsa kazanımların ne kadarının kalıcı olduğu görülebilir."
     }
   ]
 }

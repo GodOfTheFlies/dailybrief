@@ -70,6 +70,83 @@
       "paywall": false,
       "summary": "CMHC'ye göre oran yaklaşık otuz yılın en yüksek düzeyinde. Kira artışı da bu yıl yavaşladı.",
       "meaning": "Konut kaynaklı enflasyon daha da hafifleyebilir."
+    },
+    {
+      "id": "20261208-3e2d9f30",
+      "title": "Air Canada'nın yeni CEO'sunu çalkantılı bir sektör bekliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/a-turnaround-specialist-air-canadas-new-ceo-will-face-an-industry-in-turmoil/",
+      "publishedAt": "2026-12-08T11:11:34.407Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket 1 Eylül'den beri kalıcı bir başkan olmadan yönetiliyor.",
+      "meaning": "Yeni yönetim maliyet kesintilerini ve ağ değişikliğini hızlandırabilir."
+    },
+    {
+      "id": "20261208-caf130f3",
+      "title": "Air Canada hizmet sıralamasında dipte",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/08/air-canada-among-worlds-lowest-ranked-airlines-report-finds/",
+      "publishedAt": "2026-12-08T23:38:50.303Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "2026 AirHelp puanlamasında şirket dünyanın en düşük notlu havayolları arasında yer aldı. Kanadalılar arasında WestJet önde.",
+      "meaning": "Kötü itibar, iş yolcusunu kaybetme riskini artırabilir."
+    },
+    {
+      "id": "20261208-ebb76987",
+      "title": "AltaGas, B.C.'deki LPG terminalini büyütüyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/altagas-vopak-approve-next-expansion-to-bc-petroleum-gas-export-terminal/",
+      "publishedAt": "2026-12-08T17:30:15.584Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirket ve ortağı, Batı Kıyısı'ndaki ihracat terminalinde büyük genişleme kararı aldı.",
+      "meaning": "Kanada'nın enerji ihracatında Asya'nın payı artabilir."
+    },
+    {
+      "id": "20261208-86c4af01",
+      "title": "Newfoundland'da Québec hidroelektrik anlaşmasına tepki",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/08/in-newfoundland-and-labrador-criticism-of-a-new-hydro-deal-with-quebec-is-mounting/",
+      "publishedAt": "2026-12-08T23:12:38.222Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Eski bir danışma panelinin üyeleri, taslağın eyaletin çıkarını öncelemediğini söylüyor.",
+      "meaning": "Anlaşma yeniden açılırsa Hydro-Québec'in uzun vadeli arz planı belirsizleşebilir."
+    },
+    {
+      "id": "20261208-406fb8f4",
+      "title": "Bir Kanada bankası daha işlem ücretini kaldırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/rbc-joins-bmo-in-removing-some-trading-fees-to-attract-more-retail-clients/",
+      "publishedAt": "2026-12-08T21:52:06.017Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Büyük bankalardan biri, bireysel yatırım platformunda alım satım ücretlerini sıfırladı.",
+      "meaning": "Wealthsimple ve diğer platformlarla rekabet, bankaların komisyon gelirini azaltabilir."
+    },
+    {
+      "id": "20261208-2f22bc26",
+      "title": "Cinven kendi hissesinden satmayı düşünüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-08T05:00:29.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "İngiliz özel sermaye şirketi dışarıdan bir yatırımcı alıp parayı yeni fonuna koymayı değerlendiriyor.",
+      "meaning": "Fon toplamanın zorlaştığına işaret edebilir."
+    },
+    {
+      "id": "20261208-f7b46311",
+      "title": "Liberaller Ontario'da ara seçim kazandı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/08/liberals-projected-to-flip-seats-from-conservatives-bloc-ndp-retain-lone-seat-in-quebec-live-updates-here/",
+      "publishedAt": "2026-12-08T06:43:12.724Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "CTV'ye göre parti, Muhafazakârların yaklaşık 20 yıldır elinde tuttuğu Brantford bölgesini aldı. NDP de Québec'te bir sandalye kazandı.",
+      "meaning": "Daha güçlü bir meclis, büyük proje yasalarını kolaylaştırabilir."
     }
   ]
 }

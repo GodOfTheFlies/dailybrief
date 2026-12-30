@@ -69,6 +69,74 @@
       "summary": "İki kuruluş da enflasyon ve faizlerin gelecek yıl gerileyeceğini öngörüyor.",
       "meaning": "Beklenti gerçekleşirse banka hisseleri ve TL tahvilleri desteklenebilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261221-11fa6c64",
+      "title": "ABD, Kanada'ya 16 Black Hawk satışını onayladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/21/us-approves-sale-of-16-black-hawk-helicopters-to-canada-in-18-billion-package/",
+      "publishedAt": "2026-12-22T00:25:47.197Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Askeri paketin değeri yaklaşık 1,8 milyar dolar.",
+      "meaning": "Ticaret gerilimine rağmen savunma alımlarında ABD'ye bağımlılık sürebilir."
+    },
+    {
+      "id": "20261221-eebca84c",
+      "title": "Ottawa: 72 saate yetecek nakit bulundurun",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/ottawa-advises-canadians-to-keep-cash-reserve-to-cover-72-hours-worth-of-essentials/",
+      "publishedAt": "2026-12-21T22:06:47.405Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümet, temel ihtiyaçları karşılayacak miktarda nakit önerdi.",
+      "meaning": "Bankalar şube ve ATM stoklarını artırmak zorunda kalabilir.",
+      "followUpOf": "20261220-fc8e197c"
+    },
+    {
+      "id": "20261221-ff5dd55e",
+      "title": "ABD büyükelçisinden yumuşak mesaj",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/21/good-neighbours-they-dont-always-agree-us-ambassador-shares-year-end-message-on-canada-us-trade-relations/",
+      "publishedAt": "2026-12-21T22:19:21.809Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Pete Hoekstra, gergin geçen yılın ardından 2027 için ortaklık vurgusu yaptı.",
+      "meaning": "Söylemdeki yumuşama, 1 Ocak vergilerinin ertelenme ihtimalini artırabilir."
+    },
+    {
+      "id": "20261221-6df63c0a",
+      "title": "Air Canada Haziran 2027'de yeni bir ülkeye uçacak",
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/travel/air-canada-enters-entire-market?.tsrc=rss",
+      "publishedAt": "2026-12-21T18:18:11.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket, ağını yeni bir pazarla genişletiyor.",
+      "meaning": "Zayıf hatlardan boşalan uçaklar daha kârlı pazarlara kaydırılıyor olabilir."
+    },
+    {
+      "id": "20261221-3d591c02",
+      "title": "AB havayollarının sahiplik kuralı pahalıya geliyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/347c47dd-63f1-4bab-bee3-36730f9a55a6?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-21T05:00:12.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "FT yorumuna göre sermaye sağlayabilecek yatırımcıların sınırlanması, zor durumdaki sektörün maliyetini artırıyor.",
+      "meaning": "Kurallar gevşerse Avrupa'da havayolu birleşmeleri hızlanabilir."
+    },
+    {
+      "id": "20261221-defac83b",
+      "title": "Suudi petrol ihracatı sekiz ayın zirvesinde",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Veriler ekim ayını kapsıyor.",
+      "meaning": "Artan arz, jeopolitik risklerin fiyatı yükseltmesini sınırlayabilir.",
+      "dateOnly": true
     }
   ]
 }

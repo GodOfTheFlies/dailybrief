@@ -3,7 +3,7 @@
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import type { z } from "zod";
-import { briefSchema, inboxSchema, jobsSchema, seenJobsSchema, widgetEnvelope, type Brief } from "../lib/schema.ts";
+import { briefSchema, headlinesSchema, inboxSchema, jobsSchema, seenJobsSchema, widgetEnvelope, type Brief } from "../lib/schema.ts";
 import { ROOT, readJson } from "./lib/util.ts";
 
 const strict = process.argv.includes("--strict");
@@ -28,6 +28,11 @@ for (const f of (existsSync(dir) ? readdirSync(dir) : []).filter((f) => f !== ".
   if (!b) continue;
   if (f !== `${b.date}.json`) errors.push(`data/briefs/${f}: dosya adı ile date (${b.date}) uyuşmuyor`);
   briefs.push(b);
+}
+const heads = join(ROOT, "data/headlines");
+for (const f of existsSync(heads) ? readdirSync(heads) : []) {
+  const h = check(`data/headlines/${f}`, headlinesSchema);
+  if (h && f !== `${h.date}.json`) errors.push(`data/headlines/${f}: dosya adı ile date uyuşmuyor`);
 }
 const owner = new Map<string, string>();
 for (const b of briefs) for (const i of b.items) {

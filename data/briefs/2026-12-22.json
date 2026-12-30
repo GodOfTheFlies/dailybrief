@@ -81,6 +81,86 @@
       "summary": "Hazine ve Maliye Bakanı, enflasyondaki düşüşün petrol fiyatlarının seyrine bağlı olduğunu söyledi.",
       "meaning": "Orta Doğu gerilimi, TCMB'nin faiz yolunu doğrudan etkileyebilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261222-c4933cfe",
+      "title": "Kanada enerji ve tarımda yeni alıcı buldu, sanayide zorlanıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/22/canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/",
+      "publishedAt": "2026-12-22T21:47:02.253Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ham petrol, altın ve kanola yeni pazarlara satıldı. İmalat ürünlerinde aynı başarı sağlanamadı.",
+      "meaning": "İhracat hammaddeye daha bağımlı hale gelebilir."
+    },
+    {
+      "id": "20261222-f66221db",
+      "title": "Ahşap üreticileri bürokrasiden şikâyetçi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/22/forget-tinsel-canadian-engineered-wood-producers-say-trees-are-covered-in-red-tape/",
+      "publishedAt": "2026-12-22T19:57:13.131Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümet ormancılığı yüksek katma değerli ürünlerle canlandırmak istiyor. Üreticiler ise kuralların bunu zorlaştırdığını söylüyor.",
+      "meaning": "Konut inşaatındaki yavaşlama sektörü ayrıca baskılayabilir."
+    },
+    {
+      "id": "20261222-ed3e9403",
+      "title": "Paul Martin'in mirası: Kişi başı yılda 870 dolara varan tasarruf",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-paul-martin-prime-minister-fiscal-legacy/",
+      "publishedAt": "2026-12-22T19:19:23.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Globe'a göre düşük kamu borcu, mortgage ve işletme kredilerinde hâlâ daha düşük faiz sağlıyor.",
+      "meaning": "Artan bütçe açıkları bu avantajı zamanla azaltabilir."
+    },
+    {
+      "id": "20261222-6f2044ec",
+      "title": "Galaxy Digital, BitGo'ya 100 milyon dolar ödeyecek",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaHVaLXBZR3pHMGN0WklYWmlCQzI5eHR5Q0ZNWWpZTTJpMUZIbGhmRTVyeFlNN2otWTFIQXBPTUhUeGM5ekZ1b3hKd3RrZEQxd2hlTVNGR1lJdlhlTW5Wd0loOHdueVhNUFgxTHNiRENlRHZ3Mm1xekpCNTRFSk15VDRKSzhGOGhlTTNJQzNaWDQ2WUs0VVVQUk1PamtLN2NYRG01OVhWeXRNOUhMb2RQV2ZDRWVmT25MYkYwbldPYVU?oc=5",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Karar, iki kripto şirketinin gerçekleşmeyen birleşmesiyle ilgili.",
+      "meaning": "Birleşme sözleşmelerindeki fesih maddeleri daha sıkı pazarlık edilebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261222-8aa62d62",
+      "title": "Türk iş dünyası kredi desteği istiyor",
+      "source": "Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczFBZDdfR3N0WkVhN1RFS3BEZTlGa2hPS3NvVWVnbXpidWJodWNNdktjQ3BjVTAwU3R1cFJJcFFyQVRHSTZpR3c4SG1Dd1M2T1ZTRk1kZUJJTTdVajBKdjBXOFVyek5yUmlSQ2I3c3VKMU11UUpFWDNXbVZSTnUxNTg0ZmI0S1pEZXV4ZjNneUlQeWxTVXZaTENJaEw1VHB5TzJqWTNNT280N3kyampBaF9adUdUdTRS0gG-AUFVX3lxTE5adVR5TXZ6a25zZWpZMFk3c3hDeV9jRGo5dFFzSkVyT3BTSmtzcHFJcjdqbWZaYm5GYUpPWWxnLXVhUzJHSVRfSTlUQ2pvSWo2S0VUU2k2RkZ5X2F0TDZoejFvMm9lRkx5YnVrVlJraGloU3JzdHZ0UHZLbHpQRllyOUdsRVFMRmloNDY4WGI5M1ktdTFLeWN3UXlYWmhfOGN0YUI3aXpkM2k0WmZDZzdKLVlHandnRWF6dHkzSEE?oc=5",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Önde gelen oda, şirketlerin 2027'deki toparlanmayı beklerken finansmanda rahatlamaya ihtiyaç duyduğunu belirtti.",
+      "meaning": "Kredi kuralları gevşerse bankalar büyür, ama dezenflasyon yavaşlayabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261222-0eee0a39",
+      "title": "JetBlue'nun Spirit hamlesi nasıl geri tepti",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/jetblue-3-6b-bet-spirit-170000784.html?.tsrc=rss",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket 2019'dan beri yıllık kâr açıklamadı ve 8 milyar dolardan fazla borç taşıyor.",
+      "meaning": "Borcu yüksek havayolları, yakıt şokunda birleşmeye zorlanabilir."
+    },
+    {
+      "id": "20261222-f7672b26",
+      "title": "Wall Street yapay zekâ kaygısıyla geriledi",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Orta Doğu'daki saldırılar petrolü yükseltirken hisseler değer kaybetti.",
+      "meaning": "Enerji ve teknoloji arasındaki ayrışma sürebilir.",
+      "dateOnly": true
     }
   ]
 }

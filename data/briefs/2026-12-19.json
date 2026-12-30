@@ -57,6 +57,85 @@
       "paywall": true,
       "summary": "Globe and Mail, ülkenin en büyük hisselerine dair yıllık rehberini yayımladı.",
       "meaning": "Yıl sonu portföy değerlendirmesi için veri kaynağı olabilir."
+    },
+    {
+      "id": "20261219-2b35ae6b",
+      "title": "Carney, Stellantis desteğini savundu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/19/there-are-not-guarantees-in-the-economy-pm-carney-defends-stellantis-bailout/",
+      "publishedAt": "2026-12-19T19:38:59.386Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümet, Brampton fabrikasını elde tutmak için yüz milyonlarca dolar veriyor. Tesis şimdilik üretim yapmıyor.",
+      "meaning": "Üretim dönmezse karar siyasi yüke dönüşebilir.",
+      "followUpOf": "20261213-59c2cc10"
+    },
+    {
+      "id": "20261219-2c0c0734",
+      "title": "Potas üreticilerine ABD'de rekabet davası",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/19/saskatchewan-potash-producers-named-in-us-anti-trust-lawsuit/",
+      "publishedAt": "2026-12-19T19:25:38.685Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Saskatchewan'da faaliyet gösteren üç gübre şirketi davada adı geçenler arasında.",
+      "meaning": "Uzun bir dava, Nutrien gibi üreticilerin fiyat gücünü tartışmaya açabilir."
+    },
+    {
+      "id": "20261219-0fa2eeab",
+      "title": "Calgary'de benzin 1 doların altına indi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/19/a-bit-more-jingle-in-their-pockets-gas-prices-plunge-below-1-across-calgary/",
+      "publishedAt": "2026-12-19T22:14:52.786Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Tatil yolculukları öncesinde pompa fiyatları sert düştü.",
+      "meaning": "Tüketicinin elinde diğer harcamalar için daha fazla para kalabilir."
+    },
+    {
+      "id": "20261219-5007a16c",
+      "title": "Sanayi karbon fiyatı reformu yavaş ilerliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/19/as-canada-works-on-industrial-carbon-pricing-it-can-draw-lessons-from-other-markets/",
+      "publishedAt": "2026-12-19T19:22:52.425Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Carney'nin sistemi güçlendirme sözünün üzerinden yaklaşık iki yıl geçti. Haber, başka ülkelerdeki piyasalardan çıkan dersleri inceliyor.",
+      "meaning": "Belirsiz fiyat, karbon yakalama yatırımlarını erteletebilir."
+    },
+    {
+      "id": "20261219-b683cd16",
+      "title": "İkinci bir Google mühendisi yapay zekâ kaygısıyla istifa etti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/19/second-google-engineer-resigns-publicly-amid-ai-concerns/",
+      "publishedAt": "2026-12-19T13:03:16.496Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Mühendis, ayrılığını güvenlik endişeleriyle kamuoyuna duyurdu.",
+      "meaning": "Alphabet üzerindeki iç denetim baskısı artabilir."
+    },
+    {
+      "id": "20261219-63aa8552",
+      "title": "Vertex, Toast kullanımını 33 restoranla genişletti",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-toast-tost-enterprise-220829181.html?.tsrc=rss",
+      "publishedAt": "2026-12-19T22:08:29.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Vertex Hospitality Group 200'den fazla noktada 6.000'i aşkın Toast cihazı ve yazılımı kullanıyor.",
+      "meaning": "Büyük müşterilerdeki genişleme, Toast'un küçük restoran ağırlığını dengeleyebilir."
+    },
+    {
+      "id": "20261219-dfc964cc",
+      "title": "Çin'in yerli lüks markaları Avrupa'ya rakip oluyor",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnhGNTFNTHlCT3lLaHBNRURPRDRuX0QtX0lFODlyVzBuZy02SS1XeDNNSHNNcVJqX01FUTlkNFBuWkh5TUotcmFNRVJ5TmtWa1RKZTNDYmJDUGZRQ2FVYlFhWHFiZnN6aGVDcUJhaEcybGszTXpXZWpOajJnR3JOQ3lfeTA?oc=5",
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "FT, yerel markaların köklü Avrupalı şirketleri zorladığını yazıyor.",
+      "meaning": "Avrupa lüks hisselerinin en büyük pazarı zayıflayabilir.",
+      "dateOnly": true
     }
   ]
 }

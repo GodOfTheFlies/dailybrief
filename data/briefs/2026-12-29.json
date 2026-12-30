@@ -23,7 +23,7 @@
       "paywall": false,
       "summary": "Havayolunun pilotlarla yaptığı ilk geçici sözleşme, çalışanları tutmaya yardım ederken mali yapıya yük getirebilir.",
       "meaning": "Büyüme planı sürerken Porter'ın finansman ihtiyacı artabilir.",
-      "followUpOf": "20261211-d005423c"
+      "followUpOf": "20261217-c24f81a0"
     },
     {
       "id": "20261229-475e0ab4",
@@ -80,6 +80,95 @@
       "paywall": true,
       "summary": "Ontario emeklilik fonu 330 milyon dolar ödemeyi kabul etti. Dava 2019'da başlamıştı.",
       "meaning": "Ödeme fon için yönetilebilir olabilir, ama diğer fonlara yönelik benzer davalar gündeme gelebilir."
+    },
+    {
+      "id": "20261229-91de4e7d",
+      "title": "Sherritt hissesi saldırı sonrası yüzde 90'a varan artış gördü",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/business/cuba-strike-sherritt-stock-9.7476306?cmp=rss",
+      "publishedAt": "2026-12-29T15:53:39.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Şirketin Küba'daki madenleri kapalı ve ayakta kalmaya çalışıyor.",
+      "meaning": "Yatırımcılar Küba'da rejim değişikliği ihtimalini fiyatlıyor olabilir; hareket son derece spekülatif görünüyor."
+    },
+    {
+      "id": "20261229-06605c6d",
+      "title": "ABD 10 yıllık faizi 4 Aralık'tan beri en yüksekte",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-climb-as-markets-shrug-off-us-attack-on-cuba/",
+      "publishedAt": "2026-12-29T10:22:11.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Yapay zekâ kaygısı ve yükselen getiriler hisseleri aşağı çekti. TSX ise hafif arttı.",
+      "meaning": "Yüksek getiri, gelecek yılın ilk günlerinde hisseleri zorlayabilir."
+    },
+    {
+      "id": "20261229-5f65ae23",
+      "title": "FAA, Küba hava sahası yasağını uzattı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-cuba-travel-faa-extends-airspace-ban-after-strikes/",
+      "publishedAt": "2026-12-29T15:37:05.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Kurum, süren askeri faaliyeti gerekçe gösterdi. Avrupa düzenleyicisi de 4 Ocak'a kadar kaçınmayı öneriyor.",
+      "meaning": "Kanadalı havayollarının Karayip maliyetleri yeni yılda da yüksek kalabilir.",
+      "followUpOf": "20261228-a81321b0"
+    },
+    {
+      "id": "20261229-e56e2934",
+      "title": "Ottawa, Mobilicity yatırımcılarına yüz milyonlarca dolar ödeyecek",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-ontario-court-of-appeal-decision-mobility-investors-lawsuit-ottawa/",
+      "publishedAt": "2026-12-29T22:09:52.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Mahkeme, kablosuz iletişim politikasının beklenmedik biçimde değişmesinin yatırımcılara zarar verdiğine hükmetti.",
+      "meaning": "Karar, hükümetin sektör kurallarını değiştirmesini daha riskli hale getirebilir."
+    },
+    {
+      "id": "20261229-1d39a2d5",
+      "title": "Bird Construction, TSX'in yıldızlarından biri oldu",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-bird-construction-tsx-star-carney-pushes-nation-building/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Şirket savunma tesisleri, veri merkezleri ve sosyal altyapı projelerine genişledi.",
+      "meaning": "Kamu yatırımları gecikirse yüksek beklentiler hisseyi kırılgan bırakabilir."
+    },
+    {
+      "id": "20261229-63a9085f",
+      "title": "New Stratus, Venezuela'da iki petrol sözleşmesinde çoğunluğu aldı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/29/canadas-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil-contracts/",
+      "publishedAt": "2026-12-29T19:43:53.482Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Kanadalı üretici, Kolombiya'daki gecikmiş satın almasını da tamamlamaya çalışıyor.",
+      "meaning": "Siyasi risk yüksek olduğundan üretim artışı belirsiz kalabilir."
+    },
+    {
+      "id": "20261229-ff3c1822",
+      "title": "Japonya'da halka arzlar on yılı aşkın sürenin en zayıfında",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T01:36:40.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Tokyo borsasının üst pazarında bu yıl hiçbir şirket halka arz edilmedi.",
+      "meaning": "Şirketler borsa yerine özel sermayeyi tercih ediyor olabilir."
+    },
+    {
+      "id": "20261229-3e01a5d2",
+      "title": "FT: Yapay zekâ harcaması nötr faizi yükseltiyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+      "publishedAt": "2026-12-30T04:30:03.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Gazetenin hesaplarına göre ABD ekonomisini dengeleyen faiz düzeyi yukarı kayıyor.",
+      "meaning": "Fed faizi eski normallerden daha yüksekte tutabilir."
     }
   ]
 }

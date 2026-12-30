@@ -70,6 +70,84 @@
       "summary": "Bir iş dünyası örgütü, kritik alanlarda ilerleme durduğu uyarısını yaptı.",
       "meaning": "Washington'la yapılan çerçeve anlaşmaların uygulanması beklenenden uzun sürebilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261220-3e0ef5ef",
+      "title": "Carney: Halk büyük projeler yasasını destekliyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/pm-carney-insists-canadians-support-c-39-points-to-byelection-victories/",
+      "publishedAt": "2026-12-20T15:23:33.642Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "C-39 federal incelemeleri hızlandırıyor ve iş yasalarını değiştiriyor. Yasa bu hafta kraliyet onayı aldı.",
+      "meaning": "Boru hattı ve maden onayları hızlanabilir, ama sendikalarla gerilim artabilir."
+    },
+    {
+      "id": "20261220-109fd66f",
+      "title": "Haftanın verileri: Kanada ve ABD büyümesi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/20/the-week-ahead-canada-us-monthly-gdp/",
+      "publishedAt": "2026-12-20T11:00:08.671Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Bu hafta iki ülkenin aylık büyüme verileri açıklanacak.",
+      "meaning": "Düşük hacimde veri sürprizleri fiyatları daha sert oynatabilir."
+    },
+    {
+      "id": "20261220-94947557",
+      "title": "IndiGo 1.000'den fazla motor için adım attı",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/indigo-board-approves-cfm-agreements-linked-to-1000-leap-1a-engine-mou",
+      "publishedAt": "2026-12-20T12:39:47.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Hint havayolunun yönetim kurulu, CFM ile LEAP-1A motorlarına yönelik anlaşmaları onayladı.",
+      "meaning": "Airbus A320neo ailesinin üretim artışını destekleyebilir."
+    },
+    {
+      "id": "20261220-e65f655e",
+      "title": "Mevduat sigortacısı siber saldırı mesajı için özür diledi",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-cdic-post-bank-cyberattacks-financial-losses/",
+      "publishedAt": "2026-12-21T02:45:51.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "CDIC'in paylaşımı, tasarrufların güvende olup olmadığı konusunda kafa karıştırdı.",
+      "meaning": "Mevduat sigortasının siber kayıpları kapsamı yeniden tartışılabilir.",
+      "followUpOf": "20261215-dd2d656a"
+    },
+    {
+      "id": "20261220-e2562625",
+      "title": "Airbus, Aircalin'in ilk A350'sini teslim etti",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/airbus-aircalin-first-a350-900-new-caledonia",
+      "publishedAt": "2026-12-20T11:29:38.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Yeni Kaledonya havayolu, ilk A350-900'ünü teslim alarak uzun hatlarına yeni bir uçak ekledi.",
+      "meaning": "Yıl sonu teslimat hedefi için her uçağın önemi artıyor olabilir."
+    },
+    {
+      "id": "20261220-49fd8bc4",
+      "title": "Kanadalılar daha az bahşiş bırakıyor",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/business/canadians-tipping-less-no-tipping-model-9.7467008?cmp=rss",
+      "publishedAt": "2026-12-20T09:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Ankete göre özellikle yemek teslimatında ve kafelerde bahşiş verenlerin oranı düştü.",
+      "meaning": "Hizmet çalışanlarının geliri azalabilir ve işverenlere ücret baskısı gelebilir."
+    },
+    {
+      "id": "20261220-2548f16c",
+      "title": "Etik komiseri: Carney dostluğunu daha erken bildirmeliydi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/20/ethics-commissioner-looking-into-carneys-friendship-with-ceo-rules-out-further-investigation-into-prime-minister/",
+      "publishedAt": "2026-12-20T20:13:31.153Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Karar, Telesat CEO'suyla ilişkisini kapsıyor. Komiser, daha fazla soruşturmaya gerek görmedi.",
+      "meaning": "Telesat'ın devlet sözleşmeleri siyasi tartışma konusu olabilir."
     }
   ]
 }

@@ -83,6 +83,96 @@
       "summary": "Hedef 2027 için de değişmedi.",
       "meaning": "Yüzde 30 civarındaki enflasyonla aradaki fark, hedefin inandırıcılığını zayıflatabilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261218-af7eac71",
+      "title": "Chorus Aviation, Yellowknife'lı Air Tindi'yi alıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group/",
+      "publishedAt": "2026-12-18T12:45:15.844Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Anlaşma, Clairvest'ten madenlere hizmet veren bir şirketi ve havacılık gayrimenkullerini de kapsıyor.",
+      "meaning": "Chorus, Air Canada'ya bağımlılığını azaltabilir."
+    },
+    {
+      "id": "20261218-91523348",
+      "title": "Air Canada'nın ek ücret geliri rekor kırdı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/18/fee-revenues-hit-record-levels-at-air-canada-report-finds/",
+      "publishedAt": "2026-12-18T18:27:02.171Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Rapora göre ücret ve komisyonların gelir içindeki payı büyüyor.",
+      "meaning": "Bu gelirler, yakıt maliyetindeki artışı kısmen karşılayabilir."
+    },
+    {
+      "id": "20261218-6710c8ac",
+      "title": "Sıfır emisyonlu araç satışları üçüncü çeyrekte yüzde 46 arttı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/canadas-zero-emission-vehicles-saw-46-spike-in-annual-sales-last-summer-statcan/",
+      "publishedAt": "2026-12-18T10:11:22.729Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "İstatistik Kurumu, bataryalı araç kayıtlarında yıllık bazda keskin yükseliş bildirdi.",
+      "meaning": "Benzin fiyatının düşmesi, artış hızını dördüncü çeyrekte azaltabilir."
+    },
+    {
+      "id": "20261218-d83ed0f4",
+      "title": "Tilray, Carlsberg'in Kanada işini 100 milyon dolara alıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/18/tilray-buying-carlsbergs-canadian-business-for-100-million/",
+      "publishedAt": "2026-12-18T18:21:16.662Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Şirket, içecek alanını biranın yerleşik markalarıyla büyütüyor.",
+      "meaning": "Kenevir dışı gelirin payı artabilir."
+    },
+    {
+      "id": "20261218-3db1f929",
+      "title": "TSX üç gün üst üste yükseldi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/sptsx-composite-up-more-than-300-points-us-stock-markets-also-rally/",
+      "publishedAt": "2026-12-18T21:49:30.693Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Endeks haftayı yaklaşık 250 puanlık artışla kapattı.",
+      "meaning": "Yıl sonu yükselişi beklentisi güçlenebilir.",
+      "followUpOf": "20261217-40d62652"
+    },
+    {
+      "id": "20261218-87881892",
+      "title": "Hg yazılım şirketlerini satmayı düşünüyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "Teknoloji odaklı fon, yatırımcılarına nakit döndürmek için Visma ve The Access Group birimlerini satabilir.",
+      "meaning": "Özel sermayede çıkışların hızlandığını gösterebilir."
+    },
+    {
+      "id": "20261218-d76bdfac",
+      "title": "Shopify yeniden yükselişte",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-shopify-rallying-e-commerce-ai/",
+      "publishedAt": "2026-12-18T17:45:02.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Globe'a göre yatırımcılar, yapay zekâ yatırımlarının karşılık vermeye başladığını düşünüyor olabilir.",
+      "meaning": "Hisse, TSX'in teknoloji ağırlığını ve oynaklığını artırabilir."
+    },
+    {
+      "id": "20261218-d8c46cda",
+      "title": "Rusya Merkez Bankası faiz artışı uyarısı yaptı",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeU0xVGZWZkMtcUZEdklnMWdDbXh5dDJfSm1IeXVzVUYtYUZqX2xkTlN6M281cDAzdi1rQjY4WjNQTDFOQUZxV0NrcURGTFgweE1iYThxM24yR3NObXg0ZFhMRkY2MHpRYm1FXzZYX2ZKN1BqcE53RlVha2Q4VU5KSHd5SUk0WGZKTjZfM2UyVndCNmxDaW5sd3M0djAxZHItRWppZDlOd2Z0d1JiTmRkSU9QV1R3QjlWZlE?oc=5",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Drone saldırılarının fiyatları yükselttiği belirtildi.",
+      "meaning": "Yakıt arzındaki aksama küresel dizel fiyatlarına yansıyabilir.",
+      "dateOnly": true
     }
   ]
 }

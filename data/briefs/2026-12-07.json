@@ -74,6 +74,95 @@
       "summary": "Rakam ocak-kasım dönemini kapsıyor.",
       "meaning": "Güçlü trafik THY, Pegasus ve havalimanı işletmecileri için olumlu bir gösterge olabilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261207-57b82477",
+      "title": "Berman: Bu hafta gelecek artışlar son olabilir",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/opinion/2026/12/07/fomc-and-boc-to-raise-rates-could-be-the-last-ones-larry-berman/",
+      "publishedAt": "2026-12-07T21:03:58.601Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "BNN yorumcusu Larry Berman, Fed ve Bank of Canada'nın faiz artıracağını, bunların döngünün sonuncusu olabileceğini düşünüyor.",
+      "meaning": "Haklı çıkarsa uzun vadeli tahviller destek bulabilir."
+    },
+    {
+      "id": "20261207-3cd8fd00",
+      "title": "RWT Capital, Delphi'yi alarak iki katına çıktı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investment-trends/2026/12/07/rwt-capital-doubles-in-size-with-delphi-acquisition-as-canada-faces-a-2-trillion-business-ownership-shift/",
+      "publishedAt": "2026-12-07T15:53:22.974Z",
+      "category": "deals",
+      "paywall": false,
+      "summary": "Yatırım bankacısı Reece Tomlinson, yıllarca danışmanlık yaptıktan sonra şirket satın almaya yöneldi. Kanada'da 2 trilyon dolarlık işletmenin el değiştirmesi bekleniyor.",
+      "meaning": "Emekli olan işletme sahipleri, search fund ve ETA modeli için geniş bir fırsat yaratabilir."
+    },
+    {
+      "id": "20261207-ae009321",
+      "title": "Kanadalı bayiler Çinli markalara kural istiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/07/car-dealers-want-chinese-car-companies-to-play-by-canadian-rules/",
+      "publishedAt": "2026-12-07T22:37:37.445Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Çinli markaların satışa başlamasına aylar kala bayi derneği, herkesin aynı kurallara uymasını talep etti.",
+      "meaning": "Ucuz elektrikli modeller mevcut üreticilerin fiyatlarını baskılayabilir."
+    },
+    {
+      "id": "20261207-9c51d2d1",
+      "title": "Veri merkezleri Québec'in elektrik zammına karşı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/07/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing/",
+      "publishedAt": "2026-12-07T20:30:09.555Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Sektör temsilcileri, zammın sektörü yok edeceğini enerji düzenleyicisine anlattı.",
+      "meaning": "Karar, yapay zekâ yatırımlarının hangi eyalete gideceğini etkileyebilir."
+    },
+    {
+      "id": "20261207-96a76e7b",
+      "title": "PAL Airlines pilotlarla ön anlaşmaya vardı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/pal-airlines-reaches-tentative-agreement-with-pilots-heading-off-possible-strike/",
+      "publishedAt": "2026-12-07T21:07:05.345Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Newfoundland merkezli havayolu, tatil öncesi olası grevi önledi.",
+      "meaning": "Air Canada'nın bölgesel uçuşlarındaki aksama riski azalabilir.",
+      "followUpOf": "20261203-31c3cc0c"
+    },
+    {
+      "id": "20261207-e82171c8",
+      "title": "Air Canada bir ülkeye uçuşlarını Ekim 2027'ye kadar durdurdu",
+      "source": "Yahoo Finance",
+      "url": "https://www.thestreet.com/travel/air-canada-exits-bangkok-thailand-market-until-next-fall?.tsrc=rss",
+      "publishedAt": "2026-12-07T22:17:00.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Şirket, 2022'de başlattığı bir hattı iptal etti.",
+      "meaning": "Yüksek yakıt fiyatı zayıf hatların elenmesini hızlandırıyor olabilir."
+    },
+    {
+      "id": "20261207-45a67d46",
+      "title": "Tesla yüzde 10 düştü, yapay zekâ hisseleri de geriledi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/",
+      "publishedAt": "2026-12-07T21:24:57.031Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Nvidia ve diğer yapay zekâ hisseleri Wall Street'i aşağı çekti.",
+      "meaning": "SpaceX birleşmesinin rafa kalkması, Tesla'nın değerlemesini yeniden tartışmaya açabilir."
+    },
+    {
+      "id": "20261207-2d78bd1e",
+      "title": "Interac veri güvenliği olayını doğruladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/07/interac-confirms-ai-assisted-data-security-incident/",
+      "publishedAt": "2026-12-07T22:37:19.630Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yetkisiz bir taraf, yapay zekâ destekli yöntemlerle kritik olmayan raporlama araçlarına erişti.",
+      "meaning": "Kanada ödeme altyapısında güvenlik yatırımları artabilir."
     }
   ]
 }

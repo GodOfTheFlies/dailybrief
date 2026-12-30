@@ -71,6 +71,76 @@
       "paywall": false,
       "summary": "Üç şirket bu hafta sonuç açıklayacak.",
       "meaning": "Air Transat'ın sonucu, yakıt maliyetinin tatil havayollarına etkisini gösterebilir."
+    },
+    {
+      "id": "20261213-4ac20273",
+      "title": "Bankalar 2027'de ABD hisselerinde çift haneli kazanç bekliyor",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamtKaGZuRmxzUzQ0NnV4ZFNKR2doOGtMZHVPa25ZUlFuSVlzYUJQNGFRUVFkWDhpTnhpRW5VVFlVWHpjbms2aU5PWlkwZzBsOU9ROEJyU1J0MlY4anlhTFhDUTgycjJKaElQSHctMmxVc3dxdXZVU2FCX2ZCYkNVR1VYSW8?oc=5",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Wall Street kurumları, yapay zekâ kaygılarının geçici olduğunu düşünüyor.",
+      "meaning": "Ortak iyimserlik, olumsuz sürprizlere karşı piyasayı kırılgan bırakabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-115149c2",
+      "title": "Hedge fonların tahvil işlemleri mercek altında",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRnJFdkMwVF9sb1N4djJsVUx6aExUMUZzakl0Q2U1aUxnbXlZandPWUExMm5JNDhnTE9uWTh5WkZwN3N5TUpwR2dkWmhOVmZUbzVlUEFDYU5FaHA2U3RMeGM3dkU0M05GbTZ0ZHF5VmVCOUlZbTJLQnFzaFZpX2JiV3BXMnI?oc=5",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Küresel düzenleyiciler, devlet tahvillerindeki işlemlere yönelik denetimi artırıyor.",
+      "meaning": "Kaldıraç kısıtlanırsa tahvil piyasasının likiditesi azalabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-5343846e",
+      "title": "Eski başbakan Paul Martin 88 yaşında öldü",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/13/former-prime-minister-paul-martin-dies-at-age-88/",
+      "publishedAt": "2026-12-13T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Maliye bakanlığı döneminde bütçe açığını kapatmış ve Kanada Emeklilik Planı'nı yeniden düzenlemişti.",
+      "meaning": "Mali mirası, bugünkü bütçe açığı tartışmasını yeniden canlandırabilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261213-59c2cc10",
+      "title": "Stellantis desteği tepki çekti",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/13/pretty-outrageous-taxpayers-federation-reacts-to-government-funding-for-stellantis-plant/",
+      "publishedAt": "2026-12-13T20:25:23.262Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Kanada Vergi Mükellefleri Federasyonu, Brampton fabrikasının satışını önlemek için kamu parası kullanılmasını eleştirdi.",
+      "meaning": "Tepki büyürse benzer destek paketleri zorlaşabilir.",
+      "followUpOf": "20261212-20cc082b"
+    },
+    {
+      "id": "20261213-120f3f72",
+      "title": "Istakozda hem üretici hem tüketici umutlu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/13/you-might-actually-get-a-good-price-for-lobster-this-year/",
+      "publishedAt": "2026-12-13T11:00:06.640Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Vergiler ve nakliye maliyetiyle geçen zor yılların ardından sektör kâr ve daha uygun fiyat bekliyor.",
+      "meaning": "Atlantik eyaletlerinin ihracat geliri toparlanabilir."
+    },
+    {
+      "id": "20261213-c9e1af90",
+      "title": "Carney G20 için Miami'de",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/13/whats-on-the-line-for-canada-at-the-g20/",
+      "publishedAt": "2026-12-13T18:56:03.921Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Başbakan, ABD ile olası ticaret anlaşmasının gölgesinde büyük ekonomilerin liderleriyle görüşecek.",
+      "meaning": "İkili görüşmeler, zirvenin ortak bildirisinden daha önemli olabilir."
     }
   ]
 }

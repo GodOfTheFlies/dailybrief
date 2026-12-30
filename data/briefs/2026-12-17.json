@@ -94,6 +94,98 @@
       "paywall": true,
       "summary": "FT, Apollo'nun geçmiş havayolu işlemlerinin easyJet yöneticilerine ne anlattığını inceliyor.",
       "meaning": "Yüksek yakıt maliyeti altındaki havayolları özel sermayenin hedefi olabilir."
+    },
+    {
+      "id": "20261217-4e8ee517",
+      "title": "ECB faizi 25 baz puan artırdı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-european-central-bank-raises-interest-rates-iran-war-inflation/",
+      "publishedAt": "2026-12-17T14:04:07.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "İran savaşının yükselttiği enflasyon karara yön verdi. Analistlere göre bu, serinin son artışı olabilir.",
+      "meaning": "Döngünün bitmesi Avrupa tahvillerini destekleyebilir."
+    },
+    {
+      "id": "20261217-c24f81a0",
+      "title": "Porter pilotları anlaştı, grev önlendi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/porter-pilots-reach-deal-with-airline-averting-strike/",
+      "publishedAt": "2026-12-17T12:59:26.068Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Anlaşma, tatil trafiğinin zirvesinde grev süresinin dolmasına bir günden az kala geldi.",
+      "meaning": "Yolcu kaybı riski kalkarken ücret maliyeti artabilir.",
+      "followUpOf": "20261211-d005423c"
+    },
+    {
+      "id": "20261217-a7a0d337",
+      "title": "RBC hedge fon hizmetlerinde büyümek istiyor",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMW1qWjRoNjR6TnpyTW9yMVJKR0lFQVpfaUYyT2cwYzAzN1plYlpxczNYM21ybE9IbUl2cy1aVm1wWEg5akdwT0VOVU1SWGdrNTRFalFzQlp1VVk5bFFVS3NuUGhCdGQtRE5ZVHNwUDlRNHVaaFJLaE9rQUFsVzZfUERKdGk?oc=5",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Banka, Wall Street'in kazançlı hedge fon hizmetleri alanından pay almayı hedefliyor.",
+      "meaning": "Sermaye piyasası gelirleri artabilir, ama risk de büyüyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261217-50751c9c",
+      "title": "Google, Québec'ten zammı reddetmesini istedi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/17/google-urges-quebecs-energy-regulator-to-reject-proposed-data-centre-rate-hike/",
+      "publishedAt": "2026-12-17T13:50:27.315Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Şirketin avukatı, veri merkezlerine özel yüksek tarifeye düzenleyici önünde karşı çıktı.",
+      "meaning": "Karar, Alphabet'in Kanada yatırım planını etkileyebilir.",
+      "followUpOf": "20261210-f01577fd"
+    },
+    {
+      "id": "20261217-40d62652",
+      "title": "TSX yaklaşık 300 puan yükseldi",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/17/sptsx-composite-up-nearly-300-points-us-stock-markets-also-rally/",
+      "publishedAt": "2026-12-17T21:31:25.152Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hammadde hisseleri yükselişi taşıdı. ABD borsaları da kazançla kapattı.",
+      "meaning": "Haftanın başındaki kayıpların önemli bir kısmı telafi edilmiş olabilir."
+    },
+    {
+      "id": "20261217-7842030b",
+      "title": "WestJet Encore kabin ekibi grev oylamasında",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/badly-exploited-westjet-encore-flight-attendants-engage-in-strike-vote/",
+      "publishedAt": "2026-12-17T20:06:36.902Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "350'den fazla kabin görevlisi greve yetki verilip verilmeyeceğini oyluyor.",
+      "meaning": "Yakıt maliyetiyle uğraşan WestJet için ek baskı oluşabilir."
+    },
+    {
+      "id": "20261217-909c5277",
+      "title": "Globe, Kanada'nın beş büyük havayolunu karşılaştırdı",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-ranking-canadas-best-and-worst-airlines-for-2026/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Gazete, 2026 performansına göre en iyi ve en kötü şirketleri sıraladı.",
+      "meaning": "Hizmet farkları, fiyatların yaklaştığı hatlarda tercihleri belirleyebilir."
+    },
+    {
+      "id": "20261217-da2371ac",
+      "title": "Newfoundland, Québec enerji anlaşmasını oylamaya sunacak",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/17/nl-premier-promises-vote-on-final-quebec-energy-agreements/",
+      "publishedAt": "2026-12-17T23:56:46.593Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hükümet, eleştirilere rağmen Churchill Falls taslağıyla ilerliyor.",
+      "meaning": "Oylama belirsizliği, büyük hidroelektrik yatırımlarının takvimini uzatabilir.",
+      "followUpOf": "20261208-86c4af01"
     }
   ]
 }

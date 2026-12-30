@@ -73,6 +73,76 @@
       "summary": "FT, bilgisayar fiyatlarındaki rekor artışı yapay zekâ patlamasına bağlıyor.",
       "meaning": "Şirketlerin donanım bütçeleri ve mal enflasyonu üzerinde baskı oluşabilir.",
       "dateOnly": true
+    },
+    {
+      "id": "20261212-20cc082b",
+      "title": "Stellantis'e bu yıl 207 milyon dolar daha",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/12/stellantis-to-receive-207m-this-year-in-addition-to-new-477m-funding-deal/",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Tutar, Brampton fabrikasının satışını önlemek için duyurulan 477 milyon dolarlık desteğe ekleniyor.",
+      "meaning": "Kamu desteğinin istihdam garantisi getirip getirmediği tartışılabilir.",
+      "followUpOf": "20261211-da665831",
+      "dateOnly": true
+    },
+    {
+      "id": "20261212-8eed7e07",
+      "title": "GM Oshawa'da 2027 Silverado üretimi başladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/12/gms-oshawa-plant-rolls-out-2027-silverado-during-turbulent-time-in-auto-industry/",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Yeni ağır hizmet kamyoneti, otomotiv sektörü için çalkantılı bir dönemde banttan indi.",
+      "meaning": "Ocakta gelebilecek vergiler, tesisin ABD'ye ihracatını doğrudan etkileyebilir.",
+      "dateOnly": true
+    },
+    {
+      "id": "20261212-734d964c",
+      "title": "TD anketi: Kanadalılar tatilde bütçesini aşıyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/personal-finance/2026/12/12/td-survey-reveals-changes-in-canadian-holiday-spending-habits/",
+      "publishedAt": "2026-12-12T11:30:18.977Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Çoğunluk, sevdikleri için karşılayabileceğinden fazla harcadığını söylüyor.",
+      "meaning": "Tatil satışları güçlü görünürken yılın ilk aylarında borç yükü tüketimi yavaşlatabilir."
+    },
+    {
+      "id": "20261212-0ea60ae1",
+      "title": "Bilgisayar kesintileri ABD'de uçuş iptallerini artırdı",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-12T11:00:08.000Z",
+      "category": "aviation",
+      "paywall": true,
+      "summary": "Şirketler, haftalardır süren teknik kesintiler sonrası panik alışverişi ve seyahat iptalleri bildiriyor.",
+      "meaning": "Yoğun tatil döneminde havayolu gelirleri zarar görebilir."
+    },
+    {
+      "id": "20261212-00e2be47",
+      "title": "Illinois Üniversitesi 3,3 milyar dolarlık fonunu inceliyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-12T11:00:08.000Z",
+      "category": "deals",
+      "paywall": true,
+      "summary": "İki profesör, zayıf getiriyi telafi etmek için yapılan riskli yatırımları sorguladı.",
+      "meaning": "Üniversite fonları özel varlık paylarını yeniden değerlendirebilir."
+    },
+    {
+      "id": "20261212-28425a66",
+      "title": "Nvidia çip satmak yerine kiralamaya yöneliyor",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
+      "publishedAt": "2026-12-12T17:00:00.000Z",
+      "category": "general",
+      "paywall": false,
+      "summary": "Reuters'a göre bu model, eskiyen donanımın riskini şirkete yüklüyor.",
+      "meaning": "Gelir daha düzenli hale gelebilir, ama bilanço riski büyüyebilir.",
+      "dateOnly": true
     }
   ]
 }

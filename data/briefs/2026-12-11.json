@@ -84,6 +84,84 @@
       "paywall": false,
       "summary": "Gelir artışının yavaşlamasıyla borcun gelire oranı üçüncü çeyrekte hafifçe arttı.",
       "meaning": "Faizler yükselirken borçlu hanelerin harcamaları kısılabilir."
+    },
+    {
+      "id": "20261211-1c25c240",
+      "title": "Küresel hisse fonlarından yeniden para çıktı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/11/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets/",
+      "publishedAt": "2026-12-11T12:52:55.446Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "9 Aralık'ta biten haftada yapay zekâ kaygısı ve Fed beklentisi yatırımcıları satışa itti.",
+      "meaning": "Çıkışlar sürerse pahalı büyüme hisseleri daha fazla baskı görebilir."
+    },
+    {
+      "id": "20261211-515accb1",
+      "title": "Kanada enflasyonunda düşüş bekleniyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/11/inflation-expected-to-ease-as-gas-prices-fall-but-risks-from-oil-shock-persist/",
+      "publishedAt": "2026-12-11T20:59:59.716Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Gerileyen benzin fiyatları kasım verisini aşağı çekebilir. Petrol şokundan kalan riskler ise sürüyor.",
+      "meaning": "Beklenti gerçekleşirse Bank of Canada ocakta bekleyebilir."
+    },
+    {
+      "id": "20261211-8209b44e",
+      "title": "Wall Street küresel satışı durdurdu",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
+      "publishedAt": "2026-12-11T21:22:39.604Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Petroldeki düşüş ve dengelenen yapay zekâ hisseleri piyasayı sakinleştirdi.",
+      "meaning": "Toparlanmanın gücü, gelecek enflasyon verisine bağlı olabilir.",
+      "followUpOf": "20261210-7959044a"
+    },
+    {
+      "id": "20261211-64fe6888",
+      "title": "Dunkin' gelecek yıl Kanada'ya dönüyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/11/dunkin-returns-to-canada-next-year-but-winning-over-customers-may-be-a-tall-order/",
+      "publishedAt": "2026-12-11T15:28:20.473Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Girişimin başındaki Peter Mammas ilk kahve makinelerinin yolda olduğunu söyledi. Müşteriyi kazanmak kolay olmayabilir.",
+      "meaning": "Tim Hortons ve McDonald's kahve fiyatlarında rekabete zorlanabilir."
+    },
+    {
+      "id": "20261211-7c5335a8",
+      "title": "Gelir idaresi çalışanları grev oylamasına gidiyor",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/11/workers-at-canada-revenue-agency-to-hold-strike-vote-in-new-year/",
+      "publishedAt": "2026-12-11T12:04:28.059Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "32 bin çalışanı temsil eden sendika, görüşmeler kopunca yeni yılda oylama yapacağını duyurdu.",
+      "meaning": "Grev vergi dönemine denk gelirse iadeler gecikebilir."
+    },
+    {
+      "id": "20261211-0b8436be",
+      "title": "Kapalı New Brunswick kâğıt hamuru fabrikasına alıcı adayı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/11/arbec-signs-intent-letter-as-it-mulls-new-brunswick-mill-purchase-minister/",
+      "publishedAt": "2026-12-11T22:55:04.660Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Sahibi, tesisi almayı düşünen Québec'li bir şirketle niyet mektubu imzaladı.",
+      "meaning": "Anlaşma bölgesel istihdamı kurtarabilir, ama düşük hamur fiyatı risk olabilir."
+    },
+    {
+      "id": "20261211-0a963bbb",
+      "title": "Modi'nin Kanada ziyareti: ticaret ve güven sınavı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/11/from-arms-deals-to-interference-7-things-to-watch-for-during-modis-visit-to-canada/",
+      "publishedAt": "2026-12-11T19:46:12.446Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Hindistan Başbakanı, Toronto ve Ottawa'da ticaret anlaşmasını tamamlamaya çalışacak.",
+      "meaning": "Anlaşma, iki ülke arasındaki siyasi gerginliği yumuşatabilir."
     }
   ]
 }

@@ -113,6 +113,62 @@
       "summary": "FT'ye göre Türkiye, ABD'den F-35 alabilmek için S-400 füze sistemini kaldırıyor. Adım, Washington ile yıllardır süren bir anlaşmazlığı bitirmeyi amaçlıyor.",
       "meaning": "İlişkiler düzelirse Türk varlıklarının risk primi ve savunma şirketleri olumlu etkilenebilir. Sonuç, Washington'ın vereceği karşılığa bağlı.",
       "followUpOf": "20261214-6587b91e"
+    },
+    {
+      "id": "20261230-2c977719",
+      "title": "Soros, aile fonunun kontrolünü vakfına veriyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-30T14:00:03.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Yatırımcı, Soros Fund Management'ın adını da değiştirmeyi planlıyor. Bu, on yılı aşkın sürede yapıdaki ilk büyük değişiklik.",
+      "meaning": "Fonun yatırım ufku, vakfın uzun vadeli harcama ihtiyacına göre değişebilir."
+    },
+    {
+      "id": "20261230-d2e4675b",
+      "title": "Air India'nın 787 alımı Boeing'e destek",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/trump-thanks-air-india-for-buying-boeing-is-the-787-finally-turning-boeing-around?ref=yahoofinance&tlnk=yf-261229-83p3xgv4&.tsrc=rss",
+      "publishedAt": "2026-12-29T22:58:17.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Trump, yeni 787-9'lar için havayoluna teşekkür etti. Motor üreticisi GE Aerospace ticari motor ekipmanı gelirini yüzde 38 artırdı.",
+      "meaning": "Geniş gövde talebi, tedarik zincirindeki şirketlere de yarayabilir."
+    },
+    {
+      "id": "20261230-06b5e6a2",
+      "title": "Altın dördüncü aylık düşüşüne gidiyor",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/altinda-gozler-fed-tutanaklarinda-3799207",
+      "publishedAt": "2026-12-30T05:57:36.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD'nin Küba saldırılarının enflasyonu artıracağı kaygısı tahvil getirilerini yükseltti, altını baskıladı.",
+      "meaning": "Fed tutanakları sıkı çıkarsa düşüş derinleşebilir."
+    },
+    {
+      "id": "20261230-12f91593",
+      "title": "American Airlines uçağı Küba'da mahsur kaldı",
+      "source": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
+      "publishedAt": "2026-12-30T04:03:05.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "Bir Boeing 737-800, ABD saldırılarının ardından Küba'daki bir havalimanından ayrılamıyor.",
+      "meaning": "Olay, çatışma bölgelerinde uçuş ve sigorta kurallarını sıkılaştırabilir."
+    },
+    {
+      "id": "20261230-0a0a4d30",
+      "title": "PAL Airlines pilotları sözleşmeyi onayladı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/30/pal-airlines-pilots-ratify-collective-agreement-reached-with-airline-this-month/",
+      "publishedAt": "2026-12-30T14:02:08.000Z",
+      "category": "aviation",
+      "paywall": false,
+      "summary": "200'den fazla pilot, bu ay varılan toplu sözleşmeyi kabul etti.",
+      "meaning": "Atlantik Kanada'daki bölgesel uçuşlar için grev riski ortadan kalkıyor.",
+      "followUpOf": "20261207-96a76e7b"
     }
   ]
 }

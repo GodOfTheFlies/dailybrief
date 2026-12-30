@@ -34,6 +34,12 @@ export const briefSchema = z.strictObject({
   })).min(1).max(20),
 });
 
+/** Özetlenmeyen haberler: LLM'siz, kaynağın kendi başlığı ve spotu. */
+export const headlinesSchema = z.strictObject({
+  date: day,
+  items: z.array(z.strictObject({ title: text, source: text, url, category, paywall: z.boolean(), summary: z.string().max(300) })).max(60),
+});
+
 /** Her widget verisinin ortak zarfı: WidgetShell bunu okur. */
 export const widgetEnvelope = z.object({
   updatedAt: iso.nullable(),
@@ -53,6 +59,7 @@ export const seenJobsSchema = z.record(z.string(), z.strictObject({ firstSeen: d
 export type Inbox = z.infer<typeof inboxSchema>;
 export type Brief = z.infer<typeof briefSchema>;
 export type Story = Brief["items"][number];
+export type Headline = z.infer<typeof headlinesSchema>["items"][number];
 export type Job = z.infer<typeof jobSchema>;
 export type JobsFile = z.infer<typeof jobsSchema>;
 export type SeenJobs = z.infer<typeof seenJobsSchema>;
