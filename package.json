@@ -1,0 +1,30 @@
+{
+  "name": "dailybrief",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "fetch:news": "node scripts/fetch-news.ts",
+    "fetch:jobs": "node scripts/fetch-jobs.ts",
+    "validate": "node scripts/validate.ts",
+    "validate:brief": "node scripts/validate.ts --strict",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}

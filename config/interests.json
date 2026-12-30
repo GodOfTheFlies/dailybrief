@@ -1,0 +1,40 @@
+{
+  "maxCandidates": 20,
+  "maxPerCategory": 5,
+  "maxPerSource": 5,
+  "minGeneral": 2,
+  "exclude": ["best mortgage rates", "best credit card*", "60 saniyede", "horoscope", "crossword", "burç*", "stock price, news, quote", "investors heavily search", "here is what you need to know", "cash distributions", "hedge fund has", "zacks*", "better buy", "should you buy", "motley fool"],
+  "categories": [
+    {
+      "id": "canada", "label": "Kanada ve TSX", "priority": 1,
+      "keywords": ["Bank of Canada", "Macklem", "TSX", "Canadian economy", "Canada's economy", "Statistics Canada", "StatCan", "Canadian retail*", "Loblaw", "Canadian Tire", "Dollarama", "Metro Inc", "Empire Co", "Shopify", "RBC", "TD Bank", "Scotiabank", "BMO", "CIBC", "Canadian dollar", "loonie", "Canadian*", "Canada", "Kanada", "USMCA", "Ottawa", "Toronto", "Quebec"],
+      "tickers": ["^GSPTSE"]
+    },
+    {
+      "id": "him", "label": "HIM listesi", "priority": 2,
+      "keywords": ["Pet Valu", "Chewy", "PetSmart", "Tractor Supply", "Petco", "Pets at Home", "pet retail*", "pet food", "Pembina", "Alphabet", "Google", "Lululemon", "Extendicare", "long-term care", "Martin Marietta", "Blue Bird", "school bus*", "Toast Inc", "Toast stock", "Toast shares", "Campbell's", "Campbell Soup"],
+      "tickers": ["PET.TO", "CHWY", "TSCO", "WOOF", "PETS.L", "PPL.TO", "GOOGL", "LULU", "EXE.TO", "MLM", "BLBD", "TOST", "CPB"]
+    },
+    {
+      "id": "aviation", "label": "Havacılık", "priority": 3,
+      "keywords": ["Bombardier", "Air Canada", "Air Transat", "Transat", "WestJet", "Porter Airlines", "Airbus", "Boeing", "aircraft deliver*", "jet deliver*", "airline*", "business jet*", "jet fuel", "Embraer", "Pratt & Whitney", "GE Aerospace", "havayol*", "uçak*"],
+      "tickers": ["BBD-B.TO", "AC.TO", "TRZ.TO", "AIR.PA", "BA"]
+    },
+    {
+      "id": "macro", "label": "Makro", "priority": 4,
+      "keywords": ["Fed", "Federal Reserve", "FOMC", "ECB", "Bank of England", "Bank of Japan", "interest rate*", "rate cut*", "rate hike*", "Treasury yield*", "Treasuries", "bond yield*", "bond market*", "gilt*", "inflation", "CPI", "crude", "oil price*", "OPEC*", "Brent", "WTI", "payroll*", "tariff*", "recession", "petrol*", "altın"],
+      "tickers": []
+    },
+    {
+      "id": "deals", "label": "Deal'ler", "priority": 5,
+      "keywords": ["acquisition*", "acquire*", "merger*", "takeover*", "buyout*", "private equity", "private credit", "direct lending", "IPO", "IPOs", "initial public offering", "go public", "take private", "search fund*", "entrepreneurship through acquisition", "Blackstone", "KKR", "Apollo", "Carlyle", "Brookfield", "Onex", "halka arz*", "satın al*", "birleşme*"],
+      "tickers": []
+    },
+    {
+      "id": "turkiye", "label": "Türkiye", "priority": 6,
+      "keywords": ["TCMB", "Merkez Bankası", "BIST*", "Borsa İstanbul", "Fatih Karahan", "Mehmet Şimşek", "Şimşek", "TÜİK", "Turkey", "Türkiye", "Turkish", "lira", "Turkish Airlines", "THY", "Koç Holding", "Sabancı", "Aselsan", "Tüpraş", "Garanti BBVA", "Akbank", "İş Bankası", "Erdemir", "BİM", "Migros", "Trendyol", "Pegasus", "Şişecam"],
+      "tickers": []
+    }
+  ],
+  "fallbackCategory": { "id": "general", "label": "Genel" }
+}

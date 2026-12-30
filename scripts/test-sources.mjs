@@ -38,7 +38,9 @@ const feeds = {
   "ALT Google News": "https://news.google.com/rss/search?q=%22Pet+Valu%22+when:7d&hl=en-CA&gl=CA&ceid=CA:en",
 };
 const get = (u, o = {}) => fetch(u, { ...o, headers: { "user-agent": UA, ...o.headers }, signal: AbortSignal.timeout(20000) });
-for (const [name, url] of Object.entries(feeds)) {
+const hosts = Map.groupBy(Object.entries(feeds), ([, u]) => new URL(u).host);
+await Promise.all([...hosts.values()].map(async (list) => {
+for (const [name, url] of list) {
   try {
     const r = await get(url);
     const t = await r.text();
@@ -52,10 +54,12 @@ for (const [name, url] of Object.entries(feeds)) {
   } catch (e) { console.log(`FAIL ${name} | ${e.cause?.code ?? e.message}`); }
   await sleep(700);
 }
+}));
 console.log("\n--- McGill Workday ---");
 const base = "https://mcgill.wd3.myworkdayjobs.com";
 try {
   const rb = await get(base + "/robots.txt"); console.log("robots.txt", rb.status, "\n" + (await rb.text()).slice(0, 700));
+  if ([403, 429].includes(rb.status)) throw new Error("engellendi, durduruldu: http " + rb.status);
   await sleep(3000);
   const r = await get(base + "/wday/cxs/mcgill/McGill_Careers/jobs", { method: "POST", headers: { "content-type": "application/json", accept: "application/json" }, body: JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: "student" }) });
   const t = await r.text(); console.log("POST http", r.status, r.headers.get("content-type"));

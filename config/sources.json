@@ -1,0 +1,25 @@
+{
+  "tickerFeed": "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US",
+  "feeds": [
+    { "name": "Financial Times", "url": "https://www.ft.com/rss/home/international", "paywall": true, "weight": 1.15 },
+    { "name": "Financial Times", "url": "https://www.ft.com/companies?format=rss", "paywall": true, "weight": 1.15 },
+    { "name": "Financial Times", "url": "https://www.ft.com/markets?format=rss", "paywall": true, "weight": 1.15 },
+    { "name": "Financial Times", "url": "https://www.ft.com/global-economy?format=rss", "paywall": true, "weight": 1.15 },
+    { "name": "Financial Times", "url": "https://www.ft.com/mergers-acquisitions?format=rss", "paywall": true, "weight": 1.15, "category": "deals" },
+    { "name": "Financial Times", "url": "https://www.ft.com/private-equity?format=rss", "paywall": true, "weight": 1.15, "category": "deals" },
+    { "name": "Financial Times", "url": "https://www.ft.com/airlines?format=rss", "paywall": true, "weight": 1.15, "category": "aviation" },
+    { "name": "Financial Times", "url": "https://www.ft.com/turkey?format=rss", "paywall": true, "weight": 1.15, "category": "turkiye" },
+    { "name": "The Globe and Mail", "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/", "paywall": true, "weight": 1.15 },
+    { "name": "The Globe and Mail", "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/economy/", "paywall": true, "weight": 1.15 },
+    { "name": "The Globe and Mail", "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/investing/", "paywall": true, "weight": 1.05 },
+    { "name": "Bank of Canada", "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/", "paywall": false, "weight": 1.3, "category": "canada" },
+    { "name": "CBC Business", "url": "https://www.cbc.ca/webfeed/rss/rss-business", "paywall": false, "weight": 1.05 },
+    { "name": "BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/category/business/", "paywall": false, "weight": 1 },
+    { "name": "Financial Post", "url": "https://financialpost.com/feed/", "paywall": true, "weight": 0.95 },
+    { "name": "Federal Reserve", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "paywall": false, "weight": 1.1, "category": "macro" },
+    { "name": "AeroTime", "url": "https://www.aerotime.aero/feed", "paywall": false, "weight": 0.9 },
+    { "name": "OilPrice.com", "url": "https://oilprice.com/rss/main", "paywall": false, "weight": 0.85 },
+    { "name": "Bloomberg HT", "url": "https://www.bloomberght.com/rss/tum-haberler.xml", "paywall": false, "weight": 1 },
+    { "name": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi", "paywall": false, "weight": 0.95 }
+  ]
+}
