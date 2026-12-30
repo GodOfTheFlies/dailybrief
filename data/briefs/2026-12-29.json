@@ -34,7 +34,7 @@
       "category": "aviation",
       "paywall": false,
       "summary": "Haber, Xiamen Airlines'ın 50 adetlik 737-8 siparişi nedeniyle Boeing'in Nvidia'dan daha açık olduğunu savunuyor.",
-      "meaning": "Çin teslimatları gecikirse nakit akışı etkilenebilir.",
+      "meaning": "Çin teslimatları gecikirse cash flow etkilenebilir.",
       "followUpOf": "20261227-ca4816fa"
     },
     {
@@ -50,14 +50,14 @@
     },
     {
       "id": "20261229-bf7cda47",
-      "title": "Avrupa halka arzları 2026'da küçüldü",
+      "title": "Avrupa IPO'ları 2026'da küçüldü",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
       "publishedAt": "2026-12-29T05:00:12.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "Jeopolitik oynaklık ile yazılım ve savunma sektörlerindeki çalkantı nedeniyle birçok şirket planını değiştirdi.",
-      "meaning": "Bekleyen şirketler 2027'de özel sermayeye satışı tercih edebilir."
+      "summary": "Jeopolitik volatility ile yazılım ve savunma sektörlerindeki çalkantı nedeniyle birçok şirket planını değiştirdi.",
+      "meaning": "Bekleyen şirketler 2027'de private equity'ye satışı tercih edebilir."
     },
     {
       "id": "20261229-a25ccc2d",
@@ -68,7 +68,7 @@
       "category": "aviation",
       "paywall": true,
       "summary": "Ryanair ve IndiGo gibi şirketler, büyük tedarikçilerle aralarındaki sınırları yeniden çizmeye çalışıyor.",
-      "meaning": "Motor üreticilerinin yüksek marjlı bakım gelirleri baskı altına girebilir."
+      "meaning": "Motor üreticilerinin yüksek margin'li bakım gelirleri baskı altına girebilir."
     },
     {
       "id": "20261229-85289bdf",
@@ -150,14 +150,14 @@
     },
     {
       "id": "20261229-ff3c1822",
-      "title": "Japonya'da halka arzlar on yılı aşkın sürenin en zayıfında",
+      "title": "Japonya'da IPO'lar on yılı aşkın sürenin en zayıfında",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
       "publishedAt": "2026-12-30T01:36:40.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "Tokyo borsasının üst pazarında bu yıl hiçbir şirket halka arz edilmedi.",
-      "meaning": "Şirketler borsa yerine özel sermayeyi tercih ediyor olabilir."
+      "summary": "Tokyo borsasının üst pazarında bu yıl hiç IPO olmadı.",
+      "meaning": "Şirketler borsa yerine private equity'yi tercih ediyor olabilir."
     },
     {
       "id": "20261229-3e01a5d2",

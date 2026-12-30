@@ -23,7 +23,7 @@
       "category": "canada",
       "paywall": true,
       "summary": "Mağazaların çoğunda indirimler yüzde 30'u aşmadı. Bazı müşteriler eli boş döndü.",
-      "meaning": "Perakendecilerin marjını koruyabilir, ama trafiğin zayıflığı satışları sınırlayabilir."
+      "meaning": "Perakendecilerin margin'ini koruyabilir, ama trafiğin zayıflığı satışları sınırlayabilir."
     },
     {
       "id": "20261226-5021e454",
@@ -69,8 +69,8 @@
       "publishedAt": "2026-12-26T09:00:00.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "Alternatif kredi şirketi CMI, New York'lu bir özel sermaye şirketinden bu alan için 110 milyon dolar sağladı.",
-      "meaning": "Özel kredinin zorlanan hanehalkına yöneldiğini ve riskin biriktiğini gösterebilir."
+      "summary": "Alternatif kredi şirketi CMI, New York'lu bir private equity şirketinden bu alan için 110 milyon dolar sağladı.",
+      "meaning": "Private credit'in zorlanan hanehalkına yöneldiğini ve riskin biriktiğini gösterebilir."
     },
     {
       "id": "20261226-1714d911",
@@ -136,7 +136,7 @@
       "category": "canada",
       "paywall": true,
       "summary": "Vancouver'lı Visualping, fiyat takip aracının kullanımının arttığını bildiriyor.",
-      "meaning": "Fiyat şeffaflığı perakendecilerin marjını baskılayabilir."
+      "meaning": "Fiyat şeffaflığı perakendecilerin margin'ini baskılayabilir."
     },
     {
       "id": "20261226-6e596ef4",

@@ -8,6 +8,7 @@ Public repo ve site. Ad, e-posta, ödev, başvuru bilgisi veya portföy ekleme. 
 3. `data/briefs/<date>.json` yaz (şema: `lib/schema.ts` → `briefSchema`). `id`, `url`, `source`, `publishedAt`, `paywall` adaydan aynen kopyalanır.
    - `title`: kısa, Türkçe. `summary`: 1–3 cümle, yalnız başlık ve spottaki bilgi. Spot yetersizse kısa yaz; sayı, neden veya alıntı uydurma.
    - `meaning`: 1–2 cümle, neyi etkileyebileceği. Yorum olduğu anlaşılsın ("olabilir"). Al/sat tavsiyesi verme.
+   - Finans terimleri çevrilmez, İngilizce kalır: EBITDA (FAVÖK değil), IPO, M&A, private equity, private credit, buyout, buyback, free cash flow, margin, valuation, leverage, liquidity, volatility, risk premium, guidance, dividend, futures, bps vb. Türkçe ek kesme işaretiyle gelir ("margin'i"). Gündelik kelimeler Türkçe kalır: faiz, enflasyon, tahvil, hisse, kâr, gelir, satın alma.
    - `followUpOf`: `possibleFollowUps` yalnızca benzerlik tahminidir. Gerçekten aynı olayın devamıysa o id'yi yaz, değilse alanı koyma.
 4. `npm run validate:brief` geçmeden commit etme. Sonra yalnız bu dosyayı commit et ve main'e push et; yayın kendiliğinden başlar.
 

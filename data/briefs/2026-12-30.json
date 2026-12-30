@@ -11,17 +11,17 @@
       "category": "macro",
       "paywall": true,
       "summary": "Fed'in bugün yayımlanacak toplantı tutanakları, enflasyon ve uzun vadeli görünüm konusundaki tartışmayı gösterecek. Aralık projeksiyonlarında yetkililer, gelecek yılın sonuna kadar iki mi üç mü ek faiz artışı gerektiği konusunda bölünmüştü.",
-      "meaning": "Üç artışı savunanların ağırlığı belirginse tahvil getirileri yükselebilir. Bu, uzun vadeli tahviller ve yüksek çarpanlı hisseler için baskı anlamına gelebilir."
+      "meaning": "Üç artışı savunanların ağırlığı belirginse tahvil getirileri yükselebilir. Bu, uzun vadeli tahviller ve yüksek multiple'lı hisseler için baskı anlamına gelebilir."
     },
     {
       "id": "20261230-fbc3d633",
-      "title": "TSX vadelileri yatay, endeksin yıllık kazancı yüzde 12 civarında",
+      "title": "TSX futures yatay, endeksin yıllık kazancı yüzde 12 civarında",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/markets/stocks/articles/canada-futures-flat-ahead-fed-132411893.html?.tsrc=rss",
       "publishedAt": "2026-12-30T13:24:11.000Z",
       "category": "canada",
       "paywall": false,
-      "summary": "Kanada vadelileri yılın sondan bir önceki işlem gününde yatay seyretti. Düşen petrol ve yüksek ABD tahvil getirileri, Wall Street vadelilerindeki toparlanmayı dengeledi.",
+      "summary": "Kanada futures'ları yılın sondan bir önceki işlem gününde yatay seyretti. Düşen petrol ve yüksek ABD tahvil getirileri, Wall Street futures'larındaki toparlanmayı dengeledi.",
       "meaning": "TSX'te enerji ağırlığı yüksek olduğu için petroldeki düşüş endeksi ABD borsalarından ayrıştırabilir."
     },
     {
@@ -44,7 +44,7 @@
       "category": "canada",
       "paywall": true,
       "summary": "Globe and Mail'e göre Küba'da faaliyet gösteren Sherritt'in çözülmesi, Ottawa'nın ABD'nin hedef aldığı bir şirketi korumakta ne kadar zorlandığını ortaya koydu.",
-      "meaning": "ABD yaptırımlarına açık ülkelerde çalışan Kanadalı şirketler için siyasi risk primi artabilir."
+      "meaning": "ABD yaptırımlarına açık ülkelerde çalışan Kanadalı şirketler için siyasi risk premium'u artabilir."
     },
     {
       "id": "20261230-f0860667",
@@ -77,7 +77,7 @@
       "publishedAt": "2026-12-30T14:00:03.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "FT'ye göre Goldman Sachs, birleşme ve satın almaların çok güçlü geçtiği bir yılda pazardan rekor pay aldı. Wall Street'in seçkin yatırım bankaları rakipleriyle arayı açtı.",
+      "summary": "FT'ye göre Goldman Sachs, M&A'in çok güçlü geçtiği bir yılda pazardan rekor pay aldı. Wall Street'in seçkin investment bank'leri rakipleriyle arayı açtı.",
       "meaning": "Büyük işlemlerin az sayıda bankada toplanması, daha küçük danışmanlık şirketlerinin rekabetini zorlaştırabilir."
     },
     {
@@ -89,7 +89,7 @@
       "category": "deals",
       "paywall": true,
       "summary": "Lakers ve Seahawks işlemlerinin öne çıktığı yılda teknoloji yatırımcıları takım satın almalarını rekora taşıdı. FT, çok zenginlerin yapay zekâ kaynaklı değişimden etkilenmeyecek varlık aradığını yazıyor.",
-      "meaning": "Sınırlı sayıdaki takıma artan talep değerlemeleri yükseltebilir ve özel sermayenin spora ilgisini canlı tutabilir."
+      "meaning": "Sınırlı sayıdaki takıma artan talep valuation'ları yükseltebilir ve private equity'nin spora ilgisini canlı tutabilir."
     },
     {
       "id": "20261230-6a1f7947",
@@ -99,7 +99,7 @@
       "publishedAt": "2026-12-30T05:30:51.000Z",
       "category": "him",
       "paywall": false,
-      "summary": "Hisse, beklentiyi aşan üçüncü çeyrek ve büyüyen geri alım programıyla aralıkta yükseldi ama ocak zirvesinin yüzde 25 altında kaldı. Haberde Tractor Supply ve General Mills'teki zayıf evcil hayvan satışlarına da dikkat çekiliyor.",
+      "summary": "Hisse, beklentiyi aşan üçüncü çeyrek ve büyüyen buyback programıyla aralıkta yükseldi ama ocak zirvesinin yüzde 25 altında kaldı. Haberde Tractor Supply ve General Mills'teki zayıf evcil hayvan satışlarına da dikkat çekiliyor.",
       "meaning": "Zayıflık sektör geneline yayılıyorsa Pet Valu gibi rakiplerin mağaza satışları için de olumsuz bir işaret olabilir."
     },
     {
@@ -111,19 +111,19 @@
       "category": "turkiye",
       "paywall": true,
       "summary": "FT'ye göre Türkiye, ABD'den F-35 alabilmek için S-400 füze sistemini kaldırıyor. Adım, Washington ile yıllardır süren bir anlaşmazlığı bitirmeyi amaçlıyor.",
-      "meaning": "İlişkiler düzelirse Türk varlıklarının risk primi ve savunma şirketleri olumlu etkilenebilir. Sonuç, Washington'ın vereceği karşılığa bağlı.",
+      "meaning": "İlişkiler düzelirse Türk varlıklarının risk premium'u ve savunma şirketleri olumlu etkilenebilir. Sonuç, Washington'ın vereceği karşılığa bağlı.",
       "followUpOf": "20261214-6587b91e"
     },
     {
       "id": "20261230-2c977719",
-      "title": "Soros, aile fonunun kontrolünü vakfına veriyor",
+      "title": "Soros, family office'inin kontrolünü vakfına veriyor",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
       "publishedAt": "2026-12-30T14:00:03.000Z",
       "category": "general",
       "paywall": true,
       "summary": "Yatırımcı, Soros Fund Management'ın adını da değiştirmeyi planlıyor. Bu, on yılı aşkın sürede yapıdaki ilk büyük değişiklik.",
-      "meaning": "Fonun yatırım ufku, vakfın uzun vadeli harcama ihtiyacına göre değişebilir."
+      "meaning": "Family office'in yatırım ufku, vakfın uzun vadeli harcama ihtiyacına göre değişebilir."
     },
     {
       "id": "20261230-d2e4675b",

@@ -4,14 +4,14 @@
   "items": [
     {
       "id": "20261215-5a4c658b",
-      "title": "Pembina 2027 öngörülerini açıkladı",
+      "title": "Pembina 2027 guidance'ını açıkladı",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/energy/articles/pembina-announces-2027-guidance-business-230500245.html?.tsrc=rss",
       "publishedAt": "2026-12-15T23:05:00.000Z",
       "category": "him",
       "paywall": false,
       "summary": "Boru hattı şirketi, gelecek yılın finansal beklentilerini ve faaliyet güncellemesini yayımladı.",
-      "meaning": "Büyüme projelerinin finansmanı ve temettü kapasitesi izlenecek konular olabilir."
+      "meaning": "Büyüme projelerinin finansmanı ve dividend kapasitesi izlenecek konular olabilir."
     },
     {
       "id": "20261215-c3751708",
@@ -102,7 +102,7 @@
       "publishedAt": "2026-12-15T12:43:23.637Z",
       "category": "deals",
       "paywall": false,
-      "summary": "ABD'li özel sermaye şirketi, bulut tabanlı tedarik zinciri yazılımı üreten şirketle anlaştı.",
+      "summary": "ABD'li private equity şirketi, bulut tabanlı tedarik zinciri yazılımı üreten şirketle anlaştı.",
       "meaning": "TSX'teki küçük yazılım şirketleri yeni alıcıların hedefi olabilir."
     },
     {

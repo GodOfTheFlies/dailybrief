@@ -11,7 +11,7 @@
       "category": "macro",
       "paywall": false,
       "summary": "Yapay zekâ kaygıları teknoloji hisselerini sarstı. Piyasa yeni faiz artışları da bekliyor.",
-      "meaning": "Yüksek çarpanlı teknoloji hisselerinde oynaklık sürebilir.",
+      "meaning": "Yüksek multiple'lı teknoloji hisselerinde volatility sürebilir.",
       "dateOnly": true
     },
     {
@@ -57,7 +57,7 @@
       "category": "canada",
       "paywall": false,
       "summary": "CEO, enflasyon maliyetleri artırsa da tavanın değişmeyeceğini söyledi.",
-      "meaning": "Müşteri trafiğini koruyabilir, ama brüt marjı baskılayabilir."
+      "meaning": "Müşteri trafiğini koruyabilir, ama gross margin'i baskılayabilir."
     },
     {
       "id": "20261210-f01577fd",
@@ -72,7 +72,7 @@
     },
     {
       "id": "20261210-522cb03d",
-      "title": "Market grubu Empire 2027 öngörüsünü geri çekti",
+      "title": "Market grubu Empire 2027 guidance'ını geri çekti",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/10/empire-co-reports-156m-q2-profit-down-from-159m-a-year-ago-sales-edged-higher/",
       "publishedAt": "2026-12-10T19:30:59.393Z",

@@ -10,7 +10,7 @@
       "publishedAt": "2026-12-09T09:47:11.000Z",
       "category": "canada",
       "paywall": false,
-      "summary": "Banka gecelik faizi 25 baz puan artırdı. Banka faizi yüzde 3, mevduat faizi yüzde 2,70 oldu.",
+      "summary": "Banka gecelik faizi 25 bps artırdı. Banka faizi yüzde 3, mevduat faizi yüzde 2,70 oldu.",
       "meaning": "Kredi maliyetleri artarken konut ve perakende talebi zayıflayabilir.",
       "followUpOf": "20261207-13a07d8c"
     },
@@ -34,7 +34,7 @@
       "publishedAt": "2026-12-09T15:09:23.000Z",
       "category": "him",
       "paywall": false,
-      "summary": "Şirket beklentileri aştı ve yıllık satış öngörüsünü yükseltti.",
+      "summary": "Şirket beklentileri aştı ve yıllık satış guidance'ını yükseltti.",
       "meaning": "Otomatik siparişe dayalı model, mağaza ağırlıklı rakiplerden pay alıyor olabilir."
     },
     {
@@ -68,7 +68,7 @@
       "category": "deals",
       "paywall": true,
       "summary": "FTSE 100 üyesi havacılık şirketinin hissesi, Advent ve Bain'in teklifi sonrası yüzde 20'den fazla yükseldi.",
-      "meaning": "Havacılık tedarikçilerine yönelik ilgi benzer şirketlerin değerlemesini destekleyebilir."
+      "meaning": "Havacılık tedarikçilerine yönelik ilgi benzer şirketlerin valuation'ını destekleyebilir."
     },
     {
       "id": "20261209-c8c9b7b8",
@@ -89,7 +89,7 @@
       "publishedAt": "2026-12-09T17:11:51.760Z",
       "category": "canada",
       "paywall": false,
-      "summary": "Banka yüzde 17'nin üzerinde öz sermaye kârlılığı ve 1,5 milyar dolardan fazla tasarruf bekliyor. Danışmanlığa dayalı işlere ağırlık verecek.",
+      "summary": "Banka yüzde 17'nin üzerinde return on equity (ROE) ve 1,5 milyar dolardan fazla tasarruf bekliyor. Danışmanlığa dayalı işlere ağırlık verecek.",
       "meaning": "Varlıklı müşteri rekabeti Kanada bankaları arasında sertleşebilir."
     },
     {

@@ -11,18 +11,18 @@
       "category": "aviation",
       "paywall": true,
       "summary": "İran krizi nedeniyle sektörün toplam kârının gelecek yıl üçte birden fazla düşerek 14 milyar dolara inmesi bekleniyor.",
-      "meaning": "Bilançosu zayıf havayollarında kapasite kesintileri ve finansman sıkıntısı görülebilir."
+      "meaning": "Balance sheet'i zayıf havayollarında kapasite kesintileri ve finansman sıkıntısı görülebilir."
     },
     {
       "id": "20261208-e404fd25",
-      "title": "ABD emeklilik fonlarını özel sermayeye açtı",
+      "title": "ABD emeklilik fonlarını private equity'ye açtı",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
       "publishedAt": "2026-12-08T16:26:39.000Z",
       "category": "deals",
       "paywall": true,
       "summary": "Nihai kurallar sektör için önemli bir kazanım, ancak baştaki beklentilerin gerisinde kaldı.",
-      "meaning": "Büyük özel sermaye ve özel kredi yöneticilerine uzun vadeli yeni bir kaynak açılabilir."
+      "meaning": "Büyük private equity ve private credit yöneticilerine uzun vadeli yeni bir kaynak açılabilir."
     },
     {
       "id": "20261208-55826cfe",
@@ -33,7 +33,7 @@
       "category": "him",
       "paywall": false,
       "summary": "Yeni CEO, yapılacak çok iş olduğunu söyledi. Marka ayakkabı kategorisini bırakıyor.",
-      "meaning": "Ana ürünlere odaklanmak marjı koruyabilir, ama toparlanma zaman alabilir.",
+      "meaning": "Ana ürünlere odaklanmak margin'i koruyabilir, ama toparlanma zaman alabilir.",
       "followUpOf": "20261206-eadd02bf",
       "dateOnly": true
     },
@@ -134,8 +134,8 @@
       "publishedAt": "2026-12-08T05:00:29.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "İngiliz özel sermaye şirketi dışarıdan bir yatırımcı alıp parayı yeni fonuna koymayı değerlendiriyor.",
-      "meaning": "Fon toplamanın zorlaştığına işaret edebilir."
+      "summary": "İngiliz private equity şirketi dışarıdan bir yatırımcı alıp parayı yeni fonuna koymayı değerlendiriyor.",
+      "meaning": "Fundraising'in zorlaştığına işaret edebilir."
     },
     {
       "id": "20261208-f7b46311",

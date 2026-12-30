@@ -11,7 +11,7 @@
       "category": "macro",
       "paywall": false,
       "summary": "ABD, Küba'nın drone ve füze programını vurdu. Petrol yükselirken büyük teknoloji hisseleri de düştü.",
-      "meaning": "Jeopolitik risk primi enerji fiyatlarını ve oynaklığı artırabilir."
+      "meaning": "Jeopolitik risk premium enerji fiyatlarını ve volatility'yi artırabilir."
     },
     {
       "id": "20261228-a81321b0",
@@ -45,19 +45,19 @@
       "category": "him",
       "paywall": false,
       "summary": "Hedgeye analisti, zararın büyük bölümünü yakınlarda mağaza açan rakip Alo'ya bağlıyor.",
-      "meaning": "Pazar payı kaybı sürerse indirimler artabilir ve marj daralabilir.",
+      "meaning": "Pazar payı kaybı sürerse indirimler artabilir ve margin daralabilir.",
       "followUpOf": "20261224-e60260e0"
     },
     {
       "id": "20261228-f208c76e",
-      "title": "OpenAI'ın halka arz yolu zorlu",
+      "title": "OpenAI'ın IPO yolu zorlu",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
       "publishedAt": "2026-12-28T05:00:11.000Z",
       "category": "deals",
       "paywall": true,
-      "summary": "Yatırımcılara göre şirketin, bir trilyon doları aşabilecek değerlemeyi haklı çıkarmak için gelirini ciddi biçimde büyütmesi gerekiyor.",
-      "meaning": "Arzın gördüğü ilgi, yapay zekâ şirketlerinin değerlemesi için ölçü olabilir."
+      "summary": "Yatırımcılara göre şirketin, bir trilyon doları aşabilecek valuation'ı haklı çıkarmak için gelirini ciddi biçimde büyütmesi gerekiyor.",
+      "meaning": "IPO'nun gördüğü ilgi, yapay zekâ şirketlerinin valuation'ı için ölçü olabilir."
     },
     {
       "id": "20261228-04375fe8",
@@ -79,7 +79,7 @@
       "category": "macro",
       "paywall": true,
       "summary": "CSI 300 endeksi, pandemiden bu yana en büyük yıllık kaybına gidiyor. Satışın merkezinde teknoloji var.",
-      "meaning": "Zayıf Çin piyasası emtia talebi beklentilerini de düşürebilir."
+      "meaning": "Zayıf Çin piyasası commodity talebi beklentilerini de düşürebilir."
     },
     {
       "id": "20261228-99ab5d92",
@@ -140,14 +140,14 @@
     },
     {
       "id": "20261228-d1fb8735",
-      "title": "Özel sermaye İngiliz emeklilik fonlarına göz dikti",
+      "title": "Private equity İngiliz emeklilik fonlarına göz dikti",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
       "publishedAt": "2026-12-28T05:46:01.000Z",
       "category": "deals",
       "paywall": true,
       "summary": "FT, tasarrufların daha büyük kısmının özel varlıklara yönlendirilmesi fikrini inceliyor.",
-      "meaning": "Yüksek ücretler ve düşük likidite tasarruf sahipleri için risk olabilir."
+      "meaning": "Yüksek ücretler ve düşük liquidity tasarruf sahipleri için risk olabilir."
     },
     {
       "id": "20261228-52ffe048",
