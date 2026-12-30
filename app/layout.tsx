@@ -24,8 +24,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body className="font-sans text-[15px] leading-normal antialiased">
         <div className="mx-auto max-w-[1240px] px-4 sm:px-6">
           <header className="flex items-end justify-between gap-4 border-b-4 border-double border-ink pt-5 pb-3">
-            <Link href="/" className="font-serif text-3xl leading-none font-semibold tracking-tight sm:text-[2.6rem]">Sabah Baskısı</Link>
-            <nav className="flex items-center gap-4 text-sm font-medium">
+            <Link href="/" className="font-serif text-[1.6rem] leading-none font-semibold tracking-tight whitespace-nowrap sm:text-[2.6rem]">Sabah Baskısı</Link>
+            <nav className="flex items-center gap-3 text-sm font-medium sm:gap-4">
               <Link href="/" className="hover:text-accent">Bugün</Link>
               <Link href="/arsiv/" className="hover:text-accent">Arşiv</Link>
               <ThemeToggle />
