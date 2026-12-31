@@ -1,5 +1,9 @@
 {
   "updatedAt": null,
-  "status": { "state": "blocked", "checkedOn": "2026-12-30", "message": "HTTP 429" },
+  "status": {
+    "state": "blocked",
+    "checkedOn": "2026-12-31",
+    "message": "HTTP 429"
+  },
   "jobs": []
 }
