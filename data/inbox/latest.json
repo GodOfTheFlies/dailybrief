@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T17:51:20.517Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T18:07:53.097Z",
   "sources": [
     {
       "name": "Financial Times",
@@ -12,31 +12,31 @@
       "name": "Financial Times",
       "url": "https://www.ft.com/companies?format=rss",
       "ok": true,
-      "recent": 22
+      "recent": 21
     },
     {
       "name": "Financial Times",
       "url": "https://www.ft.com/markets?format=rss",
       "ok": true,
-      "recent": 13
+      "recent": 4
     },
     {
       "name": "Financial Times",
       "url": "https://www.ft.com/global-economy?format=rss",
       "ok": true,
-      "recent": 8
+      "recent": 6
     },
     {
       "name": "Financial Times",
       "url": "https://www.ft.com/mergers-acquisitions?format=rss",
       "ok": true,
-      "recent": 3
+      "recent": 0
     },
     {
       "name": "Financial Times",
       "url": "https://www.ft.com/private-equity?format=rss",
       "ok": true,
-      "recent": 1
+      "recent": 0
     },
     {
       "name": "Financial Times",
@@ -54,7 +54,7 @@
       "name": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
       "ok": true,
-      "recent": 25
+      "recent": 12
     },
     {
       "name": "The Globe and Mail",
@@ -66,7 +66,7 @@
       "name": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/investing/",
       "ok": true,
-      "recent": 16
+      "recent": 2
     },
     {
       "name": "Bank of Canada",
@@ -78,55 +78,55 @@
       "name": "CBC Business",
       "url": "https://www.cbc.ca/webfeed/rss/rss-business",
       "ok": true,
-      "recent": 4
+      "recent": 2
     },
     {
       "name": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/arc/outboundfeeds/rss/category/business/",
       "ok": true,
-      "recent": 27
+      "recent": 15
     },
     {
       "name": "Financial Post",
       "url": "https://financialpost.com/feed/",
       "ok": true,
-      "recent": 10
+      "recent": 5
     },
     {
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "ok": true,
-      "recent": 1
+      "recent": 0
     },
     {
       "name": "AeroTime",
       "url": "https://www.aerotime.aero/feed",
       "ok": true,
-      "recent": 6
+      "recent": 0
     },
     {
       "name": "OilPrice.com",
       "url": "https://oilprice.com/rss/main",
       "ok": true,
-      "recent": 8
+      "recent": 3
     },
     {
       "name": "Bloomberg HT",
       "url": "https://www.bloomberght.com/rss/tum-haberler.xml",
       "ok": true,
-      "recent": 50
+      "recent": 20
     },
     {
       "name": "Anadolu Ajansı",
       "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
       "ok": true,
-      "recent": 30
+      "recent": 24
     },
     {
       "name": "Yahoo Finance ^GSPTSE",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPTSE&region=US&lang=en-US",
       "ok": true,
-      "recent": 3
+      "recent": 1
     },
     {
       "name": "Yahoo Finance PET.TO",
@@ -138,13 +138,13 @@
       "name": "Yahoo Finance CHWY",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CHWY&region=US&lang=en-US",
       "ok": true,
-      "recent": 2
+      "recent": 0
     },
     {
       "name": "Yahoo Finance TSCO",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TSCO&region=US&lang=en-US",
       "ok": true,
-      "recent": 0
+      "recent": 1
     },
     {
       "name": "Yahoo Finance WOOF",
@@ -168,13 +168,13 @@
       "name": "Yahoo Finance GOOGL",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=GOOGL&region=US&lang=en-US",
       "ok": true,
-      "recent": 20
+      "recent": 19
     },
     {
       "name": "Yahoo Finance LULU",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=LULU&region=US&lang=en-US",
       "ok": true,
-      "recent": 3
+      "recent": 0
     },
     {
       "name": "Yahoo Finance EXE.TO",
@@ -198,13 +198,13 @@
       "name": "Yahoo Finance TOST",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=TOST&region=US&lang=en-US",
       "ok": true,
-      "recent": 2
+      "recent": 0
     },
     {
       "name": "Yahoo Finance CPB",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=CPB&region=US&lang=en-US",
       "ok": true,
-      "recent": 2
+      "recent": 1
     },
     {
       "name": "Yahoo Finance BBD-B.TO",
@@ -228,259 +228,254 @@
       "name": "Yahoo Finance AIR.PA",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=AIR.PA&region=US&lang=en-US",
       "ok": true,
-      "recent": 3
+      "recent": 0
     },
     {
       "name": "Yahoo Finance BA",
       "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BA&region=US&lang=en-US",
       "ok": true,
-      "recent": 4
+      "recent": 6
     }
   ],
   "candidates": [
     {
-      "id": "20261231-073d53f6",
-      "title": "The Canadian dollar had a terrible year. Here’s what needs to go right for a 2027 rebound",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/economy/the-canadian-dollar-terrible-year-2027-rebound/",
-      "publishedAt": "2026-12-31T17:26:52.000Z",
-      "summary": "Resolution to the trade war and less hawkish U.S. Federal Reserve could give loonie some breathing room, analysts say",
-      "category": "canada",
-      "paywall": true,
-      "score": 11.3,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-b440b4c9",
-      "title": "Canadian stocks are beating Wall Street — until you factor in the weaker loonie",
-      "source": "CBC Business",
-      "url": "https://www.cbc.ca/news/business/2027-tsx-versus-us-stocks-9.7477454?cmp=rss",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "summary": "Oil shocks, rate hikes and an AI selloff reshaped markets in 2026 — leaving Canadians to weigh home-field advantage against global diversification in the new year.",
-      "category": "canada",
+      "id": "20270101-fe0304b3",
+      "title": "Google’s AI Overviews Will “Monetize Just as Well” as Core Search, Analyst Says. That’s Great News for Alphabet",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/googles-ai-overviews-will-monetize-just-as-well-as-core-search-analyst-says-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-270101-pf3r877v&.tsrc=rss",
+      "publishedAt": "2027-01-01T12:06:30.000Z",
+      "summary": "Key TakeawaysAlphabet (GOOG) closed at $277. 68 on December 31.",
+      "category": "him",
       "paywall": false,
-      "score": 10.46,
+      "score": 8.03,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-56077561",
-      "title": "Turkish Airlines reshapes Airbus order, switches 25 A350-900s to A350-1000s",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/turkish-airlines-reshapes-airbus-order-switches-25-a350-900s-to-a350-1000s",
-      "publishedAt": "2026-12-31T13:22:48.000Z",
-      "summary": "Turkish Airlines is reshaping its orderbook with Airbus by increasing the number of A350-1000 widebodies, while also reducing… The post Turkish Airlines reshapes Airbus order, switches 25 A350-900s to A350-1000s appeared first on AeroTime.",
-      "category": "aviation",
-      "paywall": false,
-      "score": 9.45,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-0403b7c0",
-      "title": "US airlines urge Trump to drop proposed 10% tariff on Embraer jets",
-      "source": "AeroTime",
-      "url": "https://www.aerotime.aero/articles/us-airlines-trump-drop-10-percent-tariff-embraer-jets",
-      "publishedAt": "2026-12-31T16:28:47.000Z",
-      "summary": "US airlines are urging the Trump administration to drop a proposed 10% tariff on aircraft imported from Brazil,… The post US airlines urge Trump to drop proposed 10% tariff on Embraer jets appeared first on AeroTime.",
-      "category": "aviation",
-      "paywall": false,
-      "score": 8.93,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-defd4f05",
+      "id": "20270101-defd4f05",
       "title": "Markets dip, oil prices soar and U.S. Treasury yields rise to close out a turbulent 2026",
       "source": "BNN Bloomberg",
       "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
-      "publishedAt": "2026-12-31T17:51:20.517Z",
-      "summary": "U.S. stocks were broadly lower in early trading Thursday, adding to Wall Street’s losses as investors close the books on a turbulent year for the market.",
+      "publishedAt": "2026-12-31T23:31:41.000Z",
+      "summary": "A broad sell-off on Thursday is piling on more losses for Wall Street as investors close the books on a turbulent year for U.S. markets.",
       "category": "macro",
       "paywall": false,
-      "score": 8.2,
+      "score": 7.42,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-ce6e9b0c",
-      "title": "How will Canada navigate the U.S. trade war in 2027? These 11 charts paint the picture",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/article-charts-to-watch-2027-tariffs-and-trade/",
-      "publishedAt": "2026-12-31T14:00:00.000Z",
-      "summary": "Ottawa aims to dodge tariffs from Washington and diversify its export destinations over the next 12 months",
+      "id": "20270101-795df039",
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T03:19:36.000Z",
+      "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
       "category": "canada",
       "paywall": true,
-      "score": 8.15,
+      "score": 6.8,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-5c65d4ea",
+      "id": "20270101-73c3fb9d",
+      "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+      "publishedAt": "2027-01-01T11:16:33.000Z",
+      "summary": "Key TakeawaysBroadcom (AVGO) supplies custom AI chips to Alphabet (GOOG), whose Google unit reportedly expects its 2027 chip production volumes to roughly match Nvidia (NVDA). Advanced Micro Devices (AMD) is also benefiting from demand for alternative AI processors.",
+      "category": "him",
+      "paywall": false,
+      "score": 6.17,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-991eaca3",
+      "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
+      "publishedAt": "2026-12-31T21:50:00.000Z",
+      "summary": "Trump plans to raise tariffs on Canadian vehicles from 25 to 35 per cent and extend them to auto parts. Carney calls the move 'entirely unjustified.' No start date has been set.",
+      "category": "canada",
+      "paywall": false,
+      "score": 6.01,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-e21a7418",
+      "title": "Canada can forget about a balanced trade deal under Trump",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-can-forget-about-a-balanced-trade-deal-under-trump/",
+      "publishedAt": "2027-01-01T13:11:54.000Z",
+      "summary": "President’s end-of-the-year duty announcements show the trade war is far from over, and a deal will require tough decisions by the Carney government",
+      "category": "canada",
+      "paywall": true,
+      "score": 5.97,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-d5cbe4ca",
+      "title": "Ottawa must say no to the costly, redundant Alto high-speed rail",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-ottawa-alto-high-speed-rail-costly-redundant/",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "summary": "Project is already in trouble, with opposition from farmers and landowners and concerns about ballooning costs",
+      "category": "canada",
+      "paywall": true,
+      "score": 5.88,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-01bf420a",
+      "title": "Oil shipments to Asia are rising. But Canada has yet to realize its true export potential",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-oil-exports-asia-trans-mountain-pacific-link-pipeline/",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "summary": "Renewed focus on pipeline development could help unlock growth in a valuable sector",
+      "category": "canada",
+      "paywall": true,
+      "score": 5.84,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-435860ba",
+      "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
+      "publishedAt": "2027-01-01T15:36:44.000Z",
+      "summary": "Key TakeawaysAlphabet (GOOG) and Meta Platforms (META) closed at $277. 68 and $703.",
+      "category": "him",
+      "paywall": false,
+      "score": 5.45,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-e3bfcb2b",
+      "title": "Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+      "publishedAt": "2027-01-01T12:47:42.000Z",
+      "summary": "Ohio just slashed its data center tax break, yet a few tech giants walked away untouched thanks to deals struck years ago. With a new governor, a Supreme Court hearing and soaring power demand looming, the real threat may not be taxes at all.",
+      "category": "him",
+      "paywall": false,
+      "score": 5.33,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-32344cd3",
+      "title": "Ecer.com Integrates AdsClaw with Google OCI to Optimize B2B Advertising Through Full-Funnel Lead Intelligence",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/media-advertising/articles/ecer-com-integrates-adsclaw-google-123800434.html?.tsrc=rss",
+      "publishedAt": "2027-01-01T12:38:00.000Z",
+      "summary": "Google Ads recently announced updates to its official blog in a post titled Building Campaigns That Drive High-Performing, Sales-Ready Leads, highlighting enhancements to first-party offline conversion imports through Google Ads Data Manager and journey-aware bidding for long-cycle B2B sales. These developments enable Google's advertising AI to learn from downstream lead progression and sales…",
+      "category": "him",
+      "paywall": false,
+      "score": 5.32,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-8b6e650b",
+      "title": "Piyasalarda günün özeti: 1 Ocak 2027 BIST 100'de değişimler ve döviz fiyatları",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-1-ocak-2027-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3799426",
+      "publishedAt": "2027-01-01T15:30:17.000Z",
+      "summary": "Borsa İstanbul günü (1 Ocak 2027 Cuma) yükselişle tamamladı. BIST 100 endeksi, yüzde 2.13 değer kazanarak 11.762.39 puanla günü kapattı. Dolar 51.80 TL'yi gördü. Kapalı Çarşı'da gram altın ise düne göre yüzde 0,21 yükselişle 5.963,96 TL oldu.",
+      "category": "turkiye",
+      "paywall": false,
+      "score": 5.25,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-56ed91bf",
+      "title": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
+      "publishedAt": "2027-01-01T09:27:18.000Z",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafyalarda da alacağız.\" dedi.",
+      "category": "macro",
+      "paywall": false,
+      "score": 4.91,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-d46f441b",
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T11:00:09.000Z",
+      "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "category": "macro",
+      "paywall": true,
+      "score": 4.84,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-a45b9fff",
+      "title": "Bakan Şimşek 2027 önceliklerini sıraladı",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
+      "publishedAt": "2027-01-01T13:12:38.000Z",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini belirterek, \"2027 yılında önceliklerimiz emeklilerimizin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerimizin istihdamını artırmak, yatırımı, istihdamı, üretimi ve ihracatı desteklemek\" ifadelerini kullandı.",
+      "category": "turkiye",
+      "paywall": false,
+      "score": 4.79,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-10b9f0cd",
+      "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+      "category": "macro",
+      "paywall": true,
+      "score": 4.59,
+      "possibleFollowUps": []
+    },
+    {
+      "id": "20270101-5c65d4ea",
       "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
       "source": "Financial Times",
       "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-      "publishedAt": "2026-12-31T17:33:08.000Z",
-      "summary": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
+      "publishedAt": "2026-12-31T23:03:47.000Z",
+      "summary": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
       "category": "macro",
       "paywall": true,
-      "score": 7.89,
+      "score": 4.35,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-cea6690d",
-      "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-vs-airbus-valuation-risks-132624832.html?.tsrc=rss",
-      "publishedAt": "2026-12-31T13:26:24.000Z",
-      "summary": "Investing.com -- For 2027, Airbus SE (AIR) looks stronger on execution, earnings quality, and downside protection.",
-      "category": "aviation",
-      "paywall": false,
-      "score": 7.58,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-98e961db",
-      "title": "Major U.S. and Canadian indexes drop as bond yields jump amid oil rally; copper stocks surge",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-oil-and-copper-jump-as-trump-imposes-new-tariffs-and/",
-      "publishedAt": "2026-12-31T11:34:13.000Z",
-      "summary": "Wall Street set for weakest year since 2022 as AI jitters, rate hikes sap appetite",
-      "category": "macro",
-      "paywall": true,
-      "score": 7.2,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-731d4210",
-      "title": "Canada's top diplomat and her American counterpart discuss U.S. airstrikes on Cuba",
-      "source": "BNN Bloomberg",
-      "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/31/canadas-top-diplomat-and-her-american-counterpart-discuss-us-airstrikes-on-cuba/",
-      "publishedAt": "2026-12-31T15:50:52.000Z",
-      "summary": "Canada’s foreign affairs minister says she spoke with the United States’ top diplomat Wednesday and reiterated Ottawa’s position on Cuba and the American airstrikes on Havana.",
-      "category": "canada",
-      "paywall": false,
-      "score": 6.92,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-9f948b62",
-      "title": "Sixth Street and Bayview frontrunners for Aldermore acquisition",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d?syn-25a6b1a6=1",
-      "publishedAt": "2026-12-31T05:00:36.000Z",
-      "summary": "US private capital duo in exclusive talks to buy mortgage and motor finance lender from FirstRand",
-      "category": "deals",
-      "paywall": true,
-      "score": 6.79,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-f6fb1e8e",
-      "title": "Can Canada’s incredible shrinking REIT sector survive?",
-      "source": "Financial Post",
-      "url": "https://financialpost.com/real-estate/can-canadas-incredible-shrinking-reit-sector-survive/",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "summary": "Canadian investors have long flocked to public REITS. But rising interest rates and privatizations have some questioning the sector's future",
-      "category": "canada",
-      "paywall": true,
-      "score": 6.76,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-63e03b57",
-      "title": "Why Google's Gemini 4 security breach matters",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/video/why-googles-gemini-4-security-breach-matters-153935341.html?.tsrc=rss",
-      "publishedAt": "2026-12-31T15:39:35.000Z",
-      "summary": "Alphabet (GOOG, GOOGL) reportedly disclosed in an SEC filing that a hacker used an employee's credentials to copy code from two of its Gemini 4 AI models — Carbon, its largest model, and Hydrogen — on Dec. 24 and 25. In the Loop host Ejaaz Ahamadeen breaks down the security breach, the risks of a compromised proprietary AI technology, and the broader implications for the AI industry.",
-      "category": "him",
-      "paywall": false,
-      "score": 6.37,
-      "possibleFollowUps": [
-        {
-          "id": "20261227-f6ccbdee",
-          "title": "Google, Gemini'ye şifreleme koruması ekledi"
-        }
-      ]
-    },
-    {
-      "id": "20261231-5025595b",
-      "title": "In the new year, Google’s advertising monopoly will face its reckoning",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/commentary/article-in-the-new-year-googles-advertising-monopoly-will-face-its-reckoning/",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "summary": "U.S. court ruling sets the scene for what Canadian regulators can hope to achieve",
-      "category": "him",
-      "paywall": true,
-      "score": 6.06,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-5deece95",
-      "title": "Here’s Why GreensKeeper Asset Management Exited lululemon athletica (LULU)",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-greenskeeper-asset-management-exited-170300421.html?.tsrc=rss",
-      "publishedAt": "2026-12-31T17:03:00.000Z",
-      "summary": "GreensKeeper Asset Management’s Q3 2026 scorecard reports that the Value Fund declined 0.9% in Q3, bringing the year-to-date return to 1.0%. A copy of the letter can be downloaded here. Despite stable headline equity indices, the broader market shows significant strain as bond yields rise due to persistent inflation and increased debt issuance. The letter […]",
-      "category": "him",
-      "paywall": false,
-      "score": 5.98,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-04c481c1",
-      "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
-      "source": "Yahoo Finance",
-      "url": "https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/?.tsrc=rss",
-      "publishedAt": "2026-12-31T17:30:02.000Z",
-      "summary": "This stock hasn’t disappointed long-term shareholders, and it isn’t about to start.",
-      "category": "him",
-      "paywall": false,
-      "score": 5.54,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-0deee869",
-      "title": "Merkez Bankası rezervleri 146,4 milyar dolar oldu",
-      "source": "Anadolu Ajansı",
-      "url": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-146-4-milyar-dolar-oldu/4176980",
-      "publishedAt": "2026-12-31T11:48:24.000Z",
-      "summary": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 25 Aralık haftasında bir önceki haftaya göre 3 milyar 182 milyon dolar artarak 146 milyar 442 milyon dolar oldu.",
+      "id": "20270101-fbaf9465",
+      "title": "Bloomberg Businessweek Türkiye'nin 163. sayısı çıktı",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/bloomberg-businessweek-turkiye-nin-163-sayisi-cikti-3799425",
+      "publishedAt": "2027-01-01T13:53:15.000Z",
+      "summary": "Bloomberg Businessweek Türkiye'nin 163. sayısı \"Almanak 2026\" kapağıyla yayında...",
       "category": "turkiye",
       "paywall": false,
-      "score": 5.5,
+      "score": 3.82,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-20825afb",
-      "title": "Alphabet (GOOGL) Position Trimmed to Fund Higher-Conviction Portfolio Ideas",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-position-trimmed-fund-163442353.html?.tsrc=rss",
-      "publishedAt": "2026-12-31T16:34:42.000Z",
-      "summary": "T. Rowe Price, a major global investment management company, released its Q3 2026 investor letter for “T. Rowe Price Growth Stock Fund.” The letter can be downloaded here. The portfolio outperformed the Russell 1000 Growth Index for the three months ending September 30, 2026, returning 1.64% vs. 0.92%. Strong stock selection in Consumer Discretionary and […]",
-      "category": "him",
-      "paywall": false,
-      "score": 5.5,
-      "possibleFollowUps": []
-    },
-    {
-      "id": "20261231-7969efd5",
-      "title": "Some loyal Gucci customers shun the brand as company stands by CEO",
+      "id": "20270101-bee2c8ee",
+      "title": "U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China",
       "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/business/international-business/european-business/article-some-loyal-gucci-customers-shun-the-brand-as-company-stands-by-ceo/",
-      "publishedAt": "2026-12-31T16:23:03.000Z",
-      "summary": "Luca de Meo apologized after video surfaced of him calling high-end customers ‘crazies’ who could be milked ‘like cows’",
+      "url": "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
+      "publishedAt": "2027-01-01T17:08:43.000Z",
+      "summary": "Trump has criticized the legislation, but he said he will allow it to come into force without his approval",
       "category": "general",
       "paywall": true,
-      "score": 0.94,
+      "score": 0.96,
       "possibleFollowUps": []
     },
     {
-      "id": "20261231-90aa1078",
-      "title": "Hackers race to weaponize vulnerabilities that could compromise security of iPhones, researchers say",
-      "source": "The Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/article-hackers-ios-vulnerabilities-iphone-security/",
-      "publishedAt": "2026-12-31T15:56:32.000Z",
-      "summary": "Exploit could steal web traffic data that might allow hackers to log into a target’s accounts without a password or additional authentication",
+      "id": "20270101-ec48e640",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T15:45:08.000Z",
+      "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
       "category": "general",
       "paywall": true,
-      "score": 0.92,
+      "score": 0.9,
       "possibleFollowUps": []
     }
   ]
