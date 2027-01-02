@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T03:53:23.891Z",
+  "items": [
+    {
+      "id": "20270101-991eaca3",
+      "title": "Trump, Kanada otomobillerine tarifeyi yüzde 35'e çıkarmayı planlıyor",
+      "source": "CBC Business",
+      "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss",
+      "publishedAt": "2026-12-31T21:50:00.000Z",
+      "category": "canada",
+      "paywall": false,
+      "summary": "Beyaz Saray, Kanada yapımı araçlardaki tarifeyi yüzde 25'ten 35'e çıkarmayı ve otomobil parçalarını da kapsama almayı planlıyor. Carney adımı \"tamamen haksız\" diye niteledi. Başlangıç tarihi henüz belirlenmedi.",
+      "meaning": "Parçaların da kapsama girmesi, sınırı birden çok kez geçen tedarik zincirinde maliyeti artırabilir. Tarih belli olmadığı için üreticilerin yatırım kararları da bekleyebilir."
+    },
+    {
+      "id": "20270101-5c65d4ea",
+      "title": "İran'a yeni saldırı ihtimali petrolü ve Treasury getirilerini yükseltti",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-31T23:03:47.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Trump'ın İran'a yeni saldırıları değerlendirmesi petrol fiyatlarını ve ABD tahvil getirilerini sıçrattı. Yatırımcılar Orta Doğu'da çatışmaların yeniden alevlenmesinden kaygılı.",
+      "meaning": "Petroldeki yükseliş kalıcı olursa enflasyon beklentileri ve faiz görünümü etkilenebilir. Enerji ağırlığı yüksek TSX ise Wall Street'ten ayrışabilir."
+    },
+    {
+      "id": "20270101-defd4f05",
+      "title": "Wall Street çalkantılı 2026'yı satışla kapattı",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+      "publishedAt": "2026-12-31T23:31:41.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "ABD borsalarında perşembe günkü geniş tabanlı satış, son günlerin kayıplarını büyüttü. Aynı gün petrol sıçradı, Treasury getirileri yükseldi.",
+      "meaning": "Hisse ve tahvilin birlikte gerilemesi, çeşitlendirilmiş portföylerin korumasını zayıflatabilir."
+    },
+    {
+      "id": "20270101-bee2c8ee",
+      "title": "ABD'de yapay zekâ çipi ihracatını sıkılaştıran yasa yürürlüğe giriyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-ai-china-chip-export-crackdown-bill/",
+      "publishedAt": "2027-01-01T17:08:43.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "Trump eleştirdiği yasayı onaylamayacak ama yürürlüğe girmesine izin vereceğini söyledi. Düzenleme, Çin ile ticaret gerilimini yeniden artırma riski taşıyor.",
+      "meaning": "Çin'e satış yapan çip şirketlerinin gelir beklentileri aşağı çekilebilir. Çin'in olası karşılığı tedarik zincirlerini de etkileyebilir."
+    },
+    {
+      "id": "20270101-e21a7418",
+      "title": "Globe and Mail: Trump döneminde dengeli bir ticaret anlaşması beklenmemeli",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-can-forget-about-a-balanced-trade-deal-under-trump/",
+      "publishedAt": "2027-01-01T13:11:54.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Yazıya göre yıl sonunda gelen tarife duyuruları, ticaret savaşının bitmekten uzak olduğunu gösteriyor. Bir anlaşma, Carney hükümetinin zor kararlar almasını gerektirecek.",
+      "meaning": "Belirsizlik uzarsa ihracata bağlı Kanadalı şirketlerin yatırım planları ve Kanada doları baskı görebilir."
+    },
+    {
+      "id": "20270101-ec48e640",
+      "title": "Jeffries, gelişmiş yapay zekâ modellerine ara verilmesini istedi",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T15:45:08.000Z",
+      "category": "general",
+      "paywall": true,
+      "summary": "ABD Temsilciler Meclisi'nin göreve hazırlanan başkanı Hakeem Jeffries, FT'ye önceliğin Amerikan halkının ve insanlığın güvenliği olması gerektiğini söyledi.",
+      "meaning": "Çağrı tek başına bağlayıcı değil. Yine de yeni Kongre'de yapay zekâ düzenlemesinin öne çıkacağına işaret ediyor olabilir."
+    },
+    {
+      "id": "20270101-435860ba",
+      "title": "Schumer, yapay zekâ kurallarını \"en önemli öncelikler\" arasında sayıyor",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm&.tsrc=rss",
+      "publishedAt": "2027-01-01T15:36:44.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Schumer, yeni Demokrat çoğunluk için yapay zekâya sınırlar getirilmesinin öncelikli olduğunu söyledi. Haber bunu Alphabet ve Meta için büyük bir risk olarak yorumluyor.",
+      "meaning": "Kuralların kapsamı belli olmadan etkiyi ölçmek zor. Sıkı bir düzenleme, büyük teknoloji şirketlerinin uyum maliyetini artırabilir."
+    },
+    {
+      "id": "20270101-d46f441b",
+      "title": "ABD'li otomotiv tedarikçileri sektör dışında gelecek arıyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T11:00:09.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "Tarifelerin etkisi hissedilirken tedarikçiler otomotiv dışındaki alanlara yöneliyor. Artan maliyetler ve zayıf talep kaygısı, Trump'ın imalatı canlandırma hedefini zorluyor.",
+      "meaning": "Tedarikçilerin sektörden uzaklaşması, otomobil üreticilerinin parça seçeneklerini daraltabilir ve margin'lerini baskılayabilir."
+    },
+    {
+      "id": "20270101-01bf420a",
+      "title": "Kanada'nın Asya'ya petrol sevkiyatı artıyor",
+      "source": "The Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-oil-exports-asia-trans-mountain-pacific-link-pipeline/",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "category": "canada",
+      "paywall": true,
+      "summary": "Globe and Mail'e göre sevkiyat artsa da Kanada ihracat potansiyelinin tamamına henüz ulaşmadı. Boru hattı projelerine yeniden odaklanılması büyümenin önünü açabilir.",
+      "meaning": "Asya'ya açılmak ABD'ye bağımlılığı azaltabilir. Yeni projeler, Pembina gibi enerji altyapısı şirketlerinin de gündemine girebilir."
+    },
+    {
+      "id": "20270101-73c3fb9d",
+      "title": "Google'ın 2027 çip üretiminde Nvidia'ya yaklaşması bekleniyor",
+      "source": "Yahoo Finance",
+      "url": "https://www.tikr.com/blog/forget-google-broadcom-is-the-real-winner-if-googles-tpus-match-nvidias-chip-volumes-in-2027?ref=yahoofinance&tlnk=yf-270101-j6ff5wxp&.tsrc=rss",
+      "publishedAt": "2027-01-01T11:16:33.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Habere göre Google, 2027'de ürettireceği çip hacminin Nvidia'nınkine kabaca denk olacağını öngörüyor. Özel çiplerin tedarikçisi Broadcom asıl kazanan olarak gösteriliyor, AMD de alternatif işlemci talebinden yararlanıyor.",
+      "meaning": "Tahmin gerçekleşirse Alphabet'in Nvidia'ya bağımlılığı azalabilir. Hacim eşitliği, gelir veya performans eşitliği anlamına gelmeyebilir."
+    },
+    {
+      "id": "20270101-e3bfcb2b",
+      "title": "Ohio vergi avantajını kıstı, Amazon, Meta ve Google etkilenmedi",
+      "source": "Yahoo Finance",
+      "url": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/?.tsrc=rss",
+      "publishedAt": "2027-01-01T12:47:42.000Z",
+      "category": "him",
+      "paywall": false,
+      "summary": "Ohio, veri merkezlerine tanıdığı vergi indirimini sert biçimde azalttı. Üç şirket, yıllar önce yaptıkları anlaşmalar sayesinde tam avantajı 2050'lere kadar koruyor.",
+      "meaning": "Eski anlaşmalar büyük şirketlere yeni gelenler karşısında maliyet üstünlüğü sağlayabilir. Haber, artan elektrik talebinin vergiden daha büyük bir risk olabileceğine dikkat çekiyor."
+    },
+    {
+      "id": "20270101-a45b9fff",
+      "title": "Şimşek 2027 önceliklerini açıkladı",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
+      "publishedAt": "2027-01-01T13:12:38.000Z",
+      "category": "turkiye",
+      "paywall": false,
+      "summary": "Hazine ve Maliye Bakanı, emeklilerin alım gücünü iyileştirmeyi, sosyal konutu hızlandırmayı ve genç istihdamını artırmayı öncelik olarak sıraladı. Yatırım, üretim ve ihracata destek de listede.",
+      "meaning": "Sosyal harcamalar artarsa bütçe disiplini ve enflasyonla mücadele arasındaki denge zorlaşabilir. Açıklamada bütçe büyüklüğü yer almıyor."
+    },
+    {
+      "id": "20270101-56ed91bf",
+      "title": "Türkiye yurt dışında da petrol ve doğal gaz aramayı sürdürecek",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
+      "publishedAt": "2027-01-01T09:27:18.000Z",
+      "category": "macro",
+      "paywall": false,
+      "summary": "Enerji Bakanı Alparslan Bayraktar, aramaların yurt içinde ve dışında kararlılıkla süreceğini söyledi. Karadeniz'de sonuç aldıklarını, başka coğrafyalarda da alacaklarını belirtti.",
+      "meaning": "Yeni keşifler uzun vadede enerji ithalatını azaltabilir. Kısa vadede somut bir etki beklemek için erken olabilir."
+    },
+    {
+      "id": "20270101-10b9f0cd",
+      "title": "Uzmanlar Küba'nın drone tehdidinin boyutunu sorguluyor",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "publishedAt": "2027-01-01T05:00:19.000Z",
+      "category": "macro",
+      "paywall": true,
+      "summary": "FT, Küba'nın drone programının ucuz parçalara dayandığını yazıyor. Trump, Havana'ya yönelik ABD saldırılarını bu tehditle gerekçelendirmişti.",
+      "meaning": "Gerekçeye dair şüpheler büyürse saldırılar ABD içinde ve müttefikler arasında daha çok tartışılabilir."
+    }
+  ]
+}
